@@ -23,18 +23,44 @@
   let timer;
   let stale = false;
 
+  function statistics(match) {
+    const home = match.stats?.home || {};
+    const away = match.stats?.away || {};
+    const definitions = [
+      ['average','Moy. 3 fléchettes','average'],
+      ['maximums','180','count'],
+      ['checkoutPercent','Doubles réussis','percent'],
+      ['highestCheckout','Meilleur finish','count'],
+      ['scores140plus','140+','count'],
+      ['scores100plus','100+','count'],
+      ['checkouts100plus','Finishes 100+','count']
+    ];
+    const format = (value, kind) => {
+      if (!Number.isFinite(value)) return '—';
+      const decimals = kind === 'average' ? 2 : kind === 'percent' ? 1 : 0;
+      const output = new Intl.NumberFormat('fr-FR',{minimumFractionDigits:kind==='average'?2:0,maximumFractionDigits:decimals}).format(value);
+      return output + (kind === 'percent' ? ' %' : '');
+    };
+    const rows = definitions.filter(([key])=>Number.isFinite(home[key])||Number.isFinite(away[key]));
+    if (!rows.length) return '<p class="sbc-stats-unavailable">Statistiques non disponibles sur ce relevé.</p>';
+    return `<table class="sbc-match-stats"><caption>Statistiques du match</caption><thead><tr><th scope="col">${esc(match.home.name)}</th><th scope="col"><span class="sbc-stats-label">Statistique</span></th><th scope="col">${esc(match.away.name)}</th></tr></thead><tbody>${rows.map(([key,label,kind])=>`<tr><td>${format(home[key],kind)}</td><th scope="row">${label}</th><td>${format(away[key],kind)}</td></tr>`).join('')}</tbody></table>`;
+  }
+
   function card(match) {
-    const stats = [match.stats?.home, match.stats?.away];
-    const averages = stats.every(stat => typeof stat?.average === 'number')
-      ? `<div class="sbc-scorecard-stats">Moyennes <strong>${stats.map(stat => stat.average.toFixed(2).replace('.', ',')).join(' / ')}</strong></div>` : '';
     const scores = hasScore(match) ? [match.homeScore, match.awayScore] : ['—', '—'];
-    return `<a class="sbc-scorecard" href="${esc(link(match))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(match.home.name)} contre ${esc(match.away.name)}, ${scores[0]} à ${scores[1]} ${esc(match.scoreUnit)}, détail sur Darts Explorer">
+    const player = (side, value) => {
+      const rest = match.rest?.[side];
+      const metadata = [];
+      if (!stale && match.throwing === side) metadata.push('<b class="sbc-turn-indicator">Au lancer</b>');
+      if (Number.isInteger(rest) && rest >= 0) metadata.push(`Reste ${rest}`);
+      return `<div class="sbc-scorecard-player"><span>${esc(match[side].name)}${metadata.length?`<small class="sbc-player-meta">${metadata.join(' · ')}</small>`:''}</span><strong>${value}</strong></div>`;
+    };
+    return `<article class="sbc-scorecard" aria-label="${esc(match.home.name)} contre ${esc(match.away.name)}, ${scores[0]} à ${scores[1]} ${esc(match.scoreUnit)}">
       <div class="sbc-scorecard-top"><span class="sbc-live-tag">${preview ? 'Relevé' : stale ? 'Dernier relevé' : 'En direct'}</span><span>${esc(match.scoreUnit)}</span></div>
       <p class="sbc-scorecard-event">${esc(match.competition)}${match.round === 'Final' ? ' · Finale' : ''}</p>
-      <div class="sbc-scorecard-player"><span>${esc(match.home.name)}</span><strong>${scores[0]}</strong></div>
-      <div class="sbc-scorecard-player"><span>${esc(match.away.name)}</span><strong>${scores[1]}</strong></div>
-      ${averages}<span class="sbc-scorecard-detail">Détail du match</span>
-    </a>`;
+      ${player('home',scores[0])}${player('away',scores[1])}
+      ${statistics(match)}<a class="sbc-scorecard-detail" href="${esc(link(match))}" target="_blank" rel="noopener noreferrer">Détail du match sur Darts Explorer</a>
+    </article>`;
   }
 
   function row(match) {

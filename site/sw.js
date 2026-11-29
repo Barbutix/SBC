@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sullias-bull-club-shell-v24';
+const CACHE_NAME = 'sullias-bull-club-shell-v26';
 const APP_SHELL = ['./', './index.html', './styles.css', './live-matches.css', './live-config.js', './live-matches.js', './app.js', './products.js', './product-carousel.js', './product-refresh.js', './tournament-search.js', './tournament-carousel.js', './local-tournaments.json', './clubs.json', './manifest.webmanifest', './assets/sbc-app-192.png', './assets/sbc-app-512.png', './assets/sbc-logo.png', './assets/sbc-background.jpg', './sources.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
