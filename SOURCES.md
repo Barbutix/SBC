@@ -1,6 +1,21 @@
 # Sullias Bull Club — Sources de veille
 
-Sources vérifiées le 9 novembre 2026 pour les fléchettes acier et soft-tip, en France et à l’international.
+Inventaire initial du 9 novembre 2026 pour les fléchettes acier et soft-tip, en France et à l’international. Documentation des modules automatiques et du suivi des matchs mise à jour le 29 novembre 2026.
+
+## Matchs en direct et statistiques
+
+| Source / service | Usage dans SBC |
+| --- | --- |
+| [Darts Explorer](https://dartsexplorer.com/en/) | Rencontres d’aujourd’hui et de demain, horaires, scores en sets ou en legs, statistiques et liens vers les pages de match |
+| Relais technique SBC sur Cloudflare | Transmission et cache des données Darts Explorer pour leur affichage dans le navigateur ; Darts Explorer reste la source des scores et statistiques |
+
+Les données utilisées, lorsqu’elles sont fournies, comprennent la moyenne à 3 fléchettes, les 180, le pourcentage de doubles réussis, le meilleur finish, les scores de 140+ et 100+, les finishes de 100+, les points restants dans le leg et le joueur au lancer. Les horaires utilisent le fuseau `Europe/Paris`, avec prise en compte des changements d’heure. Chaque rencontre conserve son lien vers Darts Explorer.
+
+Le module demande un relevé toutes les 15 secondes lorsqu’il est visible. Les appels périodiques s’interrompent quand l’onglet est masqué ou le module hors écran, puis reprennent au retour. Les relevés ne constituent pas un historique fléchette par fléchette.
+
+Le relais utilise les réponses JSON de l’interface interne du site Darts Explorer : `/api/day/{date}`, `/api/live` et `/api/match/{id}`. Cette interface n’est pas une API officielle documentée. La réponse globale est mise en cache 5 secondes ; le complément statistique est demandé uniquement pour les six premiers matchs actifs, avec un cache partagé de 15 secondes et un délai maximal de 3 secondes par complément. Les rencontres terminées ou à venir ne déclenchent pas cette collecte détaillée.
+
+Les données de démonstration sont refusées. Un champ absent ne devient pas un zéro. Une statistique mise en cache ne remplace jamais le score courant par un ancien score. L’indisponibilité des seuls détails conserve les scores disponibles ; une panne du relevé principal est signalée avec l’heure du dernier relevé reçu. La disponibilité et le contenu des données dépendent de Darts Explorer.
 
 ## Compétitions et actualités
 
@@ -47,4 +62,11 @@ Les prix, stocks et codes changent. Toute offre importée devrait garder la page
 
 ## Automatisation
 
-Cette version de Sullias Bull Club pointe vers des calendriers, pages sociales publiques et sources marchandes; elle ne collecte pas encore automatiquement leurs contenus. Les pages sociales n’exposent pas toutes un accès public aux publications. Une prochaine étape fiable serait un flux/API autorisé, ou un formulaire de proposition d’événement avec validation par l’organisateur, plutôt qu’un scraping opaque.
+SBC combine plusieurs modes d’accès :
+
+- **Tournois par rayon** : collecte d’annonces publiques, puis filtrage autour de Viglain de 50 à 500 km ou sur la France entière, toutes disciplines confondues. Les liens vers les organisateurs sont conservés.
+- **Matériel** : collecte du catalogue marchand toutes les 30 minutes via GitHub Actions ; relecture à l’ouverture du site et toutes les 30 minutes. Jusqu’à dix articles par famille et par vendeur : CIBLE, FLÉCHETTES, PACK, PROMO. Défilement toutes les cinq secondes, prix TTC relevés avec leur date, sous réserve des conditions et disponibilités du vendeur.
+- **Matchs et statistiques** : relevés Darts Explorer relayés par Cloudflare, selon les modalités de la section dédiée ci-dessus.
+- **Recherche Facebook et Web** : préparation de liens de recherche ouverts sur les services d’origine. Les résultats Facebook et les publications privées ne sont pas importés automatiquement dans SBC.
+
+Les sources peuvent évoluer ou limiter temporairement la collecte. Les propositions de tournois sont à confirmer auprès de l’organisateur ; les prix et stocks sont à confirmer chez le vendeur.
