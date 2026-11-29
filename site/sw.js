@@ -1,5 +1,5 @@
-const CACHE_NAME = 'sullias-bull-club-shell-v22';
-const APP_SHELL = ['./', './index.html', './styles.css', './app.js', './products.js', './product-carousel.js', './product-refresh.js', './tournament-search.js', './tournament-carousel.js', './local-tournaments.json', './clubs.json', './manifest.webmanifest', './assets/sbc-app-192.png', './assets/sbc-app-512.png', './assets/sbc-logo.png', './assets/sbc-background.jpg', './sources.html'];
+const CACHE_NAME = 'sullias-bull-club-shell-v24';
+const APP_SHELL = ['./', './index.html', './styles.css', './live-matches.css', './live-config.js', './live-matches.js', './app.js', './products.js', './product-carousel.js', './product-refresh.js', './tournament-search.js', './tournament-carousel.js', './local-tournaments.json', './clubs.json', './manifest.webmanifest', './assets/sbc-app-192.png', './assets/sbc-app-512.png', './assets/sbc-logo.png', './assets/sbc-background.jpg', './sources.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
   self.skipWaiting();
@@ -12,6 +12,26 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
   const path = new URL(request.url).pathname;
+  // L’adresse du relais peut être ajoutée après la première installation.
+  // Toujours relire sa configuration pour ne pas conserver une adresse vide ou ancienne.
+  if (path.endsWith('/live-config.js')) {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(request, {cache:'no-store'});
+        if (!response.ok) throw new Error('Configuration unavailable');
+        try {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(request, response.clone());
+        } catch { /* La configuration reçue reste utilisable même si le cache est plein. */ }
+        return response;
+      } catch {
+        return await caches.match(request) || new Response("window.SBC_LIVE_CONFIG = {endpoint:''};", {
+          headers:{'Content-Type':'text/javascript; charset=utf-8'}
+        });
+      }
+    })());
+    return;
+  }
   if (path.endsWith('/event-candidates.json') || path.endsWith('/equipment.json') || path.endsWith('/local-tournaments.json')) {
     event.respondWith((async () => {
       try {

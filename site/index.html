@@ -9,6 +9,7 @@
   <link rel="icon" href="./assets/sbc-app-192.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/sbc-app-192.png">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./live-matches.css">
   <title>Sullias Bull Club — Le monde des fléchettes</title>
 </head>
 <body>
@@ -120,20 +121,27 @@
       <div class="cards-grid" id="news-grid"></div>
     </section>
 
-    <section class="section live-section" id="live">
-      <div class="live-heading">
-        <div>
-          <div class="live-signal"><i></i> SOFASCORE · FLÉCHETTES</div>
-          <h2>Les matchs du jour, <em>en direct.</em></h2>
-          <p>Les scores restent à portée de main : ouvre la page fléchettes de SofaScore pour voir les matchs du jour et les rencontres en cours.</p>
+    <section class="section live-section sbc-scores" id="live" data-sbc-scores aria-labelledby="sbc-live-title">
+      <div class="sbc-scores-heading">
+        <div><p class="sbc-scores-eyebrow">LE DARTS EN DIRECT</p><h2 id="sbc-live-title">Le match se joue <em>maintenant.</em></h2><p class="sbc-scores-description">Les scores en cours, le programme du jour et de demain.</p></div>
+        <a class="sbc-scores-source" href="https://dartsexplorer.com/en/" target="_blank" rel="noopener noreferrer">Darts Explorer</a>
+      </div>
+      <div class="sbc-live-heading"><h3>En direct <span data-scores-live-count>—</span></h3><p>Sets ou legs : le score dans son format.</p></div>
+      <div class="sbc-live-grid" data-scores-live-grid aria-live="off"></div>
+      <p class="sbc-live-empty" data-scores-empty>Chargement des rencontres…</p>
+      <div class="sbc-scores-program" data-scores-program>
+        <div class="sbc-scores-program-top">
+          <div class="sbc-scores-days" role="group" aria-label="Jour des rencontres">
+            <button type="button" data-scores-day="today" aria-pressed="true">Aujourd’hui <span>—</span></button>
+            <button type="button" data-scores-day="tomorrow" aria-pressed="false">Demain <span>—</span></button>
+          </div><p class="sbc-scores-date" data-scores-date></p>
         </div>
-        <a class="light-link" href="https://www.sofascore.com/darts" target="_blank" rel="noopener noreferrer">Ouvrir SofaScore Darts <span>↗</span></a>
+        <ol class="sbc-fixtures" data-scores-list id="sbc-fixtures"></ol>
+        <button class="sbc-scores-more" type="button" data-scores-more aria-expanded="false" aria-controls="sbc-fixtures" hidden>Voir toutes les rencontres</button>
       </div>
-      <div class="sofascore-unavailable">
-        <div><strong>SofaScore ne permet pas l’affichage intégré.</strong><p>Consulte les matchs du jour et les scores en direct sur leur page fléchettes.</p></div>
-        <a href="https://www.sofascore.com/darts" target="_blank" rel="noopener noreferrer">Voir les matchs et scores <span>↗</span></a>
-      </div>
-      <p class="sofascore-note">Scores et calendrier fournis par <a href="https://www.sofascore.com/darts" target="_blank" rel="noopener noreferrer">SofaScore</a>.</p>
+      <div class="sbc-scores-bottom"><p class="sbc-scores-status" data-scores-status role="status">Recherche du dernier relevé…</p><button class="sbc-scores-refresh" type="button" data-scores-refresh>Actualiser</button></div>
+      <p class="sbc-scores-footnote">Horaires de Paris · Données : <a href="https://dartsexplorer.com/en/" target="_blank" rel="noopener noreferrer">Darts Explorer</a>. Clique sur une rencontre pour son détail.</p>
+      <noscript><p>Active JavaScript pour afficher les scores ou consulte directement Darts Explorer.</p></noscript>
     </section>
 
     <section class="subscribe-strip"><span class="subscribe-mark">SBC<span>.</span></span><div><h2>Le monde des fléchettes bouge.</h2><p>Garde Sullias Bull Club dans tes favoris pour suivre les tournois et les annonces de clubs.</p></div><button id="share-button">Partager Sullias Bull Club ↗</button></section>
@@ -150,5 +158,7 @@
   <script src="./tournament-search.js"></script>
   <script src="./tournament-carousel.js"></script>
   <script src="./app.js"></script>
+  <script src="./live-config.js"></script>
+  <script src="./live-matches.js"></script>
 </body>
 </html>
