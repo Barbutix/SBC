@@ -16,7 +16,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/cibles-de-flechettes-pointe-acier/6666-cible-gladiator-iii-pro.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible électronique lit board V2",
@@ -28,7 +28,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/cible-electronique-connectee/5867-cible-electronique-lit-board-v2.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Gran Eye 2026 Scoreur Automatique",
@@ -40,7 +40,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/systeme-de-scorage/6227-gran-eye-2026-scoreur-automatique.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible électronique connectée GranBoard 132 blanche",
@@ -52,7 +52,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/cible-electronique-connectee/4301-cible-electronique-connectee-granboard-132-blanche.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Camera Fliq pour Scolia",
@@ -64,7 +64,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/systeme-de-scorage/6175-camera-fliq-pour-scolia.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible Winmau Blade X",
@@ -77,7 +77,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 15000,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible Winmau Equalizer",
@@ -89,7 +89,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/cibles-de-flechettes-pointe-acier/6165-cible-winmau-equalizer.html",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible Winmau Blade 360",
@@ -102,7 +102,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 11000,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "flechettes": [
@@ -116,7 +116,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6722-foxide-si-f4-one80-en-24g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Module grip laiton noir 2274",
@@ -128,7 +128,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6731-module-grip-laiton-noir-2274.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Foxide SI F2 one80 en 24g",
@@ -140,7 +140,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6718-foxide-si-f2-one80-en-24g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Module grip laiton noir 2273",
@@ -152,7 +152,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6730-module-grip-laiton-noir-2273.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Foxide SI F2 one80 en 22g",
@@ -164,7 +164,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6717-foxide-si-f2-one80-en-22g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Module grip laiton noir 2272",
@@ -176,7 +176,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6729-module-grip-laiton-noir-2272.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Foxide SI F1 one80 en 22g",
@@ -188,7 +188,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6715-foxide-si-f1-one80-en-22g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "module grip laiton noir 2271",
@@ -200,7 +200,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6723-module-grip-laiton-noir-2271.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Genom GN4 one80 en 21g",
@@ -212,7 +212,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6694-genom-gn4-one80-en-21g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Talon T1 elek one80 en 20g",
@@ -224,7 +224,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/jeux-one80/6711-talon-t1-elek-one80-en-20g.html",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "pack": [
@@ -239,7 +239,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13990,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau motorhead ace of spades et cible blade 6",
@@ -252,7 +252,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13990,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau blade 6 et cible blade 6",
@@ -265,7 +265,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13190,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau biere et cible blade 6",
@@ -278,7 +278,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13190,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau pro line et cible blade 6",
@@ -291,7 +291,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13190,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau rosewood et cible blade 6",
@@ -304,7 +304,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 12790,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau man cave et cible blade 6",
@@ -317,7 +317,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 13190,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "coffret winmau noir et cible blade 6",
@@ -330,7 +330,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 12790,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "professional darts set noir",
@@ -342,7 +342,7 @@ const equipmentShops = [
           "priceSource": "https://www.olies-darts.com/pack-cible-et-armoire/2637-professional-darts-set-noir.html",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "promo": [
@@ -357,7 +357,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight ailette fine rouge",
@@ -370,7 +370,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight ailette poire blanc",
@@ -383,7 +383,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight ailette poire bleu",
@@ -396,7 +396,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight ailette poire rouge",
@@ -409,7 +409,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight tige nylon blanc fixe",
@@ -422,7 +422,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "8 flight tige slim titanium fixe",
@@ -435,7 +435,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 2395,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "ailette champagne fantail dimple rouge",
@@ -448,7 +448,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "ailette champagne standard small dimple bleu",
@@ -461,7 +461,7 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "ailette champagne standard small dimple rose",
@@ -474,16 +474,16 @@ const equipmentShops = [
           "priceTaxIncluded": true,
           "previousPriceCents": 650,
           "family": "accessoires",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ]
     },
     "familyErrors": {},
     "familyUpdatedAt": {
-      "cible": "2026-12-09T13:35:15+00:00",
-      "flechettes": "2026-12-09T13:35:15+00:00",
-      "pack": "2026-12-09T13:35:15+00:00",
-      "promo": "2026-12-09T13:35:15+00:00"
+      "cible": "2026-12-10T04:35:35+00:00",
+      "flechettes": "2026-12-10T04:35:35+00:00",
+      "pack": "2026-12-10T04:35:35+00:00",
+      "promo": "2026-12-10T04:35:35+00:00"
     },
     "familyUrls": {
       "cible": "https://www.olies-darts.com/54-cibles-de-flechettes-pointe-acier",
@@ -503,7 +503,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight ailette fine rouge",
@@ -516,7 +516,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight ailette poire blanc",
@@ -529,7 +529,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight ailette poire bleu",
@@ -542,7 +542,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight ailette poire rouge",
@@ -555,7 +555,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight tige nylon blanc fixe",
@@ -568,7 +568,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "8 flight tige slim titanium fixe",
@@ -581,7 +581,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 2395,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "ailette champagne fantail dimple rouge",
@@ -594,7 +594,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "ailette champagne standard small dimple bleu",
@@ -607,7 +607,7 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "ailette champagne standard small dimple rose",
@@ -620,10 +620,10 @@ const equipmentShops = [
         "priceTaxIncluded": true,
         "previousPriceCents": 650,
         "family": "accessoires",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       }
     ],
-    "updatedAt": "2026-12-09T13:35:15+00:00",
+    "updatedAt": "2026-12-10T04:35:35+00:00",
     "promotion": null,
     "promoKind": "article",
     "warning": null,
@@ -645,31 +645,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/mission-samurai-4-graphite?variant=53007217426698",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-        },
-        {
-          "name": "Cible électronique Bull's Universum Black",
-          "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-electronique-bulls-universum-black.png?v=1796148150",
-          "priceCents": 7995,
-          "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
-          "priceTaxIncluded": true,
-          "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-        },
-        {
-          "name": "Cible Winmau Blade 6 Triple Core Carbon",
-          "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-winmau-blade-6-triple-core-carbon.webp?v=1793178022",
-          "priceCents": 9995,
-          "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
-          "priceTaxIncluded": true,
-          "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "GranBoard Dash - Vert",
@@ -681,19 +657,19 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-dash-vert?variant=53007248294154",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
-          "name": "Cible Mission Samurai 4 - Spider Blanc",
+          "name": "Cible Winmau Blade 6 Triple Core Carbon",
           "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/mission-samurai-4-spider-blanc.webp?v=1786974611",
-          "priceCents": 7795,
+          "url": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-winmau-blade-6-triple-core-carbon.webp?v=1793178022",
+          "priceCents": 9995,
           "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+          "priceSource": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "GranBoard 3S LED Vert",
@@ -705,7 +681,31 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-3s-vert?variant=53007247278346",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+        },
+        {
+          "name": "Cible Mission Samurai 4 - Spider Blanc",
+          "kind": "Matériel de fléchettes",
+          "url": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/mission-samurai-4-spider-blanc.webp?v=1786974611",
+          "priceCents": 7795,
+          "priceCurrency": "EUR",
+          "priceSource": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+          "priceTaxIncluded": true,
+          "family": "cible",
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+        },
+        {
+          "name": "Cible électronique Bull's Universum Black",
+          "kind": "Matériel de fléchettes",
+          "url": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-electronique-bulls-universum-black.png?v=1796148150",
+          "priceCents": 7995,
+          "priceCurrency": "EUR",
+          "priceSource": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
+          "priceTaxIncluded": true,
+          "family": "cible",
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible fléchettes Unicorn Eclipse Ultra 2.0",
@@ -717,7 +717,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-unicorn-eclipse-ultra-2-0?variant=53007228403978",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "GranBoard 3S LED Bleu",
@@ -729,7 +729,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-3s-bleu?variant=53007247343882",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Cible Bull's Advantage 8 - Sisal Africain",
@@ -741,7 +741,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-bulls-advantage-8-sisal-africain?variant=53503226282250",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "GranBoard Dash - Bleu",
@@ -753,7 +753,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-dash-bleu?variant=53007248621834",
           "priceTaxIncluded": true,
           "family": "cible",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "flechettes": [
@@ -767,31 +767,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/flechettes-luke-humphries-cool-hand-world-champion-laiton-22g?variant=53183987941642",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-        },
-        {
-          "name": "Fléchettes soft Target Luke Littler LOADOUT 90% 19g",
-          "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/flechettes-soft-target-luke-littler-loadout-90-19g?variant=53007249178890",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-soft-target-luke-littler-loadout-90-19g-4.jpg?v=1793293292",
-          "priceCents": 7995,
-          "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/flechettes-soft-target-luke-littler-loadout-90-19g?variant=53007249178890",
-          "priceTaxIncluded": true,
-          "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-        },
-        {
-          "name": "Fléchettes acier Target Luke Littler Loadout Swiss Point 90% - 24g",
-          "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g?variant=54189330891018",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g.jpg?v=1795259199",
-          "priceCents": 7995,
-          "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g?variant=54189330891018",
-          "priceTaxIncluded": true,
-          "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Fléchettes Soft MVG Signature Edition 90 % Tungstène 18 g",
@@ -803,19 +779,43 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/flechettes-soft-mvg-signature-edition-90-tungstene-18g?variant=53183989776650",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
-          "name": "Winmau Michael van Gerwen Signature Edition 90% Switch Point - 22g",
+          "name": "Fléchettes acier Mission Horus 97,5% tungstène - Noir et Bronze 23g",
           "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g?variant=53528260280586",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g.jpg?v=1793453727",
-          "priceCents": 9595,
+          "url": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-23g?variant=53007217787146",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-mission-horus-97-5-tungstene-23g.webp?v=1793453964",
+          "priceCents": 10695,
           "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g?variant=53528260280586",
+          "priceSource": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-23g?variant=53007217787146",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+        },
+        {
+          "name": "Fléchettes soft Target Luke Littler LOADOUT 90% 19g",
+          "kind": "Matériel de fléchettes",
+          "url": "https://pleinebull.fr/products/flechettes-soft-target-luke-littler-loadout-90-19g?variant=53007249178890",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-soft-target-luke-littler-loadout-90-19g-4.jpg?v=1793293292",
+          "priceCents": 7995,
+          "priceCurrency": "EUR",
+          "priceSource": "https://pleinebull.fr/products/flechettes-soft-target-luke-littler-loadout-90-19g?variant=53007249178890",
+          "priceTaxIncluded": true,
+          "family": "flechettes",
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+        },
+        {
+          "name": "Fléchettes acier Target Luke Littler Loadout Swiss Point 90% - 24g",
+          "kind": "Matériel de fléchettes",
+          "url": "https://pleinebull.fr/products/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g?variant=54189330891018",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g.jpg?v=1795259199",
+          "priceCents": 7995,
+          "priceCurrency": "EUR",
+          "priceSource": "https://pleinebull.fr/products/flechettes-acier-target-luke-littler-loadout-90-swiss-point-24g?variant=54189330891018",
+          "priceTaxIncluded": true,
+          "family": "flechettes",
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Fléchettes Plastique Winmau Diablo 2 90 % Tungstène – 20 g",
@@ -827,19 +827,19 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/flechettes-plastique-winmau-diablo-20g?variant=53829519540490",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
-          "name": "Fléchettes acier Mission Horus 97,5% tungstène - Noir et Bronze 21g",
+          "name": "Winmau Michael van Gerwen Signature Edition 90% Switch Point - 22g",
           "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-21g?variant=54005002633482",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-mission-horus-97-5-tungstene-21g.jpg?v=1793454020",
-          "priceCents": 10695,
+          "url": "https://pleinebull.fr/products/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g?variant=53528260280586",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g.jpg?v=1793453727",
+          "priceCents": 9595,
           "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-21g?variant=54005002633482",
+          "priceSource": "https://pleinebull.fr/products/winmau-michael-van-gerwen-signature-edition-90-switch-point-22g?variant=53528260280586",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Fléchettes Soft Peter Wright Snakebite Corra 90 % Tungstène 20 g",
@@ -851,19 +851,19 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/flechettes-soft-peter-wright-snakebite-corra-90-tungstene-20g?variant=53183988302090",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
-          "name": "Fléchettes acier Mission Horus 97,5% tungstène - Noir et Bronze 25g",
+          "name": "Fléchettes acier Mission Horus 97,5% tungstène - Noir et Bronze 21g",
           "kind": "Matériel de fléchettes",
-          "url": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-25g?variant=54005002666250",
-          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-mission-horus-97-5-tungstene-25g.jpg?v=1793454021",
+          "url": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-21g?variant=54005002633482",
+          "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/flechettes-acier-mission-horus-97-5-tungstene-21g.jpg?v=1793454020",
           "priceCents": 10695,
           "priceCurrency": "EUR",
-          "priceSource": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-25g?variant=54005002666250",
+          "priceSource": "https://pleinebull.fr/products/flechettes-acier-mission-horus-97-5-tungstene-21g?variant=54005002633482",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Fléchettes Soft Luke Humphries Cool Hand TX3 90 % Tungstène 20 g",
@@ -875,7 +875,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/flechettes-soft-luke-humphries-cool-hand-tx3-90-tungstene-20g?variant=54242179285258",
           "priceTaxIncluded": true,
           "family": "flechettes",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "pack": [
@@ -889,7 +889,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/pack-winmau-blade6-cible-flechettes?variant=53007247376650",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Pack Unicorn cible, protection rouge et 6 fléchettes",
@@ -901,7 +901,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/pack-unicorn-hdc-rouge-striker?variant=53007229288714",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Pack fléchettes Bull's Cella Starter",
@@ -913,7 +913,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/set-flechettes-bulls-cella-starter?variant=53007243968778",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Kit test tiges nylon Bull's (4 sets)",
@@ -925,7 +925,7 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/accessoire-bulls-kit-test-tiges?variant=53007243542794",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         },
         {
           "name": "Kit test formes d’ailettes fléchettes Bull's",
@@ -937,17 +937,17 @@ const equipmentShops = [
           "priceSource": "https://pleinebull.fr/products/accessoire-bulls-kit-test-ailettes?variant=53007233024266",
           "priceTaxIncluded": true,
           "family": "pack",
-          "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+          "priceCheckedAt": "2026-12-10T04:35:35+00:00"
         }
       ],
       "promo": []
     },
     "familyErrors": {},
     "familyUpdatedAt": {
-      "cible": "2026-12-09T13:35:15+00:00",
-      "flechettes": "2026-12-09T13:35:15+00:00",
-      "pack": "2026-12-09T13:35:15+00:00",
-      "promo": "2026-12-09T13:35:15+00:00"
+      "cible": "2026-12-10T04:35:35+00:00",
+      "flechettes": "2026-12-10T04:35:35+00:00",
+      "pack": "2026-12-10T04:35:35+00:00",
+      "promo": "2026-12-10T04:35:35+00:00"
     },
     "familyUrls": {
       "cible": "https://pleinebull.fr/collections/cibles-sisal",
@@ -966,31 +966,7 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/mission-samurai-4-graphite?variant=53007217426698",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-      },
-      {
-        "name": "Cible électronique Bull's Universum Black",
-        "kind": "Matériel de fléchettes",
-        "url": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
-        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-electronique-bulls-universum-black.png?v=1796148150",
-        "priceCents": 7995,
-        "priceCurrency": "EUR",
-        "priceSource": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
-        "priceTaxIncluded": true,
-        "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
-      },
-      {
-        "name": "Cible Winmau Blade 6 Triple Core Carbon",
-        "kind": "Matériel de fléchettes",
-        "url": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
-        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-winmau-blade-6-triple-core-carbon.webp?v=1793178022",
-        "priceCents": 9995,
-        "priceCurrency": "EUR",
-        "priceSource": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
-        "priceTaxIncluded": true,
-        "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "GranBoard Dash - Vert",
@@ -1002,19 +978,19 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-dash-vert?variant=53007248294154",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
-        "name": "Cible Mission Samurai 4 - Spider Blanc",
+        "name": "Cible Winmau Blade 6 Triple Core Carbon",
         "kind": "Matériel de fléchettes",
-        "url": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
-        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/mission-samurai-4-spider-blanc.webp?v=1786974611",
-        "priceCents": 7795,
+        "url": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
+        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-winmau-blade-6-triple-core-carbon.webp?v=1793178022",
+        "priceCents": 9995,
         "priceCurrency": "EUR",
-        "priceSource": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+        "priceSource": "https://pleinebull.fr/products/cible-winmau-blade-6-triple-core-carbon?variant=53007246622986",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "GranBoard 3S LED Vert",
@@ -1026,7 +1002,31 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-3s-vert?variant=53007247278346",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+      },
+      {
+        "name": "Cible Mission Samurai 4 - Spider Blanc",
+        "kind": "Matériel de fléchettes",
+        "url": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/mission-samurai-4-spider-blanc.webp?v=1786974611",
+        "priceCents": 7795,
+        "priceCurrency": "EUR",
+        "priceSource": "https://pleinebull.fr/products/mission-samurai-4-spider-blanc?variant=53525745205514",
+        "priceTaxIncluded": true,
+        "family": "cible",
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
+      },
+      {
+        "name": "Cible électronique Bull's Universum Black",
+        "kind": "Matériel de fléchettes",
+        "url": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
+        "image": "https://cdn.shopify.com/s/files/1/0934/1992/9866/files/cible-electronique-bulls-universum-black.png?v=1796148150",
+        "priceCents": 7995,
+        "priceCurrency": "EUR",
+        "priceSource": "https://pleinebull.fr/products/cible-electronique-bulls-universum-black?variant=54256657137930",
+        "priceTaxIncluded": true,
+        "family": "cible",
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "Cible fléchettes Unicorn Eclipse Ultra 2.0",
@@ -1038,7 +1038,7 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-unicorn-eclipse-ultra-2-0?variant=53007228403978",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "GranBoard 3S LED Bleu",
@@ -1050,7 +1050,7 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-3s-bleu?variant=53007247343882",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "Cible Bull's Advantage 8 - Sisal Africain",
@@ -1062,7 +1062,7 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-bulls-advantage-8-sisal-africain?variant=53503226282250",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       },
       {
         "name": "GranBoard Dash - Bleu",
@@ -1074,10 +1074,10 @@ const equipmentShops = [
         "priceSource": "https://pleinebull.fr/products/cible-electronique-granboard-dash-bleu?variant=53007248621834",
         "priceTaxIncluded": true,
         "family": "cible",
-        "priceCheckedAt": "2026-12-09T13:35:15+00:00"
+        "priceCheckedAt": "2026-12-10T04:35:35+00:00"
       }
     ],
-    "updatedAt": "2026-12-09T13:35:15+00:00",
+    "updatedAt": "2026-12-10T04:35:35+00:00",
     "promotion": null,
     "promoKind": "article",
     "warning": null,
