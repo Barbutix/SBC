@@ -64,9 +64,15 @@ Les prix, stocks et codes changent. Toute offre importée devrait garder la page
 
 SBC combine plusieurs modes d’accès :
 
-- **Tournois par rayon** : collecte d’annonces publiques, puis filtrage autour de Viglain de 50 à 500 km ou sur la France entière, toutes disciplines confondues. Les liens vers les organisateurs sont conservés.
+- **Tournois par rayon** : collecte d’annonces publiques, puis filtrage autour de la position acceptée par le visiteur, sinon Viglain, de 50 à 500 km ou sur la France entière, toutes disciplines confondues. Les liens vers les organisateurs sont conservés.
 - **Matériel** : collecte du catalogue marchand toutes les 30 minutes via GitHub Actions ; relecture à l’ouverture du site et toutes les 30 minutes. Jusqu’à dix articles par famille et par vendeur : CIBLE, FLÉCHETTES, PACK, PROMO. Défilement toutes les cinq secondes, prix TTC relevés avec leur date, sous réserve des conditions et disponibilités du vendeur.
 - **Matchs et statistiques** : relevés Darts Explorer relayés par Cloudflare, selon les modalités de la section dédiée ci-dessus.
 - **Recherche Facebook et Web** : préparation de liens de recherche ouverts sur les services d’origine. Les résultats Facebook et les publications privées ne sont pas importés automatiquement dans SBC.
 
 Les sources peuvent évoluer ou limiter temporairement la collecte. Les propositions de tournois sont à confirmer auprès de l’organisateur ; les prix et stocks sont à confirmer chez le vendeur.
+
+## Géolocalisation et lieux où jouer
+
+L’API native Geolocation du navigateur alimente un service partagé par les rubriques de proximité, après activation par le visiteur. Les coordonnées du visiteur restent en mémoire locale ; seul son choix d’activation est mémorisé. Aucune requête de géocodage du visiteur n’est effectuée.
+
+Les communes de l’annuaire public sont localisées en amont via l’[API Découpage administratif](https://geo.api.gouv.fr/decoupage-administratif/communes), référentiel sous Licence Ouverte. L’association se fait par nom normalisé et département ; les communes ambiguës sont exclues. Le carrousel propose jusqu’à dix lieux localisés, classés par distance approximative au centre de leur commune. Le relevé est actualisé mensuellement et après modification de l’annuaire. Une erreur de collecte conserve le dernier fichier publié.
