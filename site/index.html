@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" class="winter-theme">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,19 +10,24 @@
   <link rel="apple-touch-icon" href="./assets/sbc-app-192.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./live-matches.css">
+  <link rel="stylesheet" href="./winter.css">
+  <script src="./winter.js"></script>
   <title>Sullias Bull Club — Le monde des fléchettes</title>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#accueil" aria-label="Sullias Bull Club, accueil"><img class="club-logo" src="./assets/sbc-logo.png" alt=""><span class="brand-copy"><span class="brand-mark">Sullias Bull Club</span><span class="brand-sub">LE MONDE DES FLÉCHETTES</span></span></a>
-    <div class="top-right"><button class="mode-chip" id="discipline-toggle" aria-label="Filtrer par discipline">ACIER + SOFT-TIP <span>⌄</span></button><button id="install-button" class="install-button" hidden>Installer Sullias Bull Club</button><button id="search-button" class="search-button" aria-label="Rechercher">⌕</button></div>
+    <div class="top-right"><button type="button" class="season-toggle" data-season-toggle aria-pressed="true" aria-label="Revenir au thème classique"><span class="season-toggle-icon" aria-hidden="true">❄</span><span class="season-toggle-label">Hiver</span></button><button class="mode-chip" id="discipline-toggle" aria-label="Filtrer par discipline">ACIER + SOFT-TIP <span>⌄</span></button><button id="install-button" class="install-button" hidden>Installer Sullias Bull Club</button><button id="search-button" class="search-button" aria-label="Rechercher">⌕</button></div>
+    <div class="winter-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </header>
 
   <main id="accueil">
     <section class="hero">
+      <div class="winter-snow" aria-hidden="true"></div>
       <div class="hero-glow"></div><div class="hero-copy">
+        <div class="winter-only winter-season-label"><span aria-hidden="true">❄</span> HIVER AU CLUB · JOYEUSES FÊTES</div>
         <div class="eyebrow"><span class="pulse"></span> SULLIAS BULL CLUB · L’ESPRIT DU LION</div>
-        <h1>Au Sullias Bull Club,<br>on joue ensemble.<br><em>Bienvenue chez nous.</em></h1>
+        <h1><span class="classic-greeting">Au Sullias Bull Club,<br>on joue ensemble.<br><em>Bienvenue chez nous.</em></span><span class="winter-greeting">L’esprit du Lion,<br>la magie de Noël.<br><em>Et toujours le bull !</em></span></h1>
         <p>Tournois, rendez-vous, résultats et nouvelles du club : retrouve ici tout ce qui fait vivre notre passion. Membre, ami du club ou futur joueur, tu es le bienvenu.</p>
         <a class="hero-cta" href="#tournois">Voir les rendez-vous du club <span>↓</span></a>
       </div>
@@ -171,7 +176,7 @@
       <div><h2>Où nous retrouver</h2><address>Salle des Merlettes<br>6 route de Sully<br>45600 Viglain</address></div>
       <div><h2>Entraînements</h2><p>Tous les mercredis et vendredis<br><strong>À partir de 18h30</strong></p></div>
     </div>
-    <div class="club-footer-bottom"><a href="./sources.html">Nos sources</a><span>© 2026 Sullias Bull Club</span></div>
+    <div class="club-footer-bottom"><span class="winter-only winter-footer-wish">Bonnes fêtes &amp; bons bulls ! ❄</span><a href="./sources.html">Nos sources</a><span>© 2026 Sullias Bull Club</span></div>
   </footer>
   <dialog id="discipline-dialog"><form method="dialog"><button class="close-dialog" aria-label="Fermer">×</button><span class="section-kicker">CHOISIR LES DISCIPLINES</span><h2>Tout le darts,<br><em>à ta façon.</em></h2><div class="discipline-options"><label><input type="checkbox" checked value="Acier"> Acier <small>Pointe acier · sisal</small></label><label><input type="checkbox" checked value="Soft-tip"> Soft-tip <small>Pointe plastique · cible électronique</small></label></div><button class="primary-button" id="save-disciplines">Voir ma sélection</button></form></dialog>
   <dialog id="search-dialog"><form method="dialog"><button class="close-dialog" aria-label="Fermer">×</button><span class="section-kicker">RECHERCHER DANS SBC</span><input id="global-search" class="dialog-search" placeholder="Tournoi, club, département…"><button class="primary-button" id="run-search">Rechercher</button></form></dialog>
