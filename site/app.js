@@ -162,7 +162,6 @@ document.querySelector('#install-button').addEventListener('click',async()=>{
   if(!pendingInstall){toast('Dans le menu Chrome, choisis « Ajouter à l’écran d’accueil ».');return;}
   pendingInstall.prompt(); await pendingInstall.userChoice; pendingInstall=null; document.querySelector('#install-button').hidden=true;
 });
-if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
 if(window.matchMedia('(display-mode: standalone)').matches) document.querySelector('#install-button').hidden=true;
 document.querySelectorAll('.bottom-nav a').forEach(link=>link.addEventListener('click',()=>{
   document.querySelector('.bottom-nav .selected')?.classList.remove('selected'); link.classList.add('selected');

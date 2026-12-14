@@ -9,12 +9,13 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./winter.css">
   <script src="./winter.js"></script>
+  <script src="./pwa-update.js" defer></script>
   <title>Sources | Sullias Bull Club</title>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="./" aria-label="Sullias Bull Club, accueil"><img class="club-logo" src="./assets/sbc-logo.png" alt=""><span class="brand-copy"><span class="brand-mark">Sullias Bull Club</span><span class="brand-sub">LE MONDE DES FLÉCHETTES</span></span></a>
-    <div class="top-right"><button type="button" class="season-toggle" data-season-toggle aria-pressed="true" aria-label="Revenir au thème classique"><span class="season-toggle-icon" aria-hidden="true">❄</span><span class="season-toggle-label">Hiver</span></button><a class="mode-chip" href="./">← Retour à Sullias Bull Club</a></div>
+    <div class="top-right"><button type="button" class="season-toggle" data-season-toggle aria-pressed="true" aria-label="Masquer les décorations de Noël"><span class="season-toggle-icon" aria-hidden="true">❄</span><span class="season-toggle-label">Noël</span></button><a class="mode-chip" href="./">← Retour à Sullias Bull Club</a></div>
     <div class="winter-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </header>
   <main class="section">
@@ -98,6 +99,5 @@
     </div>
     <div class="club-footer-bottom"><span class="winter-only winter-footer-wish">Bonnes fêtes &amp; bons bulls ! ❄</span><a href="./">Accueil</a><span>© 2026 Sullias Bull Club</span></div>
   </footer>
-  <script>if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});</script>
 </body>
 </html>
