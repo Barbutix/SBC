@@ -69,9 +69,9 @@
     const reset = root.querySelector('[data-location-reset]');
     const status = root.querySelector('[data-location-status]');
     const messages = {
-      idle:'Active ta position pour retrouver les tournois et jusqu’à 10 lieux où jouer près de toi.',
+      idle:'Tournois et lieux où jouer près de toi.',
       loading:'Recherche de ta position…',
-      ready:'Position active pour les tournois et les lieux où jouer. Distances calculées sur ton appareil.',
+      ready:'Position active pour les tournois et les lieux où jouer.',
       denied:'Localisation refusée. Tu peux modifier l’autorisation dans ton navigateur ou utiliser les recherches manuelles.',
       timeout:'La localisation prend trop de temps. Réessaie ou utilise les recherches manuelles.',
       unavailable:'Position indisponible. Réessaie ou utilise les recherches manuelles.',

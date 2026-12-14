@@ -37,8 +37,8 @@
       <a href="#live"><span class="quick-icon">◉</span><span>Scores live</span><b>↗</b></a>
     </section>
 
-    <section class="location-panel" aria-labelledby="location-title">
-      <div><h2 id="location-title">Le darts près de toi</h2><p data-location-status role="status">Active ta position pour retrouver les tournois et jusqu’à 10 lieux où jouer près de toi.</p><p class="location-privacy">Avec ton accord · Ta position sert aux rubriques de SBC et reste sur ton appareil.</p></div>
+    <section class="location-panel" aria-label="Localisation pour les tournois et lieux de jeu">
+      <div class="location-copy"><p data-location-status role="status">Tournois et lieux où jouer près de toi.</p><p class="location-privacy">Avec ton accord · Position sur ton appareil.</p></div>
       <div class="location-actions"><button type="button" data-location-activate>Utiliser ma position</button><button type="button" data-location-reset hidden>Désactiver</button></div>
     </section>
 
@@ -165,7 +165,14 @@
   </main>
 
   <nav class="bottom-nav" aria-label="Navigation mobile"><a class="selected" href="#tournois"><span>◎</span>Tournois</a><a href="#jouer"><span>⌖</span>Où jouer</a><a href="#materiel"><span>✳</span>Matériel</a><a href="#actus"><span>✳</span>Sources</a><a href="#live"><span>◉</span>Live</a></nav>
-  <footer><a class="brand" href="#accueil"><span class="brand-mark">Sullias Bull Club</span></a><span>Acier · Soft-tip · Communauté</span><a href="./sources.html">Nos sources</a><span>© 2026 Sullias Bull Club</span></footer>
+  <footer class="club-footer" aria-label="Informations sur le club">
+    <div class="club-footer-main">
+      <div class="club-footer-brand"><a class="brand" href="https://sullias-bull-club.fr/" target="_blank" rel="noopener noreferrer"><span class="brand-mark">Sullias Bull Club</span></a><p>L’Esprit du Lion · Acier &amp; soft-tip</p><a class="club-footer-website" href="https://sullias-bull-club.fr/" target="_blank" rel="noopener noreferrer">sullias-bull-club.fr ↗</a></div>
+      <div><h2>Où nous retrouver</h2><address>Salle des Merlettes<br>6 route de Sully<br>45600 Viglain</address></div>
+      <div><h2>Entraînements</h2><p>Tous les mercredis et vendredis<br><strong>À partir de 18h30</strong></p></div>
+    </div>
+    <div class="club-footer-bottom"><a href="./sources.html">Nos sources</a><span>© 2026 Sullias Bull Club</span></div>
+  </footer>
   <dialog id="discipline-dialog"><form method="dialog"><button class="close-dialog" aria-label="Fermer">×</button><span class="section-kicker">CHOISIR LES DISCIPLINES</span><h2>Tout le darts,<br><em>à ta façon.</em></h2><div class="discipline-options"><label><input type="checkbox" checked value="Acier"> Acier <small>Pointe acier · sisal</small></label><label><input type="checkbox" checked value="Soft-tip"> Soft-tip <small>Pointe plastique · cible électronique</small></label></div><button class="primary-button" id="save-disciplines">Voir ma sélection</button></form></dialog>
   <dialog id="search-dialog"><form method="dialog"><button class="close-dialog" aria-label="Fermer">×</button><span class="section-kicker">RECHERCHER DANS SBC</span><input id="global-search" class="dialog-search" placeholder="Tournoi, club, département…"><button class="primary-button" id="run-search">Rechercher</button></form></dialog>
   <div id="toast" role="status" aria-live="polite"></div>

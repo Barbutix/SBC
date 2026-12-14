@@ -233,12 +233,12 @@ footer{background:rgba(8,22,41,.94)}
 @media(max-width:600px){.nearby-heading{align-items:flex-start;flex-wrap:wrap}.nearby-range{width:100%}.nearby-range select{width:100%}.product-families{gap:8px}.product-families button{flex:1 1 auto}}
 
 /* Position commune à toutes les rubriques de proximité. */
-.location-panel{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:24px 6%;padding:20px;background:#0d1c2f;color:#f2ede3;border:1px solid #d4a84966;border-radius:12px}
-.location-panel h2{font:600 22px/1.2 var(--display);margin:0 0 8px}
-.location-panel p{font-size:14px;line-height:1.5;margin:0}
-.location-panel .location-privacy{font-size:12px;color:#d4c8ad;margin-top:8px}
+.location-panel{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 6%;padding:9px 12px;background:#0d1c2f;color:#f2ede3;border:1px solid #d4a84966;border-radius:8px}
+.location-copy{min-width:0}
+.location-panel p{font-size:12px;line-height:1.35;margin:0}
+.location-panel .location-privacy{font-size:11px;color:#d4c8ad;margin-top:2px}
 .location-actions{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}
-.location-actions button{min-height:44px;padding:10px 14px;border:1px solid #d4a849;border-radius:7px;background:#d4a849;color:#0d1c2f;font:600 14px/1.3 var(--body,sans-serif);cursor:pointer}
+.location-actions button{min-height:40px;padding:7px 10px;border:1px solid #d4a849;border-radius:6px;background:#d4a849;color:#0d1c2f;font:600 12px/1.3 var(--body,sans-serif);cursor:pointer}
 .location-actions [data-location-reset]{background:transparent;color:#f2ede3}
 .location-actions button:disabled{opacity:.65;cursor:wait}
 .location-actions button:focus-visible,.nearby-clubs :is(a,button):focus-visible{outline:3px solid #b68c3b;outline-offset:3px}
@@ -246,4 +246,19 @@ footer{background:rgba(8,22,41,.94)}
 .nearby-club-slide{min-height:180px}
 .nearby-club-slide h4{font:600 22px/1.3 var(--display);margin:14px 0 8px;overflow-wrap:anywhere}
 .nearby-club-links{display:flex;gap:18px;flex-wrap:wrap}
-@media(max-width:600px){.location-panel{align-items:stretch;flex-direction:column;gap:14px;margin:20px 4%;padding:16px}.location-actions button{flex:1}.nearby-club-slide h4{font-size:20px}}
+@media(max-width:600px){.location-panel{gap:10px;margin:8px 4%;padding:8px 10px}.location-actions{max-width:138px;flex-direction:column;gap:5px}.location-actions button{width:100%}.nearby-club-slide h4{font-size:20px}}
+
+/* Informations pratiques, communes aux pages du site. */
+footer.club-footer{display:block;padding:28px max(6%,calc((100% - 1120px)/2)) 18px;color:#d6dbe2;font-size:13px}
+.club-footer-main{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:28px}
+.club-footer .brand-mark{font-size:20px;letter-spacing:-.6px;color:#e0b856;white-space:normal}
+.club-footer h2{font:600 14px/1.3 var(--display);color:#f2ede3;margin:0 0 8px}
+.club-footer p,.club-footer address{margin:0;font:400 13px/1.65 var(--body,sans-serif)}
+.club-footer-brand p{margin:6px 0}
+.club-footer .club-footer-website{display:inline-block;min-height:32px;line-height:32px;color:#e0b856;text-decoration:underline;text-underline-offset:3px}
+.club-footer strong{color:#f2ede3;font-weight:600}
+.club-footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #d4a84933;margin-top:20px;padding-top:12px;font-size:11px;color:#b8c0cb}
+.club-footer-bottom a{min-height:32px;line-height:32px}
+.club-footer-bottom span{line-height:32px}
+.club-footer a:focus-visible{outline:3px solid #d4a849;outline-offset:3px}
+@media(max-width:600px){footer.club-footer{padding:24px 5% 16px}.club-footer-main{grid-template-columns:1fr;gap:18px}.club-footer .brand-mark{font-size:19px}.club-footer-bottom{margin-top:18px}}
