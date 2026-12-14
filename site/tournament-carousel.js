@@ -16,25 +16,25 @@
   function validDate(value) {
     return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value;
   }
-  function distance(latitude, longitude) {
+  function distance(latitude, longitude, origin = ORIGIN) {
     if (typeof latitude !== 'number' || typeof longitude !== 'number' || !Number.isFinite(latitude) || !Number.isFinite(longitude) || Math.abs(latitude)>90 || Math.abs(longitude)>180) return Infinity;
     const rad = Math.PI/180;
-    const a = Math.sin((latitude-ORIGIN.latitude)*rad/2)**2 + Math.cos(ORIGIN.latitude*rad)*Math.cos(latitude*rad)*Math.sin((longitude-ORIGIN.longitude)*rad/2)**2;
+    const a = Math.sin((latitude-origin.latitude)*rad/2)**2 + Math.cos(origin.latitude*rad)*Math.cos(latitude*rad)*Math.sin((longitude-origin.longitude)*rad/2)**2;
     return 2 * 6371.0088 * Math.asin(Math.sqrt(Math.min(1,a)));
   }
   // Local discovery always includes both target types, regardless of the news filter.
-  function select(events, today = day(), radius = '100', limit = 10) {
+  function select(events, today = day(), radius = '100', limit = 10, origin = ORIGIN) {
     radius = normalizeRadius(radius);
     const seen = new Set();
     return events.filter(event => {
       if (!event || !validDate(event.date) || !validDate(event.endDate || event.date) || (event.endDate || event.date) < event.date || (event.endDate || event.date) < today ||
           !['published','verified'].includes(event.status) || typeof event.name !== 'string' || !event.name.trim() || !https(event.url) || typeof event.source !== 'string' ||
-          !Number.isFinite(distance(event.latitude,event.longitude)) || (event.countryCode && event.countryCode !== 'FR') || (radius === 'all' ? event.countryCode !== 'FR' : distance(event.latitude,event.longitude)>Number(radius))) return false;
+          !Number.isFinite(distance(event.latitude,event.longitude,origin)) || (event.countryCode && event.countryCode !== 'FR') || (radius === 'all' ? event.countryCode !== 'FR' : distance(event.latitude,event.longitude,origin)>Number(radius))) return false;
       const key = event.date + '|' + event.url.replace(/\/$/,'');
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
-    }).map(event => ({...event,distanceKm:distance(event.latitude,event.longitude)}))
+    }).map(event => ({...event,distanceKm:distance(event.latitude,event.longitude,origin)}))
       .sort((a,b) => a.date.localeCompare(b.date) || a.distanceKm-b.distanceKm || a.name.localeCompare(b.name,'fr')).slice(0,limit);
   }
   function valid(data) {return data?.schemaVersion === 1 && Array.isArray(data.events) && data.events.length <= 5000;}
@@ -68,7 +68,8 @@
     const pause = root.querySelector('[data-nearby-pause]');
     const radiusControl = root.querySelector('[data-nearby-radius]');
     const heading = root.querySelector('#nearby-title');
-    let radius = '100', total = 0;
+    const areaLabel = root.querySelector('[data-nearby-area]');
+    let radius = '100', total = 0, origin = ORIGIN, personalized = false;
     let data = null, rows = [], controller = null;
     let timer, inFlight, stopped = false, lastAttempt = -Infinity, pending = false, offline = false;
     let activeUrl, userPaused = reduced.matches;
@@ -79,9 +80,10 @@
     if(radiusControl) radiusControl.value = radius;
     function listen(target, type, callback, list = listeners) {target.addEventListener(type,callback);list.push(()=>target.removeEventListener(type,callback));}
     function report() {
-      const area = radius === 'all' ? 'France entière' : `${radius} km à vol d’oiseau autour de Viglain`;
+      const area = radius === 'all' ? 'France entière' : `${radius} km à vol d’oiseau ${personalized?'autour de toi':'autour de Viglain'}`;
       status.textContent = `${rows.length}${total>rows.length?` sur ${total}`:''} annonce${total===1?'':'s'} à venir · acier et électroniques · ${area}.`;
-      if(heading)heading.textContent = radius === 'all' ? 'Les tournois en France' : 'Les tournois autour de Viglain';
+      if(heading)heading.textContent = radius === 'all' ? 'Les tournois en France' : personalized ? 'Les tournois près de toi' : 'Les tournois autour de Viglain';
+      if(areaLabel)areaLabel.textContent=personalized?'Rayon autour de toi':'Rayon autour de Viglain';
       if(data && data.coverage !== 'FR' && (radius === 'all' || Number(radius)>100))status.textContent += ' Catalogue national en attente d’actualisation.';
       if (data?.sourceErrors?.length) status.textContent += ' Source indisponible : dernier relevé conservé.';
       if (offline) status.textContent += ' Actualisation indisponible.';
@@ -89,7 +91,7 @@
       if (dates.length && now()-Math.min(...dates)>2*86400000) status.textContent += ' Certaines annonces sont anciennes : confirme auprès de l’organisateur.';
     }
     function redraw(force = false, reset = false) {
-      const matches = select(data?.events || [],day(new Date(now())),radius,5000);
+      const matches = select(data?.events || [],day(new Date(now())),radius,5000,origin);
       total = matches.length;
       const selected = matches.slice(0,10);
       // Do not remove a link while someone is using it with the keyboard.
@@ -160,6 +162,9 @@
       observer.observe(root);listeners.push(()=>observer.disconnect());
     }
     try {const saved=JSON.parse(storage?.getItem(KEY)||'null');if(valid(saved))data=saved;}catch{/* No cached announcements. */}
+    if(options.location)listeners.push(options.location.subscribe(state=>{
+      personalized=state.status==='ready';origin=personalized?state.position:ORIGIN;redraw(true,true);
+    }));
     redraw();refresh();schedule();
     return {refresh,
       // Keep compatibility with app.js: its global discipline filter must not hide local tournaments.

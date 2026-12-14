@@ -80,7 +80,12 @@ document.querySelectorAll('[data-product-family]').forEach(button=>button.addEve
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const normalizeSearch = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr').trim();
 const tournamentSearch = window.SBCTournamentSearch.mount(document.querySelector('#tournament-search'));
-const tournamentCarousel = window.SBCTournamentCarousel.mount(document.querySelector('#nearby-tournaments'));
+const locationService = window.SBCGeolocation.create();
+window.SBCLocation = locationService;
+window.SBCGeolocation.mount(document.querySelector('.location-panel'),locationService);
+const nearbyClubs = window.SBCNearbyClubs.mount(document.querySelector('#nearby-clubs'),locationService);
+const tournamentCarousel = window.SBCTournamentCarousel.mount(document.querySelector('#nearby-tournaments'),{location:locationService});
+locationService.init();
 
 function renderClubs(){
   const query = document.querySelector('#club-search').value.trim(); const hint = document.querySelector('#club-hint'); if (!query) { clubCount.textContent = `${clubData.length} lieux répertoriés`; hint.hidden = false; clubList.hidden = true; clubList.innerHTML = ''; clubMore.hidden = true; return; } hint.hidden = true; clubList.hidden = false;

@@ -1,0 +1,1955 @@
+{
+  "schemaVersion": 1,
+  "source": "https://geo.api.gouv.fr/communes?fields=nom,code,codeDepartement,codesPostaux,centre&format=json&geometry=centre",
+  "precision": "commune-centre",
+  "checkedAt": "2026-12-14",
+  "matchedClubs": 507,
+  "totalClubs": 531,
+  "locations": {
+    "01|leyment": {
+      "latitude": 45.9287,
+      "longitude": 5.2927,
+      "communeCode": "01213"
+    },
+    "01|chalamont": {
+      "latitude": 46.0149,
+      "longitude": 5.1735,
+      "communeCode": "01074"
+    },
+    "01|viriat": {
+      "latitude": 46.2522,
+      "longitude": 5.2257,
+      "communeCode": "01451"
+    },
+    "01|beauregard": {
+      "latitude": 46.0012,
+      "longitude": 4.7567,
+      "communeCode": "01030"
+    },
+    "01|marboz": {
+      "latitude": 46.3452,
+      "longitude": 5.2461,
+      "communeCode": "01232"
+    },
+    "02|chauny": {
+      "latitude": 49.6185,
+      "longitude": 3.2192,
+      "communeCode": "02173"
+    },
+    "02|laon": {
+      "latitude": 49.5711,
+      "longitude": 3.613,
+      "communeCode": "02408"
+    },
+    "02|seboncourt": {
+      "latitude": 49.9635,
+      "longitude": 3.4949,
+      "communeCode": "02703"
+    },
+    "02|villerscotterets": {
+      "latitude": 49.2197,
+      "longitude": 3.1025,
+      "communeCode": "02810"
+    },
+    "03|lapalisse": {
+      "latitude": 46.2613,
+      "longitude": 3.6453,
+      "communeCode": "03138"
+    },
+    "03|cusset": {
+      "latitude": 46.1342,
+      "longitude": 3.4774,
+      "communeCode": "03095"
+    },
+    "03|lurcylevis": {
+      "latitude": 46.7371,
+      "longitude": 2.9111,
+      "communeCode": "03155"
+    },
+    "03|moulins": {
+      "latitude": 46.5591,
+      "longitude": 3.3255,
+      "communeCode": "03190"
+    },
+    "03|vichy": {
+      "latitude": 46.1318,
+      "longitude": 3.4254,
+      "communeCode": "03310"
+    },
+    "04|lurs": {
+      "latitude": 43.9674,
+      "longitude": 5.878,
+      "communeCode": "04106"
+    },
+    "05|gap": {
+      "latitude": 44.5797,
+      "longitude": 6.0616,
+      "communeCode": "05061"
+    },
+    "06|antibes": {
+      "latitude": 43.5823,
+      "longitude": 7.1048,
+      "communeCode": "06004"
+    },
+    "06|drap": {
+      "latitude": 43.7587,
+      "longitude": 7.3395,
+      "communeCode": "06054"
+    },
+    "06|mougins": {
+      "latitude": 43.5931,
+      "longitude": 7.0046,
+      "communeCode": "06085"
+    },
+    "07|aubenas": {
+      "latitude": 44.6107,
+      "longitude": 4.3942,
+      "communeCode": "07019"
+    },
+    "07|vallonpontdarc": {
+      "latitude": 44.3982,
+      "longitude": 4.4024,
+      "communeCode": "07330"
+    },
+    "07|soyons": {
+      "latitude": 44.8919,
+      "longitude": 4.8504,
+      "communeCode": "07316"
+    },
+    "08|givet": {
+      "latitude": 50.1473,
+      "longitude": 4.8374,
+      "communeCode": "08190"
+    },
+    "09|tarasconsurariege": {
+      "latitude": 42.8451,
+      "longitude": 1.5977,
+      "communeCode": "09306"
+    },
+    "09|soueixrogalle": {
+      "latitude": 42.8958,
+      "longitude": 1.1929,
+      "communeCode": "09299"
+    },
+    "10|troyes": {
+      "latitude": 48.2924,
+      "longitude": 4.0761,
+      "communeCode": "10387"
+    },
+    "11|laforce": {
+      "latitude": 43.1992,
+      "longitude": 2.0864,
+      "communeCode": "11153"
+    },
+    "13|marseille": {
+      "latitude": 43.2803,
+      "longitude": 5.3806,
+      "communeCode": "13055"
+    },
+    "13|allauch": {
+      "latitude": 43.3522,
+      "longitude": 5.5103,
+      "communeCode": "13002"
+    },
+    "13|graveson": {
+      "latitude": 43.8532,
+      "longitude": 4.7686,
+      "communeCode": "13045"
+    },
+    "13|istres": {
+      "latitude": 43.5455,
+      "longitude": 4.9477,
+      "communeCode": "13047"
+    },
+    "13|laciotat": {
+      "latitude": 43.1882,
+      "longitude": 5.6175,
+      "communeCode": "13028"
+    },
+    "13|maillane": {
+      "latitude": 43.8231,
+      "longitude": 4.7832,
+      "communeCode": "13052"
+    },
+    "13|fuveau": {
+      "latitude": 43.4575,
+      "longitude": 5.5537,
+      "communeCode": "13040"
+    },
+    "14|villersbocage": {
+      "latitude": 49.0782,
+      "longitude": -0.6491,
+      "communeCode": "14752"
+    },
+    "14|isignysurmer": {
+      "latitude": 49.2852,
+      "longitude": -1.057,
+      "communeCode": "14342"
+    },
+    "14|ouistreham": {
+      "latitude": 49.2709,
+      "longitude": -0.2564,
+      "communeCode": "14488"
+    },
+    "14|lemesnilguillaume": {
+      "latitude": 49.1055,
+      "longitude": 0.2821,
+      "communeCode": "14421"
+    },
+    "14|lisieux": {
+      "latitude": 49.1478,
+      "longitude": 0.2426,
+      "communeCode": "14366"
+    },
+    "14|mondeville": {
+      "latitude": 49.1707,
+      "longitude": -0.3097,
+      "communeCode": "14437"
+    },
+    "15|champssurtarentainemarchal": {
+      "latitude": 45.4043,
+      "longitude": 2.6053,
+      "communeCode": "15038"
+    },
+    "15|saintflour": {
+      "latitude": 45.0251,
+      "longitude": 3.073,
+      "communeCode": "15187"
+    },
+    "15|saintjacquesdesblats": {
+      "latitude": 45.0536,
+      "longitude": 2.7185,
+      "communeCode": "15192"
+    },
+    "16|vuiletgiget": {
+      "latitude": 45.5908,
+      "longitude": 0.1591,
+      "communeCode": "16418"
+    },
+    "17|mirambeau": {
+      "latitude": 45.3645,
+      "longitude": -0.5715,
+      "communeCode": "17236"
+    },
+    "17|chaniers": {
+      "latitude": 45.734,
+      "longitude": -0.5566,
+      "communeCode": "17086"
+    },
+    "17|saintegemme": {
+      "latitude": 45.7751,
+      "longitude": -0.8932,
+      "communeCode": "17330"
+    },
+    "17|montendre": {
+      "latitude": 45.2859,
+      "longitude": -0.3862,
+      "communeCode": "17240"
+    },
+    "18|vignouxsurbarangeon": {
+      "latitude": 47.2105,
+      "longitude": 2.1898,
+      "communeCode": "18281"
+    },
+    "19|bortlesorgues": {
+      "latitude": 45.3939,
+      "longitude": 2.4849,
+      "communeCode": "19028"
+    },
+    "19|brivelagaillarde": {
+      "latitude": 45.145,
+      "longitude": 1.5144,
+      "communeCode": "19031"
+    },
+    "21|remillysurtille": {
+      "latitude": 47.3082,
+      "longitude": 5.2369,
+      "communeCode": "21521"
+    },
+    "21|bussylegrand": {
+      "latitude": 47.5735,
+      "longitude": 4.5215,
+      "communeCode": "21122"
+    },
+    "21|beaune": {
+      "latitude": 47.0272,
+      "longitude": 4.8421,
+      "communeCode": "21054"
+    },
+    "21|izeure": {
+      "latitude": 47.1653,
+      "longitude": 5.1253,
+      "communeCode": "21319"
+    },
+    "22|caulnes": {
+      "latitude": 48.3032,
+      "longitude": -2.1598,
+      "communeCode": "22032"
+    },
+    "22|plourhan": {
+      "latitude": 48.6303,
+      "longitude": -2.8839,
+      "communeCode": "22232"
+    },
+    "22|cavan": {
+      "latitude": 48.6832,
+      "longitude": -3.3563,
+      "communeCode": "22034"
+    },
+    "22|plaintel": {
+      "latitude": 48.4054,
+      "longitude": -2.8072,
+      "communeCode": "22171"
+    },
+    "22|lemene": {
+      "latitude": 48.2837,
+      "longitude": -2.5144,
+      "communeCode": "22046"
+    },
+    "22|treveneuc": {
+      "latitude": 48.6599,
+      "longitude": -2.8733,
+      "communeCode": "22377"
+    },
+    "22|pledeliac": {
+      "latitude": 48.4645,
+      "longitude": -2.3675,
+      "communeCode": "22175"
+    },
+    "22|jugonleslacs": {
+      "latitude": 48.4014,
+      "longitude": -2.3217,
+      "communeCode": "22084"
+    },
+    "22|bobital": {
+      "latitude": 48.4133,
+      "longitude": -2.098,
+      "communeCode": "22008"
+    },
+    "22|lannion": {
+      "latitude": 48.7454,
+      "longitude": -3.4697,
+      "communeCode": "22113"
+    },
+    "22|lanvollon": {
+      "latitude": 48.6342,
+      "longitude": -2.9913,
+      "communeCode": "22121"
+    },
+    "22|plumaudan": {
+      "latitude": 48.3542,
+      "longitude": -2.1179,
+      "communeCode": "22239"
+    },
+    "23|lasouterraine": {
+      "latitude": 46.2308,
+      "longitude": 1.4743,
+      "communeCode": "23176"
+    },
+    "23|saintmauricelasouterraine": {
+      "latitude": 46.2105,
+      "longitude": 1.4234,
+      "communeCode": "23219"
+    },
+    "23|peyratlanoniere": {
+      "latitude": 46.0758,
+      "longitude": 2.2522,
+      "communeCode": "23151"
+    },
+    "24|coulounieixchamiers": {
+      "latitude": 45.1712,
+      "longitude": 0.6861,
+      "communeCode": "24138"
+    },
+    "25|valdahon": {
+      "latitude": 47.1643,
+      "longitude": 6.3332,
+      "communeCode": "25578"
+    },
+    "25|herimoncourt": {
+      "latitude": 47.4358,
+      "longitude": 6.8868,
+      "communeCode": "25304"
+    },
+    "25|epeugney": {
+      "latitude": 47.1291,
+      "longitude": 6.0205,
+      "communeCode": "25220"
+    },
+    "25|besancon": {
+      "latitude": 47.2602,
+      "longitude": 6.0123,
+      "communeCode": "25056"
+    },
+    "26|donzere": {
+      "latitude": 44.4347,
+      "longitude": 4.71,
+      "communeCode": "26116"
+    },
+    "26|romanssurisere": {
+      "latitude": 45.0611,
+      "longitude": 5.0477,
+      "communeCode": "26281"
+    },
+    "26|saintnazaireenroyans": {
+      "latitude": 45.0597,
+      "longitude": 5.2463,
+      "communeCode": "26320"
+    },
+    "28|saintaubindesbois": {
+      "latitude": 48.4666,
+      "longitude": 1.345,
+      "communeCode": "28325"
+    },
+    "29|saintpabu": {
+      "latitude": 48.5671,
+      "longitude": -4.6203,
+      "communeCode": "29257"
+    },
+    "29|pontlabbe": {
+      "latitude": 47.8674,
+      "longitude": -4.2174,
+      "communeCode": "29220"
+    },
+    "29|plonevezdufaou": {
+      "latitude": 48.2649,
+      "longitude": -3.8095,
+      "communeCode": "29175"
+    },
+    "29|saintpoldeleon": {
+      "latitude": 48.6743,
+      "longitude": -3.989,
+      "communeCode": "29259"
+    },
+    "29|plouvorn": {
+      "latitude": 48.5759,
+      "longitude": -4.0139,
+      "communeCode": "29210"
+    },
+    "29|saintgoazec": {
+      "latitude": 48.1546,
+      "longitude": -3.7605,
+      "communeCode": "29249"
+    },
+    "29|guipavas": {
+      "latitude": 48.4305,
+      "longitude": -4.3943,
+      "communeCode": "29075"
+    },
+    "29|locmariaplouzane": {
+      "latitude": 48.3713,
+      "longitude": -4.6533,
+      "communeCode": "29130"
+    },
+    "29|guiclan": {
+      "latitude": 48.5485,
+      "longitude": -3.9759,
+      "communeCode": "29068"
+    },
+    "29|sizun": {
+      "latitude": 48.3966,
+      "longitude": -4.0251,
+      "communeCode": "29277"
+    },
+    "29|locmelar": {
+      "latitude": 48.4533,
+      "longitude": -4.0602,
+      "communeCode": "29131"
+    },
+    "29|brest": {
+      "latitude": 48.4085,
+      "longitude": -4.4996,
+      "communeCode": "29019"
+    },
+    "29|brasparts": {
+      "latitude": 48.3185,
+      "longitude": -3.9528,
+      "communeCode": "29016"
+    },
+    "29|saintnic": {
+      "latitude": 48.2078,
+      "longitude": -4.2809,
+      "communeCode": "29256"
+    },
+    "29|plogonnec": {
+      "latitude": 48.0694,
+      "longitude": -4.1759,
+      "communeCode": "29169"
+    },
+    "29|plobannaleclesconil": {
+      "latitude": 47.8209,
+      "longitude": -4.2282,
+      "communeCode": "29165"
+    },
+    "29|pleyben": {
+      "latitude": 48.2418,
+      "longitude": -3.9783,
+      "communeCode": "29162"
+    },
+    "29|morlaix": {
+      "latitude": 48.5971,
+      "longitude": -3.8215,
+      "communeCode": "29151"
+    },
+    "29|tregourez": {
+      "latitude": 48.1053,
+      "longitude": -3.8697,
+      "communeCode": "29291"
+    },
+    "2B|biguglia": {
+      "latitude": 42.6133,
+      "longitude": 9.4401,
+      "communeCode": "2B037"
+    },
+    "30|arpaillarguesetaureillac": {
+      "latitude": 43.9985,
+      "longitude": 4.3687,
+      "communeCode": "30014"
+    },
+    "30|beaucaire": {
+      "latitude": 43.7815,
+      "longitude": 4.5912,
+      "communeCode": "30032"
+    },
+    "30|cabrieres": {
+      "latitude": 43.9079,
+      "longitude": 4.4687,
+      "communeCode": "30057"
+    },
+    "31|toulouse": {
+      "latitude": 43.6007,
+      "longitude": 1.4328,
+      "communeCode": "31555"
+    },
+    "31|plaisancedutouch": {
+      "latitude": 43.5626,
+      "longitude": 1.2833,
+      "communeCode": "31424"
+    },
+    "31|bruguieres": {
+      "latitude": 43.7258,
+      "longitude": 1.4105,
+      "communeCode": "31091"
+    },
+    "31|villenouvelle": {
+      "latitude": 43.4368,
+      "longitude": 1.6583,
+      "communeCode": "31589"
+    },
+    "31|saintmartory": {
+      "latitude": 43.1449,
+      "longitude": 0.9384,
+      "communeCode": "31503"
+    },
+    "32|condom": {
+      "latitude": 43.9653,
+      "longitude": 0.3782,
+      "communeCode": "32107"
+    },
+    "32|lislejourdain": {
+      "latitude": 43.6159,
+      "longitude": 1.0826,
+      "communeCode": "32160"
+    },
+    "33|lesartiguesdelussac": {
+      "latitude": 44.9735,
+      "longitude": -0.1427,
+      "communeCode": "33014"
+    },
+    "33|leteich": {
+      "latitude": 44.5805,
+      "longitude": -1.0234,
+      "communeCode": "33527"
+    },
+    "33|saintemilion": {
+      "latitude": 44.8947,
+      "longitude": -0.1715,
+      "communeCode": "33394"
+    },
+    "33|bordeaux": {
+      "latitude": 44.8624,
+      "longitude": -0.5848,
+      "communeCode": "33063"
+    },
+    "33|begles": {
+      "latitude": 44.803,
+      "longitude": -0.5485,
+      "communeCode": "33039"
+    },
+    "33|lesparremedoc": {
+      "latitude": 45.2796,
+      "longitude": -0.9235,
+      "communeCode": "33240"
+    },
+    "33|saintmedardenjalles": {
+      "latitude": 44.8861,
+      "longitude": -0.7823,
+      "communeCode": "33449"
+    },
+    "34|vendargues": {
+      "latitude": 43.6624,
+      "longitude": 3.9657,
+      "communeCode": "34327"
+    },
+    "34|montpellier": {
+      "latitude": 43.61,
+      "longitude": 3.8742,
+      "communeCode": "34172"
+    },
+    "34|beziers": {
+      "latitude": 43.3481,
+      "longitude": 3.2342,
+      "communeCode": "34032"
+    },
+    "34|sete": {
+      "latitude": 43.3844,
+      "longitude": 3.6441,
+      "communeCode": "34301"
+    },
+    "34|gignac": {
+      "latitude": 43.6416,
+      "longitude": 3.5661,
+      "communeCode": "34114"
+    },
+    "34|palavaslesflots": {
+      "latitude": 43.5323,
+      "longitude": 3.9346,
+      "communeCode": "34192"
+    },
+    "34|cessenonsurorb": {
+      "latitude": 43.4533,
+      "longitude": 3.0363,
+      "communeCode": "34074"
+    },
+    "34|montblanc": {
+      "latitude": 43.3775,
+      "longitude": 3.3569,
+      "communeCode": "34166"
+    },
+    "34|paulhan": {
+      "latitude": 43.5378,
+      "longitude": 3.4599,
+      "communeCode": "34194"
+    },
+    "34|lattes": {
+      "latitude": 43.567,
+      "longitude": 3.899,
+      "communeCode": "34129"
+    },
+    "35|saintmalo": {
+      "latitude": 48.6465,
+      "longitude": -2.0066,
+      "communeCode": "35288"
+    },
+    "35|lalleu": {
+      "latitude": 47.854,
+      "longitude": -1.5185,
+      "communeCode": "35140"
+    },
+    "35|louvignedebais": {
+      "latitude": 48.0531,
+      "longitude": -1.3398,
+      "communeCode": "35161"
+    },
+    "35|mouaze": {
+      "latitude": 48.2191,
+      "longitude": -1.6085,
+      "communeCode": "35197"
+    },
+    "35|lameziere": {
+      "latitude": 48.2135,
+      "longitude": -1.7504,
+      "communeCode": "35177"
+    },
+    "35|quebriac": {
+      "latitude": 48.3579,
+      "longitude": -1.8106,
+      "communeCode": "35233"
+    },
+    "35|doldebretagne": {
+      "latitude": 48.5338,
+      "longitude": -1.7467,
+      "communeCode": "35095"
+    },
+    "35|javene": {
+      "latitude": 48.3187,
+      "longitude": -1.2116,
+      "communeCode": "35137"
+    },
+    "35|janze": {
+      "latitude": 47.9439,
+      "longitude": -1.4979,
+      "communeCode": "35136"
+    },
+    "35|goven": {
+      "latitude": 48.0143,
+      "longitude": -1.8414,
+      "communeCode": "35123"
+    },
+    "35|lerheu": {
+      "latitude": 48.0971,
+      "longitude": -1.7882,
+      "communeCode": "35240"
+    },
+    "35|pleurtuit": {
+      "latitude": 48.5791,
+      "longitude": -2.0696,
+      "communeCode": "35228"
+    },
+    "35|saintjouandesguerets": {
+      "latitude": 48.6043,
+      "longitude": -1.9667,
+      "communeCode": "35284"
+    },
+    "35|laguerchedebretagne": {
+      "latitude": 47.9448,
+      "longitude": -1.2396,
+      "communeCode": "35125"
+    },
+    "35|labaussaine": {
+      "latitude": 48.3143,
+      "longitude": -1.8971,
+      "communeCode": "35017"
+    },
+    "35|saintperemarcenpoulet": {
+      "latitude": 48.5852,
+      "longitude": -1.9281,
+      "communeCode": "35306"
+    },
+    "35|vernsurseiche": {
+      "latitude": 48.0458,
+      "longitude": -1.6082,
+      "communeCode": "35352"
+    },
+    "35|rennes": {
+      "latitude": 48.1159,
+      "longitude": -1.6884,
+      "communeCode": "35238"
+    },
+    "36|tendu": {
+      "latitude": 46.6527,
+      "longitude": 1.5662,
+      "communeCode": "36219"
+    },
+    "37|lignieresdetouraine": {
+      "latitude": 47.2952,
+      "longitude": 0.4147,
+      "communeCode": "37128"
+    },
+    "37|blere": {
+      "latitude": 47.3011,
+      "longitude": 0.9848,
+      "communeCode": "37027"
+    },
+    "38|saintbueil": {
+      "latitude": 45.475,
+      "longitude": 5.6807,
+      "communeCode": "38372"
+    },
+    "38|grenoble": {
+      "latitude": 45.1842,
+      "longitude": 5.7155,
+      "communeCode": "38185"
+    },
+    "38|saintchef": {
+      "latitude": 45.6401,
+      "longitude": 5.3619,
+      "communeCode": "38374"
+    },
+    "38|saintjeandemoirans": {
+      "latitude": 45.3338,
+      "longitude": 5.5848,
+      "communeCode": "38400"
+    },
+    "38|saintmartindheres": {
+      "latitude": 45.1782,
+      "longitude": 5.7646,
+      "communeCode": "38421"
+    },
+    "38|dolomieu": {
+      "latitude": 45.6179,
+      "longitude": 5.4759,
+      "communeCode": "38148"
+    },
+    "40|angresse": {
+      "latitude": 43.6591,
+      "longitude": -1.3624,
+      "communeCode": "40004"
+    },
+    "40|soustons": {
+      "latitude": 43.754,
+      "longitude": -1.3305,
+      "communeCode": "40310"
+    },
+    "40|narrosse": {
+      "latitude": 43.6924,
+      "longitude": -1.005,
+      "communeCode": "40202"
+    },
+    "40|saintsever": {
+      "latitude": 43.7646,
+      "longitude": -0.5612,
+      "communeCode": "40282"
+    },
+    "40|capbreton": {
+      "latitude": 43.6311,
+      "longitude": -1.4289,
+      "communeCode": "40065"
+    },
+    "40|morcenxlanouvelle": {
+      "latitude": 44.0318,
+      "longitude": -0.9147,
+      "communeCode": "40197"
+    },
+    "41|mer": {
+      "latitude": 47.7123,
+      "longitude": 1.5051,
+      "communeCode": "41136"
+    },
+    "41|lunay": {
+      "latitude": 47.8097,
+      "longitude": 0.9029,
+      "communeCode": "41120"
+    },
+    "42|roanne": {
+      "latitude": 46.0443,
+      "longitude": 4.0797,
+      "communeCode": "42187"
+    },
+    "42|saintetienne": {
+      "latitude": 45.4241,
+      "longitude": 4.3665,
+      "communeCode": "42218"
+    },
+    "42|lhopitallegrand": {
+      "latitude": 45.5875,
+      "longitude": 4.1957,
+      "communeCode": "42108"
+    },
+    "42|fraisses": {
+      "latitude": 45.3837,
+      "longitude": 4.2598,
+      "communeCode": "42099"
+    },
+    "43|saintferreoldauroure": {
+      "latitude": 45.3594,
+      "longitude": 4.2597,
+      "communeCode": "43184"
+    },
+    "43|dunieres": {
+      "latitude": 45.216,
+      "longitude": 4.3426,
+      "communeCode": "43087"
+    },
+    "44|lachapelleheulin": {
+      "latitude": 47.1745,
+      "longitude": -1.3468,
+      "communeCode": "44032"
+    },
+    "44|lachevroliere": {
+      "latitude": 47.0908,
+      "longitude": -1.5965,
+      "communeCode": "44041"
+    },
+    "44|besne": {
+      "latitude": 47.3828,
+      "longitude": -2.0703,
+      "communeCode": "44013"
+    },
+    "44|nantes": {
+      "latitude": 47.2382,
+      "longitude": -1.5603,
+      "communeCode": "44109"
+    },
+    "44|coueron": {
+      "latitude": 47.2391,
+      "longitude": -1.7472,
+      "communeCode": "44047"
+    },
+    "44|pontsaintmartin": {
+      "latitude": 47.1266,
+      "longitude": -1.5683,
+      "communeCode": "44130"
+    },
+    "44|saintphilbertdegrandlieu": {
+      "latitude": 47.0689,
+      "longitude": -1.6443,
+      "communeCode": "44188"
+    },
+    "44|saintjeandeboiseau": {
+      "latitude": 47.1919,
+      "longitude": -1.7198,
+      "communeCode": "44166"
+    },
+    "44|saintluminedecoutais": {
+      "latitude": 47.0578,
+      "longitude": -1.7235,
+      "communeCode": "44174"
+    },
+    "44|avessac": {
+      "latitude": 47.645,
+      "longitude": -1.9724,
+      "communeCode": "44007"
+    },
+    "44|saintviaud": {
+      "latitude": 47.2418,
+      "longitude": -1.987,
+      "communeCode": "44192"
+    },
+    "44|divattesurloire": {
+      "latitude": 47.2789,
+      "longitude": -1.3386,
+      "communeCode": "44029"
+    },
+    "44|chauve": {
+      "latitude": 47.1602,
+      "longitude": -2.0132,
+      "communeCode": "44038"
+    },
+    "44|heric": {
+      "latitude": 47.4208,
+      "longitude": -1.6404,
+      "communeCode": "44073"
+    },
+    "44|montoirdebretagne": {
+      "latitude": 47.3238,
+      "longitude": -2.1539,
+      "communeCode": "44103"
+    },
+    "44|hautegoulaine": {
+      "latitude": 47.1951,
+      "longitude": -1.4097,
+      "communeCode": "44071"
+    },
+    "44|saintherblain": {
+      "latitude": 47.2246,
+      "longitude": -1.6306,
+      "communeCode": "44162"
+    },
+    "44|reze": {
+      "latitude": 47.1733,
+      "longitude": -1.5573,
+      "communeCode": "44143"
+    },
+    "44|lameillerayedebretagne": {
+      "latitude": 47.5651,
+      "longitude": -1.3918,
+      "communeCode": "44095"
+    },
+    "44|derval": {
+      "latitude": 47.6546,
+      "longitude": -1.6732,
+      "communeCode": "44051"
+    },
+    "44|blain": {
+      "latitude": 47.4562,
+      "longitude": -1.7817,
+      "communeCode": "44015"
+    },
+    "44|vieillevigne": {
+      "latitude": 46.9702,
+      "longitude": -1.4172,
+      "communeCode": "44216"
+    },
+    "44|pornic": {
+      "latitude": 47.1302,
+      "longitude": -2.0569,
+      "communeCode": "44131"
+    },
+    "44|portsaintpere": {
+      "latitude": 47.1383,
+      "longitude": -1.7674,
+      "communeCode": "44133"
+    },
+    "44|saintnicolasderedon": {
+      "latitude": 47.6364,
+      "longitude": -2.0522,
+      "communeCode": "44185"
+    },
+    "44|lebignon": {
+      "latitude": 47.1,
+      "longitude": -1.5048,
+      "communeCode": "44014"
+    },
+    "45|chevillonsurhuillard": {
+      "latitude": 47.9679,
+      "longitude": 2.6232,
+      "communeCode": "45092"
+    },
+    "45|cercottes": {
+      "latitude": 47.9892,
+      "longitude": 1.9021,
+      "communeCode": "45062"
+    },
+    "45|courtenay": {
+      "latitude": 48.0285,
+      "longitude": 3.0646,
+      "communeCode": "45115"
+    },
+    "45|fleurylesaubrais": {
+      "latitude": 47.9449,
+      "longitude": 1.9223,
+      "communeCode": "45147"
+    },
+    "45|neuvyensullias": {
+      "latitude": 47.7767,
+      "longitude": 2.245,
+      "communeCode": "45226"
+    },
+    "46|beduer": {
+      "latitude": 44.572,
+      "longitude": 1.9232,
+      "communeCode": "46021"
+    },
+    "47|casteljaloux": {
+      "latitude": 44.3103,
+      "longitude": 0.0894,
+      "communeCode": "47052"
+    },
+    "47|agen": {
+      "latitude": 44.201,
+      "longitude": 0.6302,
+      "communeCode": "47001"
+    },
+    "48|chadenet": {
+      "latitude": 44.5081,
+      "longitude": 3.6415,
+      "communeCode": "48037"
+    },
+    "49|baugeenanjou": {
+      "latitude": 47.5598,
+      "longitude": -0.1143,
+      "communeCode": "49018"
+    },
+    "49|briollay": {
+      "latitude": 47.5758,
+      "longitude": -0.4954,
+      "communeCode": "49048"
+    },
+    "49|beaupreauenmauges": {
+      "latitude": 47.2028,
+      "longitude": -0.9844,
+      "communeCode": "49023"
+    },
+    "49|rivesduloirenanjou": {
+      "latitude": 47.5572,
+      "longitude": -0.4448,
+      "communeCode": "49377"
+    },
+    "49|angers": {
+      "latitude": 47.4819,
+      "longitude": -0.5629,
+      "communeCode": "49007"
+    },
+    "49|allonnes": {
+      "latitude": 47.3069,
+      "longitude": 0.0081,
+      "communeCode": "49002"
+    },
+    "49|lapossonniere": {
+      "latitude": 47.3848,
+      "longitude": -0.7059,
+      "communeCode": "49247"
+    },
+    "50|saintlo": {
+      "latitude": 49.1123,
+      "longitude": -1.0812,
+      "communeCode": "50502"
+    },
+    "50|tirepiedsursee": {
+      "latitude": 48.721,
+      "longitude": -1.2756,
+      "communeCode": "50597"
+    },
+    "51|vitrylefrancois": {
+      "latitude": 48.7292,
+      "longitude": 4.5947,
+      "communeCode": "51649"
+    },
+    "51|reims": {
+      "latitude": 49.2535,
+      "longitude": 4.0551,
+      "communeCode": "51454"
+    },
+    "51|tinqueux": {
+      "latitude": 49.2488,
+      "longitude": 3.9895,
+      "communeCode": "51573"
+    },
+    "53|saintjeansurmayenne": {
+      "latitude": 48.1422,
+      "longitude": -0.7452,
+      "communeCode": "53229"
+    },
+    "53|entrammes": {
+      "latitude": 47.9924,
+      "longitude": -0.7149,
+      "communeCode": "53094"
+    },
+    "53|mayenne": {
+      "latitude": 48.3066,
+      "longitude": -0.614,
+      "communeCode": "53147"
+    },
+    "53|chailland": {
+      "latitude": 48.2269,
+      "longitude": -0.8647,
+      "communeCode": "53048"
+    },
+    "53|loironruille": {
+      "latitude": 48.062,
+      "longitude": -0.942,
+      "communeCode": "53137"
+    },
+    "53|bonchampleslaval": {
+      "latitude": 48.0715,
+      "longitude": -0.6996,
+      "communeCode": "53034"
+    },
+    "53|cosselevivien": {
+      "latitude": 47.9452,
+      "longitude": -0.9284,
+      "communeCode": "53077"
+    },
+    "54|nancy": {
+      "latitude": 48.6881,
+      "longitude": 6.1734,
+      "communeCode": "54395"
+    },
+    "54|vezelise": {
+      "latitude": 48.4838,
+      "longitude": 6.0961,
+      "communeCode": "54563"
+    },
+    "55|varennesenargonne": {
+      "latitude": 49.2299,
+      "longitude": 5.0131,
+      "communeCode": "55527"
+    },
+    "55|revignysurornain": {
+      "latitude": 48.8268,
+      "longitude": 4.9769,
+      "communeCode": "55427"
+    },
+    "55|bellevillesurmeuse": {
+      "latitude": 49.1798,
+      "longitude": 5.3976,
+      "communeCode": "55043"
+    },
+    "56|ambon": {
+      "latitude": 47.5599,
+      "longitude": -2.5365,
+      "communeCode": "56002"
+    },
+    "56|plumeliaubieuzy": {
+      "latitude": 47.9726,
+      "longitude": -2.9896,
+      "communeCode": "56173"
+    },
+    "56|plouhinec": {
+      "latitude": 47.6909,
+      "longitude": -3.2399,
+      "communeCode": "56169"
+    },
+    "56|malguenac": {
+      "latitude": 48.0669,
+      "longitude": -3.0593,
+      "communeCode": "56125"
+    },
+    "56|saintthuriau": {
+      "latitude": 48.02,
+      "longitude": -2.9438,
+      "communeCode": "56237"
+    },
+    "56|lorient": {
+      "latitude": 47.7494,
+      "longitude": -3.3799,
+      "communeCode": "56121"
+    },
+    "56|malansac": {
+      "latitude": 47.6887,
+      "longitude": -2.3091,
+      "communeCode": "56123"
+    },
+    "56|locmariagrandchamp": {
+      "latitude": 47.76,
+      "longitude": -2.7899,
+      "communeCode": "56115"
+    },
+    "56|pluvigner": {
+      "latitude": 47.7821,
+      "longitude": -3.0204,
+      "communeCode": "56177"
+    },
+    "56|guenin": {
+      "latitude": 47.9007,
+      "longitude": -2.9669,
+      "communeCode": "56074"
+    },
+    "56|evellys": {
+      "latitude": 47.9714,
+      "longitude": -2.8675,
+      "communeCode": "56144"
+    },
+    "56|questembert": {
+      "latitude": 47.6643,
+      "longitude": -2.4348,
+      "communeCode": "56184"
+    },
+    "56|limerzel": {
+      "latitude": 47.6391,
+      "longitude": -2.36,
+      "communeCode": "56111"
+    },
+    "56|saintjeanbrevelay": {
+      "latitude": 47.8314,
+      "longitude": -2.7243,
+      "communeCode": "56222"
+    },
+    "56|augan": {
+      "latitude": 47.9109,
+      "longitude": -2.2722,
+      "communeCode": "56006"
+    },
+    "56|vannes": {
+      "latitude": 47.6577,
+      "longitude": -2.7485,
+      "communeCode": "56260"
+    },
+    "56|moreac": {
+      "latitude": 47.9306,
+      "longitude": -2.8001,
+      "communeCode": "56140"
+    },
+    "56|locmine": {
+      "latitude": 47.8803,
+      "longitude": -2.8384,
+      "communeCode": "56117"
+    },
+    "56|saintbarthelemy": {
+      "latitude": 47.9277,
+      "longitude": -3.0413,
+      "communeCode": "56207"
+    },
+    "57|sarreinsming": {
+      "latitude": 49.0911,
+      "longitude": 7.1193,
+      "communeCode": "57633"
+    },
+    "57|entrange": {
+      "latitude": 49.4145,
+      "longitude": 6.1136,
+      "communeCode": "57194"
+    },
+    "57|metz": {
+      "latitude": 49.1048,
+      "longitude": 6.1962,
+      "communeCode": "57463"
+    },
+    "57|florange": {
+      "latitude": 49.3284,
+      "longitude": 6.1233,
+      "communeCode": "57221"
+    },
+    "58|varennesvauzelles": {
+      "latitude": 47.0381,
+      "longitude": 3.1447,
+      "communeCode": "58303"
+    },
+    "58|charrin": {
+      "latitude": 46.7993,
+      "longitude": 3.599,
+      "communeCode": "58060"
+    },
+    "58|fourchambault": {
+      "latitude": 47.0159,
+      "longitude": 3.0932,
+      "communeCode": "58117"
+    },
+    "58|nevers": {
+      "latitude": 46.9852,
+      "longitude": 3.1598,
+      "communeCode": "58194"
+    },
+    "58|sermoisesurloire": {
+      "latitude": 46.9442,
+      "longitude": 3.1877,
+      "communeCode": "58278"
+    },
+    "58|saintpierrelemoutier": {
+      "latitude": 46.7915,
+      "longitude": 3.1374,
+      "communeCode": "58264"
+    },
+    "58|marzy": {
+      "latitude": 46.9865,
+      "longitude": 3.0942,
+      "communeCode": "58160"
+    },
+    "59|raimbeaucourt": {
+      "latitude": 50.4369,
+      "longitude": 3.1024,
+      "communeCode": "59489"
+    },
+    "59|lesquin": {
+      "latitude": 50.5904,
+      "longitude": 3.1132,
+      "communeCode": "59343"
+    },
+    "59|bousbecque": {
+      "latitude": 50.7646,
+      "longitude": 3.0782,
+      "communeCode": "59098"
+    },
+    "59|bruaysurlescaut": {
+      "latitude": 50.3967,
+      "longitude": 3.5382,
+      "communeCode": "59112"
+    },
+    "59|maubeuge": {
+      "latitude": 50.2834,
+      "longitude": 3.9611,
+      "communeCode": "59392"
+    },
+    "59|halluin": {
+      "latitude": 50.7759,
+      "longitude": 3.1257,
+      "communeCode": "59279"
+    },
+    "59|lille": {
+      "latitude": 50.6311,
+      "longitude": 3.0468,
+      "communeCode": "59350"
+    },
+    "59|braydunes": {
+      "latitude": 51.0747,
+      "longitude": 2.5267,
+      "communeCode": "59107"
+    },
+    "59|dunkerque": {
+      "latitude": 51.0183,
+      "longitude": 2.3431,
+      "communeCode": "59183"
+    },
+    "59|hallenneslezhaubourdin": {
+      "latitude": 50.6131,
+      "longitude": 2.9553,
+      "communeCode": "59278"
+    },
+    "59|haveluy": {
+      "latitude": 50.356,
+      "longitude": 3.4016,
+      "communeCode": "59292"
+    },
+    "59|loonplage": {
+      "latitude": 51.0018,
+      "longitude": 2.2183,
+      "communeCode": "59359"
+    },
+    "59|lewarde": {
+      "latitude": 50.3364,
+      "longitude": 3.1682,
+      "communeCode": "59345"
+    },
+    "59|neuvillesaintremy": {
+      "latitude": 50.187,
+      "longitude": 3.2202,
+      "communeCode": "59428"
+    },
+    "59|ghyvelde": {
+      "latitude": 51.0331,
+      "longitude": 2.5213,
+      "communeCode": "59260"
+    },
+    "59|saintsylvestrecappel": {
+      "latitude": 50.7768,
+      "longitude": 2.55,
+      "communeCode": "59546"
+    },
+    "59|montignyenostrevent": {
+      "latitude": 50.3685,
+      "longitude": 3.1833,
+      "communeCode": "59414"
+    },
+    "60|thourotte": {
+      "latitude": 49.4789,
+      "longitude": 2.8803,
+      "communeCode": "60636"
+    },
+    "60|feuquieres": {
+      "latitude": 49.6511,
+      "longitude": 1.8455,
+      "communeCode": "60233"
+    },
+    "60|wavignies": {
+      "latitude": 49.5483,
+      "longitude": 2.3569,
+      "communeCode": "60701"
+    },
+    "61|argentan": {
+      "latitude": 48.7263,
+      "longitude": -0.013,
+      "communeCode": "61006"
+    },
+    "61|briouze": {
+      "latitude": 48.7084,
+      "longitude": -0.3852,
+      "communeCode": "61063"
+    },
+    "61|laigle": {
+      "latitude": 48.7566,
+      "longitude": 0.6118,
+      "communeCode": "61214"
+    },
+    "62|libercourt": {
+      "latitude": 50.4835,
+      "longitude": 3.0031,
+      "communeCode": "62907"
+    },
+    "62|noyellessouslens": {
+      "latitude": 50.4295,
+      "longitude": 2.8764,
+      "communeCode": "62628"
+    },
+    "62|beuvrequen": {
+      "latitude": 50.7978,
+      "longitude": 1.6755,
+      "communeCode": "62125"
+    },
+    "62|bruaylabuissiere": {
+      "latitude": 50.4891,
+      "longitude": 2.5505,
+      "communeCode": "62178"
+    },
+    "62|saintecatherine": {
+      "latitude": 50.3163,
+      "longitude": 2.7625,
+      "communeCode": "62744"
+    },
+    "62|auchel": {
+      "latitude": 50.5108,
+      "longitude": 2.4656,
+      "communeCode": "62048"
+    },
+    "62|habarcq": {
+      "latitude": 50.31,
+      "longitude": 2.6035,
+      "communeCode": "62399"
+    },
+    "62|norrentfontes": {
+      "latitude": 50.5899,
+      "longitude": 2.4096,
+      "communeCode": "62620"
+    },
+    "62|lumbres": {
+      "latitude": 50.7059,
+      "longitude": 2.1169,
+      "communeCode": "62534"
+    },
+    "62|nuxlesmines": {
+      "latitude": 50.4757,
+      "longitude": 2.6645,
+      "communeCode": "62617"
+    },
+    "62|beaumetzlesloges": {
+      "latitude": 50.2463,
+      "longitude": 2.6608,
+      "communeCode": "62097"
+    },
+    "62|blendecques": {
+      "latitude": 50.7183,
+      "longitude": 2.2816,
+      "communeCode": "62139"
+    },
+    "63|clermontferrand": {
+      "latitude": 45.787,
+      "longitude": 3.1127,
+      "communeCode": "63113"
+    },
+    "63|lesmartresdartiere": {
+      "latitude": 45.8306,
+      "longitude": 3.2617,
+      "communeCode": "63213"
+    },
+    "63|maringues": {
+      "latitude": 45.922,
+      "longitude": 3.3435,
+      "communeCode": "63210"
+    },
+    "63|cournondauvergne": {
+      "latitude": 45.742,
+      "longitude": 3.1885,
+      "communeCode": "63124"
+    },
+    "64|bayonne": {
+      "latitude": 43.4844,
+      "longitude": -1.4611,
+      "communeCode": "64102"
+    },
+    "64|cambolesbains": {
+      "latitude": 43.3622,
+      "longitude": -1.3886,
+      "communeCode": "64160"
+    },
+    "64|mourenx": {
+      "latitude": 43.374,
+      "longitude": -0.6156,
+      "communeCode": "64410"
+    },
+    "65|bagneresdebigorre": {
+      "latitude": 42.9686,
+      "longitude": 0.1298,
+      "communeCode": "65059"
+    },
+    "66|eyne": {
+      "latitude": 42.4544,
+      "longitude": 2.111,
+      "communeCode": "66075"
+    },
+    "67|strasbourg": {
+      "latitude": 48.5691,
+      "longitude": 7.7621,
+      "communeCode": "67482"
+    },
+    "68|rosenau": {
+      "latitude": 47.6404,
+      "longitude": 7.5433,
+      "communeCode": "68286"
+    },
+    "68|mulhouse": {
+      "latitude": 47.7526,
+      "longitude": 7.3255,
+      "communeCode": "68224"
+    },
+    "69|lyon": {
+      "latitude": 45.758,
+      "longitude": 4.8351,
+      "communeCode": "69123"
+    },
+    "69|tarare": {
+      "latitude": 45.9071,
+      "longitude": 4.4302,
+      "communeCode": "69243"
+    },
+    "69|villefranchesursaone": {
+      "latitude": 45.9837,
+      "longitude": 4.726,
+      "communeCode": "69264"
+    },
+    "69|saintgermainaumontdor": {
+      "latitude": 45.8842,
+      "longitude": 4.8036,
+      "communeCode": "69207"
+    },
+    "69|villiemorgon": {
+      "latitude": 46.1612,
+      "longitude": 4.6621,
+      "communeCode": "69267"
+    },
+    "70|saulx": {
+      "latitude": 47.6945,
+      "longitude": 6.2785,
+      "communeCode": "70478"
+    },
+    "70|laromaine": {
+      "latitude": 47.5381,
+      "longitude": 5.8911,
+      "communeCode": "70418"
+    },
+    "71|charolles": {
+      "latitude": 46.4508,
+      "longitude": 4.2736,
+      "communeCode": "71106"
+    },
+    "71|macon": {
+      "latitude": 46.3265,
+      "longitude": 4.8083,
+      "communeCode": "71270"
+    },
+    "71|savignyenrevermont": {
+      "latitude": 46.6356,
+      "longitude": 5.3898,
+      "communeCode": "71506"
+    },
+    "72|lemans": {
+      "latitude": 47.9819,
+      "longitude": 0.1957,
+      "communeCode": "72181"
+    },
+    "72|neuvillalais": {
+      "latitude": 48.1543,
+      "longitude": -0.0064,
+      "communeCode": "72216"
+    },
+    "72|yvrelepolin": {
+      "latitude": 47.8376,
+      "longitude": 0.1563,
+      "communeCode": "72385"
+    },
+    "73|gillysurisere": {
+      "latitude": 45.6549,
+      "longitude": 6.3487,
+      "communeCode": "73124"
+    },
+    "73|saintcolombandesvillards": {
+      "latitude": 45.2542,
+      "longitude": 6.1911,
+      "communeCode": "73230"
+    },
+    "73|montmelian": {
+      "latitude": 45.5071,
+      "longitude": 6.0564,
+      "communeCode": "73171"
+    },
+    "73|gresysuraix": {
+      "latitude": 45.7259,
+      "longitude": 5.936,
+      "communeCode": "73128"
+    },
+    "73|laravoire": {
+      "latitude": 45.5552,
+      "longitude": 5.9579,
+      "communeCode": "73213"
+    },
+    "73|viviersdulac": {
+      "latitude": 45.6503,
+      "longitude": 5.8926,
+      "communeCode": "73328"
+    },
+    "73|albertville": {
+      "latitude": 45.6647,
+      "longitude": 6.41,
+      "communeCode": "73011"
+    },
+    "74|epagnymetztessy": {
+      "latitude": 45.943,
+      "longitude": 6.0934,
+      "communeCode": "74112"
+    },
+    "75|paris": {
+      "latitude": 48.8589,
+      "longitude": 2.347,
+      "communeCode": "75056"
+    },
+    "76|aumale": {
+      "latitude": 49.7725,
+      "longitude": 1.7555,
+      "communeCode": "76035"
+    },
+    "76|canybarville": {
+      "latitude": 49.78,
+      "longitude": 0.6314,
+      "communeCode": "76159"
+    },
+    "76|rouen": {
+      "latitude": 49.4412,
+      "longitude": 1.0912,
+      "communeCode": "76540"
+    },
+    "76|dieppe": {
+      "latitude": 49.9199,
+      "longitude": 1.0838,
+      "communeCode": "76217"
+    },
+    "77|gretzarmainvilliers": {
+      "latitude": 48.7536,
+      "longitude": 2.7272,
+      "communeCode": "77215"
+    },
+    "78|velizyvillacoublay": {
+      "latitude": 48.784,
+      "longitude": 2.1956,
+      "communeCode": "78640"
+    },
+    "79|bressuire": {
+      "latitude": 46.8654,
+      "longitude": -0.4733,
+      "communeCode": "79049"
+    },
+    "79|saintvarent": {
+      "latitude": 46.8913,
+      "longitude": -0.2199,
+      "communeCode": "79299"
+    },
+    "80|querrieu": {
+      "latitude": 49.9394,
+      "longitude": 2.4114,
+      "communeCode": "80650"
+    },
+    "80|roisel": {
+      "latitude": 49.9418,
+      "longitude": 3.0973,
+      "communeCode": "80677"
+    },
+    "80|conty": {
+      "latitude": 49.7489,
+      "longitude": 2.1476,
+      "communeCode": "80211"
+    },
+    "80|curlu": {
+      "latitude": 49.965,
+      "longitude": 2.8141,
+      "communeCode": "80231"
+    },
+    "80|corbie": {
+      "latitude": 49.9216,
+      "longitude": 2.4975,
+      "communeCode": "80212"
+    },
+    "80|ault": {
+      "latitude": 50.0943,
+      "longitude": 1.4437,
+      "communeCode": "80039"
+    },
+    "80|amiens": {
+      "latitude": 49.8987,
+      "longitude": 2.2847,
+      "communeCode": "80021"
+    },
+    "80|ovillerslaboisselle": {
+      "latitude": 50.0308,
+      "longitude": 2.6975,
+      "communeCode": "80615"
+    },
+    "80|condefolie": {
+      "latitude": 50.0038,
+      "longitude": 2.0237,
+      "communeCode": "80205"
+    },
+    "80|abbeville": {
+      "latitude": 50.1101,
+      "longitude": 1.8319,
+      "communeCode": "80001"
+    },
+    "80|poulainville": {
+      "latitude": 49.9591,
+      "longitude": 2.3047,
+      "communeCode": "80639"
+    },
+    "81|castres": {
+      "latitude": 43.6132,
+      "longitude": 2.2448,
+      "communeCode": "81065"
+    },
+    "81|graulhet": {
+      "latitude": 43.7592,
+      "longitude": 1.9976,
+      "communeCode": "81105"
+    },
+    "82|caussade": {
+      "latitude": 44.1582,
+      "longitude": 1.5426,
+      "communeCode": "82037"
+    },
+    "82|montech": {
+      "latitude": 43.9623,
+      "longitude": 1.2363,
+      "communeCode": "82125"
+    },
+    "82|monbequi": {
+      "latitude": 43.8907,
+      "longitude": 1.2322,
+      "communeCode": "82114"
+    },
+    "83|toulon": {
+      "latitude": 43.1364,
+      "longitude": 5.9334,
+      "communeCode": "83137"
+    },
+    "83|lepradet": {
+      "latitude": 43.0984,
+      "longitude": 6.0214,
+      "communeCode": "83098"
+    },
+    "83|lacrau": {
+      "latitude": 43.1706,
+      "longitude": 6.0923,
+      "communeCode": "83047"
+    },
+    "83|hyeres": {
+      "latitude": 43.1139,
+      "longitude": 6.2357,
+      "communeCode": "83069"
+    },
+    "83|laseynesurmer": {
+      "latitude": 43.0837,
+      "longitude": 5.8789,
+      "communeCode": "83126"
+    },
+    "83|fayence": {
+      "latitude": 43.6118,
+      "longitude": 6.6762,
+      "communeCode": "83055"
+    },
+    "83|saintemaxime": {
+      "latitude": 43.3584,
+      "longitude": 6.6139,
+      "communeCode": "83115"
+    },
+    "84|perneslesfontaines": {
+      "latitude": 43.9966,
+      "longitude": 5.0289,
+      "communeCode": "84088"
+    },
+    "85|leslandesgenusson": {
+      "latitude": 46.9697,
+      "longitude": -1.1254,
+      "communeCode": "85119"
+    },
+    "85|sainteflaivedesloups": {
+      "latitude": 46.6068,
+      "longitude": -1.5786,
+      "communeCode": "85211"
+    },
+    "85|lechampsaintpere": {
+      "latitude": 46.5121,
+      "longitude": -1.3396,
+      "communeCode": "85050"
+    },
+    "85|fontenaylecomte": {
+      "latitude": 46.4587,
+      "longitude": -0.7887,
+      "communeCode": "85092"
+    },
+    "85|labruffiere": {
+      "latitude": 47.0143,
+      "longitude": -1.1816,
+      "communeCode": "85039"
+    },
+    "85|saintmichelenlherm": {
+      "latitude": 46.3405,
+      "longitude": -1.2531,
+      "communeCode": "85255"
+    },
+    "86|nieuillespoir": {
+      "latitude": 46.491,
+      "longitude": 0.4589,
+      "communeCode": "86178"
+    },
+    "87|saintauvent": {
+      "latitude": 45.8107,
+      "longitude": 0.9237,
+      "communeCode": "87135"
+    },
+    "87|saintjunien": {
+      "latitude": 45.8965,
+      "longitude": 0.8853,
+      "communeCode": "87154"
+    },
+    "87|glandon": {
+      "latitude": 45.4715,
+      "longitude": 1.2158,
+      "communeCode": "87071"
+    },
+    "87|folles": {
+      "latitude": 46.1239,
+      "longitude": 1.4522,
+      "communeCode": "87067"
+    },
+    "87|limoges": {
+      "latitude": 45.8567,
+      "longitude": 1.226,
+      "communeCode": "87085"
+    },
+    "87|saintjouvent": {
+      "latitude": 45.9555,
+      "longitude": 1.2086,
+      "communeCode": "87152"
+    },
+    "88|epinal": {
+      "latitude": 48.1637,
+      "longitude": 6.4867,
+      "communeCode": "88160"
+    },
+    "88|remiremont": {
+      "latitude": 48.0037,
+      "longitude": 6.581,
+      "communeCode": "88383"
+    },
+    "88|fraize": {
+      "latitude": 48.1876,
+      "longitude": 7.0268,
+      "communeCode": "88181"
+    },
+    "88|senones": {
+      "latitude": 48.4036,
+      "longitude": 6.9609,
+      "communeCode": "88451"
+    },
+    "88|vittel": {
+      "latitude": 48.2062,
+      "longitude": 5.9552,
+      "communeCode": "88516"
+    },
+    "89|vinneuf": {
+      "latitude": 48.353,
+      "longitude": 3.144,
+      "communeCode": "89480"
+    },
+    "89|champssuryonne": {
+      "latitude": 47.7496,
+      "longitude": 3.6047,
+      "communeCode": "89077"
+    },
+    "91|saintmichelsurorge": {
+      "latitude": 48.6326,
+      "longitude": 2.313,
+      "communeCode": "91570"
+    },
+    "91|evrycourcouronnes": {
+      "latitude": 48.6287,
+      "longitude": 2.4313,
+      "communeCode": "91228"
+    },
+    "92|issylesmoulineaux": {
+      "latitude": 48.824,
+      "longitude": 2.2628,
+      "communeCode": "92040"
+    },
+    "92|boulognebillancourt": {
+      "latitude": 48.8375,
+      "longitude": 2.2429,
+      "communeCode": "92012"
+    },
+    "92|nanterre": {
+      "latitude": 48.8974,
+      "longitude": 2.2018,
+      "communeCode": "92050"
+    },
+    "94|lhaylesroses": {
+      "latitude": 48.7777,
+      "longitude": 2.3416,
+      "communeCode": "94038"
+    },
+    "94|vitrysurseine": {
+      "latitude": 48.7893,
+      "longitude": 2.3951,
+      "communeCode": "94081"
+    },
+    "94|saintmaurdesfosses": {
+      "latitude": 48.7999,
+      "longitude": 2.4921,
+      "communeCode": "94068"
+    },
+    "94|ivrysurseine": {
+      "latitude": 48.8125,
+      "longitude": 2.3872,
+      "communeCode": "94041"
+    },
+    "95|bouffemont": {
+      "latitude": 49.0406,
+      "longitude": 2.2995,
+      "communeCode": "95091"
+    },
+    "974|saintleu": {
+      "latitude": -21.1816,
+      "longitude": 55.3432,
+      "communeCode": "97413"
+    },
+    "974|letampon": {
+      "latitude": -21.225,
+      "longitude": 55.5701,
+      "communeCode": "97422"
+    }
+  }
+}

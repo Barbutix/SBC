@@ -37,10 +37,15 @@
       <a href="#live"><span class="quick-icon">◉</span><span>Scores live</span><b>↗</b></a>
     </section>
 
+    <section class="location-panel" aria-labelledby="location-title">
+      <div><h2 id="location-title">Le darts près de toi</h2><p data-location-status role="status">Active ta position pour retrouver les tournois et jusqu’à 10 lieux où jouer près de toi.</p><p class="location-privacy">Avec ton accord · Ta position sert aux rubriques de SBC et reste sur ton appareil.</p></div>
+      <div class="location-actions"><button type="button" data-location-activate>Utiliser ma position</button><button type="button" data-location-reset hidden>Désactiver</button></div>
+    </section>
+
     <section class="event-section" id="tournois">
       <div class="section-top"><div><span class="section-kicker">OFFICIEL, CLUBS ET RÉSEAUX SOCIAUX</span><h2>Calendriers & annonces, <em>près de chez vous.</em></h2></div><span class="big-dept">FR / 101</span></div>
       <section class="nearby-tournaments" id="nearby-tournaments" role="region" aria-roledescription="carrousel" aria-labelledby="nearby-title">
-        <div class="nearby-heading"><h3 id="nearby-title">Les tournois près de Viglain</h3><label class="nearby-range" for="nearby-radius">Rayon autour de Viglain
+        <div class="nearby-heading"><h3 id="nearby-title">Les tournois près de Viglain</h3><label class="nearby-range" for="nearby-radius"><span data-nearby-area>Rayon autour de Viglain</span>
           <select id="nearby-radius" data-nearby-radius>
             <option value="50">50 km</option><option value="100" selected>100 km</option><option value="150">150 km</option><option value="200">200 km</option><option value="300">300 km</option><option value="500">500 km</option><option value="all">France entière</option>
           </select></label></div>
@@ -98,6 +103,18 @@
 
     <section class="section club-section" id="jouer">
       <div class="section-top"><div><span class="section-kicker">CLUBS, ASSOCIATIONS & LIEUX DE JEU</span><h2>Où jouer <em>en France ?</em></h2></div><p class="section-note">Recherche par département, ville ou nom de club.</p></div>
+      <section class="nearby-tournaments nearby-clubs" id="nearby-clubs" role="region" aria-roledescription="carrousel" aria-labelledby="nearby-clubs-title" hidden>
+        <div class="nearby-heading"><h3 id="nearby-clubs-title">10 lieux où jouer près de toi</h3></div>
+        <p class="nearby-status" data-clubs-status role="status"></p>
+        <div data-clubs-slides aria-live="off"></div>
+        <div class="nearby-controls" data-clubs-controls hidden>
+          <button type="button" data-clubs-previous aria-label="Lieu précédent">‹</button>
+          <button type="button" data-clubs-pause aria-pressed="false">Pause</button>
+          <span data-clubs-count aria-label="Lieu affiché"></span>
+          <button type="button" data-clubs-next aria-label="Lieu suivant">›</button>
+        </div>
+        <p class="nearby-footnote">Jusqu’à 10 lieux selon les données disponibles · un lieu toutes les 5 secondes · confirme les horaires et les conditions d’accueil avant de te déplacer.</p>
+      </section>
       <div class="club-search-tools"><label class="search-field"><span>⌕</span><input id="club-search" type="search" inputmode="search" placeholder="Département (ex. 44), ville ou club" aria-label="Rechercher un club par département, ville ou nom"></label><span class="club-count" id="club-count" aria-live="polite">Chargement des lieux…</span></div>
       <p class="club-search-hint" id="club-hint">Saisis un département, une ville ou un nom de club pour afficher les lieux.</p>
       <div class="club-list" id="club-list" aria-live="polite" hidden></div>
@@ -156,6 +173,8 @@
   <script src="./product-carousel.js"></script>
   <script src="./product-refresh.js"></script>
   <script src="./tournament-search.js"></script>
+  <script src="./geolocation.js"></script>
+  <script src="./nearby-clubs.js"></script>
   <script src="./tournament-carousel.js"></script>
   <script src="./app.js"></script>
   <script src="./live-config.js"></script>

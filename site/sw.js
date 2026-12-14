@@ -1,5 +1,5 @@
-const CACHE_NAME = 'sullias-bull-club-shell-v26';
-const APP_SHELL = ['./', './index.html', './styles.css', './live-matches.css', './live-config.js', './live-matches.js', './app.js', './products.js', './product-carousel.js', './product-refresh.js', './tournament-search.js', './tournament-carousel.js', './local-tournaments.json', './clubs.json', './manifest.webmanifest', './assets/sbc-app-192.png', './assets/sbc-app-512.png', './assets/sbc-logo.png', './assets/sbc-background.jpg', './sources.html'];
+const CACHE_NAME = 'sullias-bull-club-shell-v27';
+const APP_SHELL = ['./', './index.html', './styles.css', './live-matches.css', './live-config.js', './live-matches.js', './app.js', './geolocation.js', './nearby-clubs.js', './club-locations.json', './products.js', './product-carousel.js', './product-refresh.js', './tournament-search.js', './tournament-carousel.js', './local-tournaments.json', './clubs.json', './manifest.webmanifest', './assets/sbc-app-192.png', './assets/sbc-app-512.png', './assets/sbc-logo.png', './assets/sbc-background.jpg', './sources.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
   self.skipWaiting();
@@ -32,7 +32,7 @@ self.addEventListener('fetch', event => {
     })());
     return;
   }
-  if (path.endsWith('/event-candidates.json') || path.endsWith('/equipment.json') || path.endsWith('/local-tournaments.json')) {
+  if (path.endsWith('/event-candidates.json') || path.endsWith('/equipment.json') || path.endsWith('/local-tournaments.json') || path.endsWith('/club-locations.json') || path.endsWith('/clubs.json')) {
     event.respondWith((async () => {
       try {
         const response = await fetch(request, {cache:'no-store'});
