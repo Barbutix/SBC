@@ -32,6 +32,9 @@ Les fiches joueurs utilisent aussi `/api/player/{id}`. Le collecteur `scripts/re
 | Soft-tip — DARTSLIVE | [DARTSLIVE OPEN](https://www.dartslive-open.jp/) et [THE WORLD](https://www.darts-theworld.com/) | Étapes, inscriptions, tableaux et résultats |
 | Live score / événements | [DartConnect TV](https://tv.dartconnect.com/) | Tableaux, résultats et statistiques des événements qui utilisent DartConnect |
 | Presse spécialisée | [DartsNews](https://dartsnews.com/) | Veille éditoriale complémentaire, notamment PDC et WDF |
+| Presse francophone | [Darts Nerd](https://www.darts-nerd.com/fr) | Actualités et résultats PDC/WDF en français |
+
+Les sept sources de la rubrique Actualités & résultats disposent chacune d’un carrousel, jusqu’à 10 publications ou pages de résultats. `scripts/refresh_news.py` collecte seulement les titres, liens, dates et images depuis les index publics, flux RSS/Atom découverts et métadonnées ; les textes complets restent chez les éditeurs. Le plan de site public PDC est consulté si son index n’est pas exploitable. Lorsque la page PDC ne fournit pas son titre, le texte du lien est présenté comme un intitulé abrégé, sans inventer de date. Le workflow `news-refresh.yml` prévoit un relevé toutes les 30 minutes puis publie `site/news.json`. Les carrousels réutilisent le contrôleur du matériel (5 s, pause au survol, au clavier, hors écran et en arrière-plan). Un clic sur un lien suspend le carrousel concerné. Les filtres Acier/Soft-tip/Médias sont conservés. Une erreur laisse le dernier relevé daté disponible ; la date de collecte ne remplace jamais une date de publication inconnue.
 
 ## Tournois locaux, départements et annonces sociales
 
