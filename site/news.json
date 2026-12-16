@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T22:24:02.262791Z",
+  "generatedAt": "2026-12-16T22:27:03.317641Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,16 +52,87 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": null,
-      "items": [],
-      "error": true
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
+      "items": [
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/16/2026-27-paddy-power-world-darts-championship---day-six-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/16/humphries-eyeing-alexandra-palace-legacy/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/15/Hunt-dumps-out-Clayton-as-Searle-wins-Ally-Pally-classic/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/15/searle-to-continue-support-for-cure-adoa-foundation-at-ally-pally/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/14/sensational-smith-sets-anderson-showdown-world-darts-championship/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/14/voltage-rediscovering-his-spark-ahead-of-ally-pally-title-tilt/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/14/entries-remain-open-for-2027-pdc-qualifying-schools/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/13/van-veen-prepares-for-world-championship-return/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "url": "https://www.pdc.tv/news/2026/december/13/emotional-greaves-hails-unforgettable-Ally-Pally-milestone/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
     },
     {
       "id": "wdf",
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -99,7 +170,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -179,7 +250,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -259,7 +330,7 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "\"The top 16, maybe some of the top 32, are protected\" – Robert Owen questions fairness of PDC system",
@@ -339,7 +410,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "updatedAt": "2026-12-16T22:27:03.317641Z",
       "items": [
         {
           "title": "Joe Hunt sort Jonny Clayton au premier tour du Mondial et défiera Archie Self",
