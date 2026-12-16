@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 import sys
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, unquote
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
@@ -16,7 +16,7 @@ from refresh_equipment import Document
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = [
     dict(id='ffd', name='Fédération Française de Darts', format='Acier', url='https://www.ffdarts.fr/', pages=['https://www.ffdarts.fr/']),
-    dict(id='pdc', name='PDC', format='Acier', url='https://www.pdc.tv/news/', pages=['https://www.pdc.tv/news', 'https://www.pdc.tv/']),
+    dict(id='pdc', name='PDC', format='Acier', url='https://www.pdc.tv/news/', pages=['https://www.pdc.tv/news', 'https://www.pdc.tv/', 'https://help.pdc.tv/news']),
     dict(id='wdf', name='World Darts Federation', format='Acier', url='https://dartswdf.com/', pages=['https://dartswdf.com/']),
     dict(id='idf', name='International Dart Federation', format='Soft-tip', url='https://www.idfdarts.org/', pages=['https://www.idfdarts.org/news']),
     dict(id='phoenix', name='Phoenix France Compétition', format='Soft-tip', url='https://phoenixfrancecompetition.fr/', pages=['https://phoenixfrancecompetition.fr/']),
@@ -35,7 +35,8 @@ def https(value, base):
 
 
 def same_host(url, base):
-    return urlsplit(url).hostname.removeprefix('www.') == urlsplit(base).hostname.removeprefix('www.')
+    a,b=urlsplit(url).hostname.removeprefix('www.'),urlsplit(base).hostname.removeprefix('www.')
+    return a==b or (a in {'pdc.tv','help.pdc.tv','tv.pdc.tv'} and b in {'pdc.tv','help.pdc.tv','tv.pdc.tv'})
 
 
 def date(value):
@@ -66,7 +67,9 @@ def item(title, url, base, published=None, image=None, kind='Actualité'):
     title, url = clean(title), https(url, base)
     if not 8 <= len(title) <= 400 or not url or not same_host(url, base):
         return None
-    return dict(title=title[:240], url=url, publishedAt=date(published), image=https(image, base) if image else None, kind=kind)
+    if urlsplit(base).hostname in {'help.pdc.tv','tv.pdc.tv'}:
+        u=urlsplit(url);url=urlunsplit(('https','www.pdc.tv',u.path,u.query,''))
+    return dict(title=title[:240], url=url, publishedAt=date(published), image=https(image, base) if image and '/emoji/' not in image else None, kind=kind)
 
 
 def parse_feed(text, base):
@@ -228,7 +231,14 @@ def sitemap_news(source, getter):
             if not title:
                 heading=next(root.find(lambda n:n.tag=='h1'),None)
                 title=heading.text() if heading else ''
-            return item(title,url,base,meta.get('article:published_time'),meta.get('og:image'))
+            generic=not title or title.strip().lower() in {'news','pdc','pdc darts'} or title.startswith('PDC Darts |')
+            if generic:
+                slug=urlsplit(url).path.rstrip('/').split('/')[-1]
+                title=clean(re.sub(r'[-_]+',' ',unquote(slug))).capitalize()
+            row=item(title,url,base,meta.get('article:published_time'),meta.get('og:image'))
+            if row and generic:
+                row['titleOrigin']='url'
+            return row
         except Exception:
             return None
     selected=sorted(urls,key=lambda url:urls[url],reverse=True)[:10]
