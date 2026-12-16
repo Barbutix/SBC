@@ -52,10 +52,11 @@
 
   function position() {
     if (!active || popup.hidden) return;
-    if (window.innerWidth <= 650) {popup.style.left='12px';popup.style.top='auto';return;}
+    const viewportWidth = document.documentElement.clientWidth;
+    if (viewportWidth <= 650) {popup.style.left='12px';popup.style.top='auto';return;}
     const anchor = active.getBoundingClientRect();
     const box = popup.getBoundingClientRect();
-    const left = Math.max(12,Math.min(anchor.left,window.innerWidth-box.width-12));
+    const left = Math.max(12,Math.min(anchor.left,viewportWidth-box.width-12));
     const below = anchor.bottom+8;
     const above = anchor.top-box.height-8;
     const top = below+box.height <= window.innerHeight-12 ? below : above >= 12 ? above : Math.max(12,window.innerHeight-box.height-12);
