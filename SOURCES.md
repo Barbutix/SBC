@@ -17,6 +17,8 @@ Le relais utilise les réponses JSON de l’interface interne du site Darts Expl
 
 Les données de démonstration sont refusées. Un champ absent ne devient pas un zéro. Une statistique mise en cache ne remplace jamais le score courant par un ancien score. L’indisponibilité des seuls détails conserve les scores disponibles ; une panne du relevé principal est signalée avec l’heure du dernier relevé reçu. La disponibilité et le contenu des données dépendent de Darts Explorer.
 
+Les fiches joueurs utilisent aussi `/api/player/{id}`. Le collecteur `scripts/refresh_player_profiles.py` vérifie l’identité et le marqueur `mock: false`, puis reproduit les agrégats du profil public : jusqu’aux 10 derniers matchs renseignés pour moyennes, scores et finishes, jusqu’à 30 matchs terminés pour les résultats, uniquement les rencontres au format legs pour les legs gagnés/perdus. Les valeurs absentes sont ignorées et la couverture partielle est indiquée. La tendance va de l’ancien au récent, la forme du récent à l’ancien. Les profils des joueurs d’aujourd’hui et demain sont relevés par `player-profiles.yml` toutes les 30 minutes (cadence GitHub Actions, susceptible de délai), enregistrés dans `site/player-profiles.json` puis publiés. Le survol, le clavier et le toucher ouvrent une fiche indépendante des rafraîchissements du live. Une panne conserve le dernier relevé avec sa date ; aucun zéro n’est inventé.
+
 ## Compétitions et actualités
 
 | Discipline / zone | Source | Usage |
