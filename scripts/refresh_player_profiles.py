@@ -1,13 +1,12 @@
 """Collect public player profiles for today's and tomorrow's fixtures (stdlib only)."""
 import concurrent.futures
 import datetime as dt
-from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
 import unicodedata
 from urllib.request import Request, urlopen
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 from zoneinfo import ZoneInfo
 
 SOURCE = "https://dartsexplorer.com"
@@ -15,51 +14,8 @@ OUTPUT = Path(__file__).resolve().parents[1] / "site/player-profiles.json"
 ID = re.compile(r"^(sp|sr):player:(\d{1,12})$")
 
 
-class Node:
-    def __init__(self, tag="", attrs=()):
-        self.tag, self.attrs, self.children = tag, dict(attrs), []
-
-    @property
-    def text(self):
-        return " ".join("".join(c if isinstance(c, str) else c.text for c in self.children).split())
-
-    def find(self, cls=None, tag=None):
-        result = []
-        for child in self.children:
-            if isinstance(child, Node):
-                if (cls is None or cls in child.attrs.get("class", "").split()) and (tag is None or tag == child.tag):
-                    result.append(child)
-                result.extend(child.find(cls, tag))
-        return result
-
-
-class Page(HTMLParser):
-    def __init__(self, html):
-        super().__init__(convert_charrefs=True)
-        self.root = Node()
-        self.stack = [self.root]
-        self.feed(html)
-
-    def handle_starttag(self, tag, attrs):
-        node = Node(tag, attrs)
-        self.stack[-1].children.append(node)
-        if tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}:
-            self.stack.append(node)
-
-    def handle_endtag(self, tag):
-        for pos in range(len(self.stack) - 1, 0, -1):
-            if self.stack[pos].tag == tag:
-                self.stack = self.stack[:pos]
-                break
-
-    def handle_data(self, data):
-        self.stack[-1].children.append(data)
-
-
-def number(value, maximum=100000):
-    match = re.search(r"\d+(?:\.\d+)?", value or "")
-    result = float(match[0]) if match else None
-    return result if result is not None and 0 <= result <= maximum else None
+def numeric(value, maximum=100000):
+    return value if isinstance(value, (int, float)) and not isinstance(value, bool) and 0 <= value <= maximum else None
 
 
 def profile_url(player):
@@ -71,50 +27,62 @@ def profile_url(player):
     return f"{SOURCE}/en/player/{slug}-{match[1]}{match[2]}"
 
 
-def parse_profile(html, player, timestamp):
-    root = Page(html).root
-    head = next(iter(root.find("player-head")), None)
-    # Confirm the identifier: a redirected/mismatched profile must never be shown.
-    if not head or not any(n.attrs.get("data-fav-id") == player["id"] for n in head.find(tag="button")):
-        raise ValueError("Player identity not confirmed")
-    name = next(iter(head.find("player-name")), None)
-    if not name or not name.text:
+def parse_profile(body, player, timestamp):
+    person = body.get("player") or {}
+    if body.get("mock") is not False or person.get("id") != player["id"] or not isinstance(body.get("matches"), list):
+        raise ValueError("Player identity or source not confirmed")
+    if not isinstance(person.get("name"), str) or not person["name"].strip():
         raise ValueError("Missing player name")
-    facts = next(iter(head.find("facts")), Node())
-    flag = next(iter(facts.find("flag")), Node())
-    stats, trend, form = {}, [], []
-    for kpi in root.find("kpi"):
-        field = lambda cls: next(iter(kpi.find(cls)), Node()).text
-        label, value, sub = field("lbl").lower(), field("val"), field("sub")
-        mapping = {"3-dart average": "average", "180s": "maximums", "100+": "scores100plus", "140+": "scores140plus", "checkout %": "checkoutPercent", "highest checkout": "highestCheckout", "win rate": "winRate"}
-        if label in mapping:
-            stats[mapping[label]] = number(value, 100 if label in {"checkout %", "win rate"} else 180 if label == "highest checkout" else 100000)
-        if label == "3-dart average":
-            stats["bestAverage"] = number(sub, 180)
-        if label == "win rate":
-            match = re.fullmatch(r"(\d+)\s*/\s*(\d+)", sub)
-            if match:
-                stats.update(wins=int(match[1]), played=int(match[2]))
-        if label == "legs":
-            match = re.fullmatch(r"(\d+)\s*:\s*(\d+)", value)
-            if match:
-                stats.update(legsWon=int(match[1]), legsLost=int(match[2]))
-    for bar in root.find("avg-bar")[:10]:
-        val = next(iter(bar.find("avg-val")), Node()).text
-        average = number(val, 180)
-        if average is not None:
-            trend.append({"average": average, "result": "W" if "w" in bar.attrs.get("class", "").split() else "L"})
-    form_node = next(iter(root.find("form")), Node())
-    form = [n.text for n in form_node.find(tag="a") if n.text in {"W", "L", "D"}][:10]
-    note = next((p.find("panel-note")[0].text for p in root.find("panel") if p.find("kpis") and p.find("panel-note")), "")
-    sample_match = re.fullmatch(r"from the last (\d+) matches", note, re.I)
-    age = re.search(r"Age:\s*(\d+)", facts.text)
-    rank = re.search(r"PDC Order of Merit:\s*#(\d+)", facts.text)
-    return {"id": player["id"], "name": name.text[:180], "aliases": [player["name"]],
-            "url": profile_url(player), "country": flag.attrs.get("aria-label", "")[:60],
-            "age": int(age[1]) if age else None, "rank": int(rank[1]) if rank else None,
-            "updatedAt": timestamp, "sample": int(sample_match[1]) if sample_match else None,
-            "stats": stats, "trend": trend, "form": form, "stale": False}
+    identifier = player["id"]
+    completed = [m for m in body["matches"] if isinstance(m, dict)
+                 and (m.get("status") in {"closed", "ended", "finished"} or m.get("matchStatus") == "ended")
+                 and any((m.get(side) or {}).get("id") == identifier for side in ("home", "away"))]
+    completed.sort(key=lambda m: m.get("start") or "", reverse=True)
+    completed = completed[:30]
+    def side(m):
+        return "home" if (m.get("home") or {}).get("id") == identifier else "away"
+    def result(m):
+        if m.get("winnerId") == identifier:
+            return "W"
+        opponent = "away" if side(m) == "home" else "home"
+        return "L" if m.get("winnerId") and m[opponent].get("id") == m["winnerId"] else None
+    recent = [(m, (m.get("stats") or {}).get(side(m)) or {}) for m in completed]
+    recent = [(m, s) for m, s in recent if any(numeric(s.get(key)) is not None for key in
+              ("average_3_darts", "scores_180s", "scores_100s_plus", "scores_140s_plus", "checkout_percentage", "highest_checkout"))][:10]
+    stats, coverage = {}, {}
+    definitions = [("average", "average_3_darts", "mean", 180), ("maximums", "scores_180s", "sum", 100000),
+                   ("scores100plus", "scores_100s_plus", "sum", 100000), ("scores140plus", "scores_140s_plus", "sum", 100000),
+                   ("checkoutPercent", "checkout_percentage", "mean", 100), ("highestCheckout", "highest_checkout", "max", 170)]
+    for key, raw, operation, limit in definitions:
+        values = [numeric(s.get(raw), limit) for _, s in recent]
+        values = [v for v in values if v is not None]
+        coverage[key] = len(values)
+        stats[key] = round(sum(values) / len(values), 2) if values and operation == "mean" else (max(values) if operation == "max" else sum(values)) if values else None
+    averages = [numeric(s.get("average_3_darts"), 180) for _, s in recent]
+    stats["bestAverage"] = max((a for a in averages if a is not None), default=None)
+    outcomes = [result(m) for m in completed if result(m)]
+    stats.update(wins=outcomes.count("W") if outcomes else None, played=len(outcomes),
+                 winRate=round(100 * outcomes.count("W") / len(outcomes), 2) if outcomes else None)
+    legs = [m for m in completed if m.get("scoreUnit") == "leg"
+            and all(numeric(m.get(key)) is not None for key in ("homeScore", "awayScore"))]
+    stats["legsWon"] = sum(m[side(m) + "Score"] for m in legs) if legs else None
+    stats["legsLost"] = sum(m[("away" if side(m) == "home" else "home") + "Score"] for m in legs) if legs else None
+    trend = [{"average": average, "result": result(m)} for (m, _), average in zip(recent, averages) if average is not None][::-1]
+    age = None
+    try:
+        birthday = dt.date.fromisoformat(person.get("dateOfBirth", ""))
+        date = dt.date.fromisoformat(timestamp[:10])
+        age = date.year - birthday.year - ((date.month, date.day) < (birthday.month, birthday.day))
+        if not 0 <= age < 110:
+            age = None
+    except (ValueError, TypeError):
+        pass
+    rank = next((r.get("rank") for r in body.get("rankings", []) if r.get("name") == "PDC Order of Merit"), None)
+    return {"id": identifier, "name": person["name"][:180], "aliases": list(dict.fromkeys([player["name"], person["name"]])),
+            "url": profile_url(person), "country": str(person.get("country") or "")[:60],
+            "age": age, "rank": rank if isinstance(rank, int) and rank > 0 else None,
+            "updatedAt": timestamp, "sample": len(recent), "coverage": coverage, "legMatches": len(legs),
+            "stats": stats, "trend": trend, "form": [result(m) for m in completed[:10] if result(m)], "stale": False}
 
 
 def download(url):
@@ -149,7 +117,7 @@ def refresh(fetch=download, now=None, output=OUTPUT):
                     if ID.fullmatch(p.get("id", "")) and isinstance(p.get("name"), str) and p["name"].strip():
                         players.setdefault(p["id"], p)
         except Exception as error:
-            print(f"::warning::{path}: {type(error).__name__}")
+            print(f"::warning::{path}: {type(error).__name__}: {error}")
     if not verified:
         raise RuntimeError("No verified fixtures; preserving existing profiles")
     previous = {}
@@ -158,9 +126,9 @@ def refresh(fetch=download, now=None, output=OUTPUT):
 
     def collect(player):
         try:
-            return parse_profile(fetch(profile_url(player)), player, timestamp)
+            return parse_profile(json.loads(fetch(SOURCE + "/api/player/" + quote(player["id"], safe=""))), player, timestamp)
         except Exception as error:
-            print(f"::warning::Profile {player['id']}: {type(error).__name__}")
+            print(f"::warning::Profile {player['id']}: {type(error).__name__}: {error}")
             if player["id"] in previous:
                 return {**previous[player["id"]], "stale": True}
             return {"id": player["id"], "name": player["name"], "aliases": [player["name"]], "url": profile_url(player), "updatedAt": None, "stats": {}, "trend": [], "form": [], "stale": True}
