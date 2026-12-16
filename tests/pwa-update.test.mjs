@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const read = file => readFileSync(new URL('../'+file,import.meta.url),'utf8');
 const scope = 'https://barbutix.github.io/SBC/';
-const current = 'sullias-bull-club-shell-v30';
+const current = 'sullias-bull-club-shell-v31';
 function worker({keys=[current],windows=[],fetcher=async()=>new Response('fresh')}={}) {
   const handlers={},cached=new Map(),log=[],stored=[];
   const self={location:{origin:'https://barbutix.github.io'},registration:{scope},addEventListener:(type,fn)=>{handlers[type]=fn;},skipWaiting:()=>{log.push('skip');},clients:{claim:async()=>log.push('claim'),matchAll:async()=>windows}};
