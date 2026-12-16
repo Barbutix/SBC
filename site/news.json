@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-16T22:24:02.262791Z",
+  "sources": [
+    {
+      "id": "ffd",
+      "name": "Fédération Française de Darts",
+      "format": "Acier",
+      "url": "https://www.ffdarts.fr/",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
+          "url": "https://www.ffdarts.fr/benjamin-simon-capitaine-equipe-de-france-paradarts/",
+          "publishedAt": "2026-11-25T17:10:13Z",
+          "image": "https://www.ffdarts.fr/wp-content/uploads/2026/11/Article-benjamin-simon-390x205.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Open Fédéral 2026 : liste des inscrits",
+          "url": "https://www.ffdarts.fr/open-federal-2026-liste-des-inscrits/",
+          "publishedAt": "2026-10-10T12:46:36Z",
+          "image": "https://www.ffdarts.fr/wp-content/uploads/2026/09/open-federal-2026-miniature-390x205.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Open Fédéral 2026 : il est temps de s’inscrire !",
+          "url": "https://www.ffdarts.fr/open-federal-2026/",
+          "publishedAt": "2026-09-24T13:54:11Z",
+          "image": "https://www.ffdarts.fr/wp-content/uploads/2026/09/open-federal-2026-miniature-390x205.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Masters Nationaux 2026 : cap sur Bray-Dunes !",
+          "url": "https://www.ffdarts.fr/masters-nationaux-2026-bray-dunes/",
+          "publishedAt": "2026-06-03T16:41:00Z",
+          "image": "https://www.ffdarts.fr/wp-content/uploads/2026/06/masters-nationaux-2026-miniature-390x205.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Coupe de France 2026 : liste des inscrits",
+          "url": "https://www.ffdarts.fr/coupe-de-france-2026-liste-des-inscrits/",
+          "publishedAt": "2026-03-18T18:47:51Z",
+          "image": "https://www.ffdarts.fr/wp-content/uploads/2026/02/coupe-de-france-2026-390x205.png",
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
+    },
+    {
+      "id": "pdc",
+      "name": "PDC",
+      "format": "Acier",
+      "url": "https://www.pdc.tv/news/",
+      "updatedAt": null,
+      "items": [],
+      "error": true
+    },
+    {
+      "id": "wdf",
+      "name": "World Darts Federation",
+      "format": "Acier",
+      "url": "https://dartswdf.com/",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "Slovak Classic and Masters entries open in January",
+          "url": "https://dartswdf.com/news/slovak-classic-and-masters-entries-open-in-january",
+          "publishedAt": "2026-12-13T12:13:57Z",
+          "image": "https://dartswdf.com/img/b9d38ad0-df16-4d21-b1d6-a3af8f57bdf1/whatsapp-image-2026-11-09-at-143035.jpeg?fm=jpg&q=80&fit=max&crop=1123%2C1600%2C0%2C0",
+          "kind": "Actualité"
+        },
+        {
+          "title": "D’Hondt dominates Target World ParaDarts Wheelchair World Masters and World Championships",
+          "url": "https://dartswdf.com/news/d-hondt-dominates-target-world-paradarts-wheelchair-world-masters-and-world-championships",
+          "publishedAt": "2026-12-09T12:00:00Z",
+          "image": "https://dartswdf.com/img/650e4dc9-74cc-4cbd-9874-21ec3595a21d/4-wheelchair-masters-players.jpg?fm=jpg&q=80&fit=max&crop=2048%2C1153%2C0%2C0",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Dudbridge does the double at Target ParaDarts World Masters and Championships",
+          "url": "https://dartswdf.com/news/dudbridge-does-the-double-at-target-paradarts-world-masters-and-championships",
+          "publishedAt": "2026-12-09T12:00:00Z",
+          "image": "https://dartswdf.com/img/650e4dc9-74cc-4cbd-9874-21ec3595a21d/3-standing-masters-players.jpg?fm=jpg&q=80&fit=max&crop=2048%2C1153%2C0%2C0",
+          "kind": "Actualité"
+        },
+        {
+          "title": "WDF World Championships returning to Lakeside in 2027",
+          "url": "https://dartswdf.com/news/wdf-world-championships-returning-to-lakeside-in-2027",
+          "publishedAt": "2026-12-07T14:07:00Z",
+          "image": "https://dartswdf.com/img/2b5a4e35-187b-4741-a7b9-0ff42af6794d/lakeside-2027-poster-1880x940.png?fm=jpg&q=80&fit=max&crop=1876%2C940%2C0%2C0",
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
+    },
+    {
+      "id": "idf",
+      "name": "International Dart Federation",
+      "format": "Soft-tip",
+      "url": "https://www.idfdarts.org/",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "IDF World Championship 2027 – Caorle, Italy",
+          "url": "https://www.idfdarts.org/post/idf-world-championship-2027-caorle-italy",
+          "publishedAt": "2026-12-10T04:33:02Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_51b53fffcf3c49c1b2ade1ed61cb95c6~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "IDF Ranking France Round 2 – Avallon, France: Results and Highlights",
+          "url": "https://www.idfdarts.org/post/idf-european-championship-round-2-avallon-france-results-and-highlights",
+          "publishedAt": "2026-10-29T08:44:09Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_695e019887d34a1e89a5f7b49e223f27~mv2.jpg/v1/fit/w_943,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "IDF Official Documents",
+          "url": "https://www.idfdarts.org/post/idf-official-documents",
+          "publishedAt": "2026-10-02T10:03:56Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_ad4b7e0b4f62416e85ecadab619b5217~mv2.png/v1/fit/w_170,h_174,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Pilsen, Czech Republic IDF Ranking 2027",
+          "url": "https://www.idfdarts.org/post/pilsen-czech-republic-idf-ranking-2027",
+          "publishedAt": "2026-09-22T16:28:52Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_b5aea151f0ca47aaa632a8b00b227189~mv2.jpeg/v1/fit/w_896,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "IDF Ranking 2026/2027 – Follow Your Ranking and Results",
+          "url": "https://www.idfdarts.org/post/idf-ranking-2026-2027-follow-your-ranking-and-results",
+          "publishedAt": "2026-09-14T16:57:47Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_3c4639f107d24496966da45bec4a5f55~mv2.png/v1/fit/w_260,h_266,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "IDF Champions League 2026/2027 – Round 1 Completed in Caorle",
+          "url": "https://www.idfdarts.org/post/idf-champions-league-2026-2027-round-1-completed-in-caorle",
+          "publishedAt": "2026-09-12T11:28:17Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_f418724b545b4b8ba6abdd99398b69bc~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Official Player Registration Procedure and IDF License for IDF Events",
+          "url": "https://www.idfdarts.org/post/official-player-registration-procedure-and-idf-license-for-idf-events",
+          "publishedAt": "2026-09-07T11:18:45Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_3c4639f107d24496966da45bec4a5f55~mv2.png/v1/fit/w_260,h_266,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "IDF Champions League 2026/2027 – Match Schedule",
+          "url": "https://www.idfdarts.org/post/idf-champions-league-2026-2027-match-schedule",
+          "publishedAt": "2026-09-02T13:39:34Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_f418724b545b4b8ba6abdd99398b69bc~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Avallon, France — IDF Ranking 2026",
+          "url": "https://www.idfdarts.org/post/avallon-france-idf-ranking-2026",
+          "publishedAt": "2026-09-01T16:55:30Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_055a159d10a745dcb425167f3a5c3252~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Caorle, Italy — IDF Ranking &#38; Champions League",
+          "url": "https://www.idfdarts.org/post/caorle-italy-idf-ranking-champions-league",
+          "publishedAt": "2026-08-14T15:32:28Z",
+          "image": "https://static.wixstatic.com/media/e3f7b8_f418724b545b4b8ba6abdd99398b69bc~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix France Compétition",
+      "format": "Soft-tip",
+      "url": "https://phoenixfrancecompetition.fr/",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "Estival Phoenix",
+          "url": "https://phoenixfrancecompetition.fr/blog/estival-phoenix/",
+          "publishedAt": "2026-06-09T07:22:06Z",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c5.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Fiche Team",
+          "url": "https://phoenixfrancecompetition.fr/blog/fiche-team/",
+          "publishedAt": "2026-03-31T11:45:05Z",
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "Liste des opérateurs Phoenix France Compétition",
+          "url": "https://phoenixfrancecompetition.fr/blog/liste-des-operateurs-phoenix-france-competition/",
+          "publishedAt": "2026-02-17T13:18:49Z",
+          "image": null,
+          "kind": "Actualité"
+        },
+        {
+          "title": "🏆 Règlement Coupe PhoenixDarts 2026",
+          "url": "https://phoenixfrancecompetition.fr/blog/reglement-coupe-phoenixdarts/",
+          "publishedAt": "2026-01-22T13:25:50Z",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/26a0.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Championnat Doublettes 2026-2027 : calendrier et feuille de match",
+          "url": "https://phoenixfrancecompetition.fr/blog/doublettes/",
+          "publishedAt": "2026-01-22T10:34:14Z",
+          "image": "https://phoenixfrancecompetition.fr/wp-content/uploads/2026/01/Feuille-de-Match-Championnat-Doublettes-2025-2026_page-0001.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Championnat Équipes 2026-2027 : calendrier et feuille de match",
+          "url": "https://phoenixfrancecompetition.fr/blog/equipe/",
+          "publishedAt": "2026-01-22T10:21:27Z",
+          "image": "https://phoenixfrancecompetition.fr/wp-content/uploads/2026/11/feuille-match-championnat-equipes-2026-2027-1024x541.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "🏆 Règlement officiel Phoenix France Compétition, saison 2026-2027",
+          "url": "https://phoenixfrancecompetition.fr/blog/reglement-phoenix-france-competition/",
+          "publishedAt": "2026-01-22T09:40:39Z",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f530.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "🏆 Finales Nationales Phoenix France Compétition 2026",
+          "url": "https://phoenixfrancecompetition.fr/blog/%f0%9f%8f%86-finales-nationales-phoenix-france-competition-2026/",
+          "publishedAt": "2026-01-22T09:38:53Z",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4cd.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Classements",
+          "url": "https://phoenixfrancecompetition.fr/classements/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Résultats & calendriers"
+        },
+        {
+          "title": "Calendriers",
+          "url": "https://phoenixfrancecompetition.fr/calendriers/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Résultats & calendriers"
+        }
+      ],
+      "error": false
+    },
+    {
+      "id": "dartsnews",
+      "name": "DartsNews",
+      "format": "Média",
+      "url": "https://dartsnews.com/",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "\"The top 16, maybe some of the top 32, are protected\" – Robert Owen questions fairness of PDC system",
+          "url": "https://dartsnews.com/pdc/the-top-16-maybe-some-of-the-top-32-are-protected-robert-owen-questions-fairness-of-pdc-system",
+          "publishedAt": "2026-12-16T20:37:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-owen-2-6b22a92545aa4.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“She hates it when I complain like that” – Van Barneveld makes promise to his wife ahead of record World Darts Championship appearance",
+          "url": "https://dartsnews.com/pdc/she-hates-it-when-i-complain-like-that-van-barneveld-makes-promise-to-his-wife-ahead-of-record-world-darts-championship-appearance",
+          "publishedAt": "2026-12-16T18:50:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-3-6b22dbd30dba9.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship – Luke Humphries cruises into the second round against Owen Bates",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-enters-the-fray-as-raymond-van-barneveld-embarks-on-latest-ally-pally-campaign",
+          "publishedAt": "2026-12-16T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-6b0f4c354a09b.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Feel like you just want another to join history\" – Luke Humphries chasing a special milestone at the World Darts Championship",
+          "url": "https://dartsnews.com/pdc/feel-like-you-just-want-another-to-join-history-luke-humphries-chasing-a-special-milestone-at-the-world-darts-championship",
+          "publishedAt": "2026-12-16T16:52:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-2-6b22c0bb23e12.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "A sporting superpower everywhere else: Why is the United States so unsuccessful at professional darts?",
+          "url": "https://dartsnews.com/pdc/a-sporting-superpower-everywhere-else-why-is-the-united-states-so-unsuccessful-at-professional-darts",
+          "publishedAt": "2026-12-16T15:36:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/adam-sevada-at-the-2027-pdc-world-darts-championship-6b1daa457f9ee.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“He’s not the most sportsmanlike player either.” – Mensur Suljovic takes another swipe at Ross Smith while rejecting accusations of sexism",
+          "url": "https://dartsnews.com/pdc/hes-not-the-most-sportsmanlike-player-either-mensur-suljovic-takes-another-swipe-at-ross-smith-while-rejecting-accusations-of-sexism",
+          "publishedAt": "2026-12-16T14:53:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmensur-suljovic-2-6b22a0a99b0e2.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Forget the darts, what about Santa? Wayne Mardle responds to angry parents after Ally Pally controversy",
+          "url": "https://dartsnews.com/pdc/forget-the-darts-what-about-santa-wayne-mardle-responds-to-angry-parents-after-ally-pally-controversy",
+          "publishedAt": "2026-12-16T14:20:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/wayne-mardle-working-for-sky-sports-at-the-2026-grand-slam-of-darts-6afb50e0124f4.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Lifting his shirt to show off that little Persian rug on his stomach\" – Not everyone finds Justin Hood’s antics funny",
+          "url": "https://dartsnews.com/pdc/lifting-his-shirt-to-show-off-that-little-persian-rug-on-his-stomach-not-everyone-finds-justin-hoods-antics-funny",
+          "publishedAt": "2026-12-16T13:41:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/justin-hood-4-6b229495b251d.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I think Schindler stole his spot\" - James Wade and Jonny Clayton's precarious Premier League hopes hanging in the balance after Ally Pally exits",
+          "url": "https://dartsnews.com/pdc/i-think-schindler-stole-his-spot-james-wade-and-jonny-claytons-precarious-premier-league-hopes-hanging-in-the-balance-after-ally-pally-exits",
+          "publishedAt": "2026-12-16T13:28:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjames-wade-jonny-clayton-premier-league-2027-dartsnews-podcast-6b2291e61653d.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Premier League debutant in February, eliminated before Christmas: Josh Rock suffers another setback",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-josh-rock-and-kevin-doets-headline-wednesday-afternoon-at-ally-pally",
+          "publishedAt": "2026-12-16T12:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/josh-rock-1-6af87e5f9d19f.jpg@webp",
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
+    },
+    {
+      "id": "dartsnerd",
+      "name": "Darts Nerd",
+      "format": "Média",
+      "url": "https://www.darts-nerd.com/fr",
+      "updatedAt": "2026-12-16T22:24:02.262791Z",
+      "items": [
+        {
+          "title": "Joe Hunt sort Jonny Clayton au premier tour du Mondial et défiera Archie Self",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/joe-hunt-sort-jonny-clayton-premier-tour-mondial-pdc-archie-self-16-12-2026",
+          "publishedAt": "2026-12-16T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1830/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Michael Smith retrouve son mentor Gary Anderson au deuxième tour du Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/michael-smith-retrouve-mentor-gary-anderson-deuxieme-tour-mondial-pdc-15-12-2026",
+          "publishedAt": "2026-12-15T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1828/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Rob Cross ouvre son Mondial face à Derek Coulson, débutant de 58 ans",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/rob-cross-derek-coulson-debutant-58-ans-mondial-pdc-14-12-2026",
+          "publishedAt": "2026-12-14T16:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1826/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Cor Dekker renverse Chris Dobey au tie-break du Mondial PDC 2027",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/cor-dekker-renverse-chris-dobey-tie-break-mondial-pdc-14-12-2026",
+          "publishedAt": "2026-12-14T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1824/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Jack Drayton, ex-golfeur de 20 ans, sort Menzies pour ses débuts au Mondial PDC",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/jack-drayton-ex-golfeur-sort-menzies-debut-mondial-pdc-13-12-2026",
+          "publishedAt": "2026-12-13T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1822/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Wade face à Greaves : le choc du premier tour du Mondial PDC ce samedi soir",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/wade-greaves-choc-premier-tour-mondial-pdc-12-12-2026",
+          "publishedAt": "2026-12-12T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1820/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Dix joueurs et deux éliminés après la soirée 15 : la Premier League 2027 change de format",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/premier-league-darts-2027-dix-joueurs-rotation-eliminations-11-12-2026",
+          "publishedAt": "2026-12-11T15:50:00Z",
+          "image": "https://www.darts-nerd.com/storage/1818/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Le règlement PDC 2027 est publié : 128 joueurs aux Players Championship Finals, 48 en Euro",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/pro-tour/news/reglement-classements-pdc-2027-players-championship-finals-128-11-12-2026",
+          "publishedAt": "2026-12-11T09:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1817/conversions/fallback-analysis-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Littler face à Kist en troisième match, Cullen-Morris ouvre le Mondial PDC",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/mondial-pdc-ordre-de-jeu-ouverture-littler-kist-cullen-morris-09-12-2026",
+          "publishedAt": "2026-12-09T08:50:00Z",
+          "image": "https://www.darts-nerd.com/storage/1815/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Giuliani bat Tan 6-1 et devient champion du monde WDF au Lakeside",
+          "url": "https://www.darts-nerd.com/fr/federations/wdf/wdf-world-championship/news/giuliani-bat-tan-champion-monde-wdf-lakeside-07-12-2026",
+          "publishedAt": "2026-12-07T08:55:00Z",
+          "image": "https://www.darts-nerd.com/storage/1814/conversions/fb-07-hero.webp",
+          "kind": "Actualité"
+        }
+      ],
+      "error": false
+    }
+  ]
+}
