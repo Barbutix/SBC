@@ -10,6 +10,7 @@
   <link rel="apple-touch-icon" href="./assets/sbc-app-192.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./live-matches.css">
+  <link rel="stylesheet" href="./news-carousel.css">
   <link rel="stylesheet" href="./winter.css">
   <script src="./winter.js"></script>
   <script src="./pwa-update.js" defer></script>
@@ -139,9 +140,11 @@
     </section>
 
     <section class="section" id="actus">
-      <div class="section-top"><div><span class="section-kicker">ACTUALITÉS & RÉSULTATS</span><h2>Les sources <em>darts.</em></h2></div><p class="section-note">Retrouve les publications officielles et médias spécialisés à leur source.</p></div>
+      <div class="section-top"><div><span class="section-kicker">ACTUALITÉS & RÉSULTATS</span><h2>L’actualité <em>des fléchettes.</em></h2></div><p class="section-note">Les dernières publications, source par source. Un nouvel article toutes les 5 secondes.</p></div>
       <div class="filter-row" id="news-filters"><button class="pill active" data-filter="Tout">Tout</button><button class="pill" data-filter="Acier">Acier</button><button class="pill" data-filter="Soft-tip">Soft-tip</button><button class="pill" data-filter="Média">Médias</button></div>
-      <div class="cards-grid" id="news-grid"></div>
+      <p id="news-status" class="news-status" role="status">Chargement des publications…</p>
+      <div class="news-carousel-grid" id="news-grid"></div>
+      <p class="news-footnote">Jusqu’à 10 publications par source · pause au survol, au clavier ou avec le bouton Pause. Un clic sur un article met son carrousel en pause. Relevés prévus toutes les 30 minutes ; les dates affichées sont celles des publications lorsqu’elles sont fournies. Les articles complets restent chez leur source.</p>
     </section>
 
     <section class="section live-section sbc-scores" id="live" data-sbc-scores aria-labelledby="sbc-live-title">
@@ -189,6 +192,7 @@
   <script src="./geolocation.js"></script>
   <script src="./nearby-clubs.js"></script>
   <script src="./tournament-carousel.js"></script>
+  <script src="./news-carousel.js"></script>
   <script src="./app.js"></script>
   <script src="./live-config.js"></script>
   <script src="./player-profiles.js"></script>

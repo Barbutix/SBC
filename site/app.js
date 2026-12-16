@@ -1,10 +1,11 @@
 const newsSources = [
-  {name:'Fédération Française de Darts',format:'Acier',type:'Fédération',description:'Actualités, calendrier, résultats et classements des compétitions françaises.',url:'https://www.ffdarts.fr/'},
-  {name:'PDC',format:'Acier',type:'Circuit professionnel',description:'Le circuit professionnel international : grandes compétitions, joueurs, actualités et résultats.',url:'https://www.pdc.tv/news/'},
-  {name:'World Darts Federation',format:'Acier',type:'Fédération',description:'Tournois, calendrier et classements du circuit WDF.',url:'https://dartswdf.com/'},
-  {name:'International Dart Federation',format:'Soft-tip',type:'Fédération',description:'Compétitions internationales et classements de fléchettes électroniques.',url:'https://www.idfdarts.org/'},
-  {name:'Phoenix France Compétition',format:'Soft-tip',type:'Circuit français',description:'Championnats électroniques en France, calendriers et classements par poule.',url:'https://phoenixfrancecompetition.fr/'},
-  {name:'DartsNews',format:'Média',type:'Média spécialisé',description:'Veille éditoriale anglophone sur les circuits et les joueurs.',url:'https://dartsnews.com/'}
+  {id:'ffd',name:'Fédération Française de Darts',format:'Acier',type:'Fédération',description:'Actualités, calendrier, résultats et classements des compétitions françaises.',url:'https://www.ffdarts.fr/'},
+  {id:'pdc',name:'PDC',format:'Acier',type:'Circuit professionnel',description:'Le circuit professionnel international : grandes compétitions, joueurs, actualités et résultats.',url:'https://www.pdc.tv/news/'},
+  {id:'wdf',name:'World Darts Federation',format:'Acier',type:'Fédération',description:'Tournois, calendrier et classements du circuit WDF.',url:'https://dartswdf.com/'},
+  {id:'idf',name:'International Dart Federation',format:'Soft-tip',type:'Fédération',description:'Compétitions internationales et classements de fléchettes électroniques.',url:'https://www.idfdarts.org/'},
+  {id:'phoenix',name:'Phoenix France Compétition',format:'Soft-tip',type:'Circuit français',description:'Championnats électroniques en France, calendriers et classements par poule.',url:'https://phoenixfrancecompetition.fr/'},
+  {id:'dartsnews',name:'DartsNews',format:'Média',type:'Média spécialisé',description:'Veille éditoriale anglophone sur les circuits et les joueurs.',url:'https://dartsnews.com/'},
+  {id:'dartsnerd',name:'Darts Nerd',format:'Média',type:'Média francophone',description:'Actualités et résultats des circuits PDC et WDF en français.',url:'https://www.darts-nerd.com/fr'}
 ];
 
 const eventSources = [
@@ -35,16 +36,9 @@ const clubList = document.querySelector('#club-list');
 const clubCount = document.querySelector('#club-count');
 const clubMore = document.querySelector('#club-more');
 
+const newsCarousels = window.SBCNewsCarousel.mount(newsGrid, newsSources, document.querySelector('#news-status'));
 function renderNews(){
-  const rows = newsSources.filter(item => {
-    const formatMatch = item.format === 'Média' || selectedFormats.includes(item.format) || item.format === 'Acier + Soft-tip';
-    const filterMatch = activeNewsFilter === 'Tout' || item.format === activeNewsFilter || (activeNewsFilter === 'Média' && item.format === 'Média');
-    return formatMatch && filterMatch;
-  });
-  newsGrid.innerHTML = rows.map(item => `<article class="source-card">
-    <div class="source-top"><span class="source-badge ${formatClass(item.format)}">${item.format.toUpperCase()}</span><span class="verify-state">${item.type}</span></div>
-    <h3>${item.name}</h3><p>${item.description}</p><a class="source-link" href="${item.url}" target="_blank" rel="noopener">Voir les dernières infos <span>↗</span></a>
-  </article>`).join('') || '<div class="no-results">Aucune source dans cette sélection.</div>';
+  newsCarousels.setFilters(activeNewsFilter, selectedFormats);
 }
 
 function renderEvents(){
