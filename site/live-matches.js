@@ -22,6 +22,9 @@
   let onscreen = true;
   let timer;
   let stale = false;
+  const playerName = (match, side) => window.SBCPlayerProfiles
+    ? window.SBCPlayerProfiles.button(match[side], `${match.id}/${side}`, link(match))
+    : esc(match[side].name);
 
   function statistics(match) {
     const home = match.stats?.home || {};
@@ -53,7 +56,7 @@
       const metadata = [];
       if (!stale && match.throwing === side) metadata.push('<b class="sbc-turn-indicator">Au lancer</b>');
       if (Number.isInteger(rest) && rest >= 0) metadata.push(`Reste ${rest}`);
-      return `<div class="sbc-scorecard-player"><span>${esc(match[side].name)}${metadata.length?`<small class="sbc-player-meta">${metadata.join(' · ')}</small>`:''}</span><strong>${value}</strong></div>`;
+      return `<div class="sbc-scorecard-player"><span>${playerName(match,side)}${metadata.length?`<small class="sbc-player-meta">${metadata.join(' · ')}</small>`:''}</span><strong>${value}</strong></div>`;
     };
     return `<article class="sbc-scorecard" aria-label="${esc(match.home.name)} contre ${esc(match.away.name)}, ${scores[0]} à ${scores[1]} ${esc(match.scoreUnit)}">
       <div class="sbc-scorecard-top"><span class="sbc-live-tag">${preview ? 'Relevé' : stale ? 'Dernier relevé' : 'En direct'}</span><span>${esc(match.scoreUnit)}</span></div>
@@ -67,14 +70,15 @@
     const done = match.status === 'finished';
     const headline = hasScore(match) ? `${match.homeScore} – ${match.awayScore}` : time(match.start);
     const label = done ? `Terminé · ${match.scoreUnit}` : hasScore(match) ? match.scoreUnit : 'Heure de Paris';
-    return `<li><a class="sbc-fixture${done ? ' sbc-fixture-finished' : ''}" href="${esc(link(match))}" target="_blank" rel="noopener noreferrer">
-      <div class="sbc-fixture-info"><span class="sbc-fixture-event">${esc(match.competition)}${match.round === 'Final' ? ' · Finale' : ''}</span><strong>${esc(match.home.name)} <span>–</span> ${esc(match.away.name)}</strong></div>
-      <div class="sbc-fixture-score"><strong>${esc(headline)}</strong><span>${esc(label)}</span></div>
-    </a></li>`;
+    return `<li><div class="sbc-fixture${done ? ' sbc-fixture-finished' : ''}">
+      <div class="sbc-fixture-info"><span class="sbc-fixture-event">${esc(match.competition)}${match.round === 'Final' ? ' · Finale' : ''}</span><strong>${playerName(match,'home')} <span>–</span> ${playerName(match,'away')}</strong></div>
+      <a class="sbc-fixture-score" href="${esc(link(match))}" target="_blank" rel="noopener noreferrer" aria-label="Détail du match ${esc(match.home.name)} contre ${esc(match.away.name)}"><strong>${esc(headline)}</strong><span>${esc(label)}</span></a>
+    </div></li>`;
   }
 
   function render() {
     if (!data) return;
+    window.SBCPlayerProfiles?.beforeRender();
     el('program').hidden = false;
     root.dataset.scoresState = stale ? 'stale' : preview ? 'preview' : 'ready';
     el('live-count').textContent = data.live.length;
@@ -102,6 +106,7 @@
     } else {
       el('status').textContent = stale ? `Actualisation indisponible · derniers scores reçus à ${time(data.fetchedAt)}.` : `Dernier relevé à ${time(data.fetchedAt)} · actualisation toutes les 15 s.`;
     }
+    window.SBCPlayerProfiles?.afterRender();
   }
 
   function validate(body) {
