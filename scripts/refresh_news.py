@@ -189,6 +189,53 @@ def enrich(row, getter):
         return row
 
 
+def sitemap_news(source, getter):
+    base=source['url']
+    maps=[]
+    try:
+        robots=getter(urljoin(base,'/robots.txt'))
+        maps=[https(value,base) for value in re.findall(r'(?im)^Sitemap:\s*(\S+)',robots)]
+    except Exception:
+        pass
+    maps=[url for url in maps if url and same_host(url,base)] or [urljoin(base,'/sitemap.xml')]
+    visited=set()
+    urls={}
+    while maps and len(visited)<6:
+        url=maps.pop(0)
+        if url in visited:
+            continue
+        visited.add(url)
+        try:
+            root=ET.fromstring(getter(url))
+            children=[]
+            for node in root:
+                values={c.tag.split('}')[-1]:(c.text or '') for c in node}
+                link=https(values.get('loc'),base)
+                if not link or not same_host(link,base):
+                    continue
+                if node.tag.split('}')[-1]=='sitemap':
+                    children.append(link)
+                elif re.match(r'^/news/.+',urlsplit(link).path):
+                    urls[link]=values.get('lastmod','')
+            maps.extend(sorted(children,key=lambda x:'news' not in x)[:3])
+        except Exception:
+            continue
+    def metadata(url):
+        try:
+            root=Document(getter(url)).root
+            meta={n.attrs.get('property') or n.attrs.get('name'):n.attrs.get('content') for n in root.find(lambda n:n.tag=='meta')}
+            title=meta.get('og:title')
+            if not title:
+                heading=next(root.find(lambda n:n.tag=='h1'),None)
+                title=heading.text() if heading else ''
+            return item(title,url,base,meta.get('article:published_time'),meta.get('og:image'))
+        except Exception:
+            return None
+    selected=sorted(urls,key=lambda url:urls[url],reverse=True)[:10]
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return unique(list(pool.map(metadata,selected)))
+
+
 def collect(source, previous, getter, stamp):
     rows, errors = [], []
     for page in source['pages']:
@@ -205,6 +252,8 @@ def collect(source, previous, getter, stamp):
         except Exception as error:
             errors.append(type(error).__name__)
     rows = unique(rows)
+    if not rows and source['id']=='pdc':
+        rows = sitemap_news(source,getter)
     meta = {k:v for k,v in source.items() if k!='pages'}
     if not rows:
         print(f"{source['id']}: no publications ({','.join(errors) or 'empty index'})")
