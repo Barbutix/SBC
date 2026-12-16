@@ -8,7 +8,7 @@ const profile=(name='Niko Springer',id='sp:player:409104')=>({id,name,aliases:[n
 const tick=async()=>{for(let i=0;i<15;i++)await Promise.resolve();};
 function setup(fetcher=async()=>({ok:true,json:async()=>({schema:1,generatedAt:new Date().toISOString(),players:[profile(),profile('Tom Bissell','sp:player:1077236')]})})) {
   const timers=new Map();let seq=0,requests=0;
-  const document={listeners:{},activeElement:null,querySelector:()=>root,createElement:()=>popup,body:{append(){}},addEventListener(name,fn){this.listeners[name]=fn;}};
+  const document={listeners:{},documentElement:{clientWidth:1280},activeElement:null,querySelector:()=>root,createElement:()=>popup,body:{append(){}},addEventListener(name,fn){this.listeners[name]=fn;}};
   function element(dataset={}) {return {dataset,attrs:{},listeners:{},hidden:false,style:{},isConnected:true,
     setAttribute(k,v){this.attrs[k]=v;},addEventListener(k,v){this.listeners[k]=v;},
     contains(other){return other===this||other?.parent===this;},
@@ -64,6 +64,20 @@ test('Une panne de données ne masque pas les scores et reste signalée dans la 
   const env=setup(async()=>{throw Error('offline');});env.event('click',env.home);await tick();
   assert.equal(env.popup.hidden,false);assert.match(env.popup.innerHTML,/ne sont pas disponibles/);
   assert.match(env.popup.innerHTML,/Consulter la source/);assert.doesNotMatch(env.popup.innerHTML,/Moy\. 3/);
+});
+
+test('Le survol ouvre la fiche sans clic et laisse le temps de rejoindre son contenu',async()=>{
+  const env=setup();env.event('pointerover',env.home,{pointerType:'mouse'});
+  assert.equal(env.popup.hidden,true);env.runTimers();await tick();assert.equal(env.popup.hidden,false);
+  env.event('pointerout',env.home,{relatedTarget:null});env.popup.listeners.pointerenter();env.runTimers();
+  assert.equal(env.popup.hidden,false);
+  env.popup.listeners.pointerleave();env.runTimers();assert.equal(env.popup.hidden,true);
+});
+
+test('Un profil sans historique ne présente pas un tableau de faux zéros',async()=>{
+  const env=setup(async()=>({ok:true,json:async()=>({schema:1,generatedAt:new Date().toISOString(),players:[{...profile(),stats:{played:0,wins:null},sample:0}]})}));
+  env.event('click',env.home);await tick();assert.match(env.popup.innerHTML,/ne sont pas disponibles/);
+  assert.doesNotMatch(env.popup.innerHTML,/Moy\. 3/);
 });
 
 test('Les noms ambigus et les liens étrangers ne permettent pas une fausse attribution',async()=>{
