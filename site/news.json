@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T22:29:20.684752Z",
+  "generatedAt": "2026-12-17T02:55:01.932552Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day six latest",
-          "url": "https://www.pdc.tv/news/2026/december/16/2026-27-paddy-power-world-darts-championship---day-six-latest/",
+          "title": "Humphries eases through on day six",
+          "url": "https://www.pdc.tv/news/2026/december/16/Humphries-eases-through-on-Day-Six/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
+        {
+          "title": "\"This is it, you know?\": Alone in his hotel room, Raymond van Barneveld wondered if his career was over",
+          "url": "https://dartsnews.com/pdc/this-is-it-you-know-alone-in-his-hotel-room-raymond-van-barneveld-wondered-if-his-career-was-over",
+          "publishedAt": "2026-12-16T23:44:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b231d2b0a2bf.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "\"The top 16, maybe some of the top 32, are protected\" – Robert Owen questions fairness of PDC system",
           "url": "https://dartsnews.com/pdc/the-top-16-maybe-some-of-the-top-32-are-protected-robert-owen-questions-fairness-of-pdc-system",
@@ -357,10 +364,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship – Luke Humphries cruises into the second round against Owen Bates",
+          "title": "Business before friendship: Luke Humphries makes emphatic statement as van Barneveld prevails in history-making contest",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-enters-the-fray-as-raymond-van-barneveld-embarks-on-latest-ally-pally-campaign",
           "publishedAt": "2026-12-16T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-6b0f4c354a09b.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fluke-humphries-1-6acbd4eee57df.jpg",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-16T13:28:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjames-wade-jonny-clayton-premier-league-2027-dartsnews-podcast-6b2291e61653d.png",
           "kind": "Actualité"
-        },
-        {
-          "title": "Premier League debutant in February, eliminated before Christmas: Josh Rock suffers another setback",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-josh-rock-and-kevin-doets-headline-wednesday-afternoon-at-ally-pally",
-          "publishedAt": "2026-12-16T12:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/josh-rock-1-6af87e5f9d19f.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-16T22:29:20.684752Z",
+      "updatedAt": "2026-12-17T02:55:01.932552Z",
       "items": [
         {
           "title": "Joe Hunt sort Jonny Clayton au premier tour du Mondial et défiera Archie Self",
