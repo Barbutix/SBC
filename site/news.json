@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T10:12:23.505178Z",
+  "generatedAt": "2026-12-17T16:44:45.142189Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship day six latest",
+          "url": "https://www.pdc.tv/news/2026/december/17/2026-27-paddy-power-world-darts-championship---day-six-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Defiant wright vows to silence critics at alexandra palace",
           "url": "https://www.pdc.tv/news/2026/december/17/defiant-wright-vows-to-silence-critics-at-alexandra-palace/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Van veen prepares for world championship return",
-          "url": "https://www.pdc.tv/news/2026/december/13/van-veen-prepares-for-world-championship-return/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -333,15 +333,64 @@
           "kind": "Résultats & calendriers"
         }
       ],
-      "error": false
+      "error": true
     },
     {
       "id": "dartsnews",
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
+        {
+          "title": "\"The top 64 and the top 32 have to be tested regularly\" – Mensur Suljovic calls for a rethink of PDC doping controls",
+          "url": "https://dartsnews.com/pdc/the-top-64-and-the-top-32-have-to-be-tested-regularly-mensur-suljovic-calls-for-a-rethink-of-pdc-doping-controls",
+          "publishedAt": "2026-12-17T15:11:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmensur-suljovic-6b23fa267e460.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I was just a postman\" – Raymond van Barneveld on the dream that helped transform Dutch darts forever",
+          "url": "https://dartsnews.com/pdc/i-was-just-a-postman-raymond-van-barneveld-on-the-dream-that-helped-transform-dutch-darts-forever",
+          "publishedAt": "2026-12-17T14:58:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b1eb8fdb9f05.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Gerwyn Price dreaming of second world title as Ricky Evans brings Christmas cheer - World Darts Championship preview",
+          "url": "https://dartsnews.com/pdc/gerwyn-price-dreaming-of-second-world-title-as-ricky-evans-brings-christmas-cheer-world-darts-championship-preview",
+          "publishedAt": "2026-12-17T14:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcollagepriceevans-6b22f537ea7d4.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Oh come on\": Raymond van Barneveld's press conference lasts so long that Luke Humphries turns up after winning his match",
+          "url": "https://dartsnews.com/pdc/oh-come-on-raymond-van-barnevelds-press-conference-lasts-so-long-that-luke-humphries-turns-up-after-winning-his-match",
+          "publishedAt": "2026-12-17T12:45:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gatecrashbarneyhumphries-6b23deab3aa44.png@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Stef Kosters becomes the 50th Dutch player ever to compete at the PDC World Darts Championship: who were the other 49?",
+          "url": "https://dartsnews.com/pdc/stef-kosters-becomes-the-50th-dutch-player-ever-to-compete-at-the-pdc-world-darts-championship-who-were-the-other-49",
+          "publishedAt": "2026-12-17T12:15:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/2026-12-17-12-45-landscape.png@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Stephen Bunting wins battle of crowd favourites after Motomu Sakai lets golden opportunity slip",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-bunting-and-van-duijvenbode-bid-to-avoid-becoming-the-latest-big-name-casualties",
+          "publishedAt": "2026-12-17T11:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fstephen-bunting-1-6b240bb58172a.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"They could never write those comments\" - Lewis Jones' online abusers challenged as Philip Brzezinski replacement calls grow",
+          "url": "https://dartsnews.com/pdc/you-would-lose-one-of-the-most-important-people-at-pdc-europe-philip-brzezinskis-ally-pally-success-poses-lewis-jones-dilemma",
+          "publishedAt": "2026-12-17T10:57:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fphilip-brzezinski-lewis-jones-world-darts-championship-2027-6b23bfe961890.png",
+          "kind": "Actualité"
+        },
         {
           "title": "\"It just burst out of me\" - Niko Springer finally puts a year of hurt behind him with dramatic first World Darts Championship win",
           "url": "https://dartsnews.com/pdc/it-just-burst-out-of-me-niko-springer-finally-puts-a-year-of-hurt-behind-him-with-dramatic-first-world-darts-championship-win",
@@ -362,55 +411,6 @@
           "publishedAt": "2026-12-17T09:46:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/karel-sedlacek-6b231d2aedd59.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm not one to moan, but the draft on that stage was unreal\" - Gemma Hayter forced to limit comments as online abuse follows World Darts Championship exit",
-          "url": "https://dartsnews.com/pdc/im-not-one-to-moan-but-the-draft-on-that-stage-was-unreal-gemma-hayter-forced-to-limit-comments-as-online-abuse-follows-world-darts-championship-exit",
-          "publishedAt": "2026-12-17T09:26:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gemma-hayter-6b231d2ad3f72.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“Things aren’t going too well” – No World Championship, no PDC Tour Card but Dimitri Van den Bergh refuses to give up",
-          "url": "https://dartsnews.com/pdc/things-arent-going-too-well-no-world-championship-no-pdc-tour-card-but-dimitri-van-den-bergh-refuses-to-give-up",
-          "publishedAt": "2026-12-17T08:16:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fdimitri-van-den-bergh-2-6b2399d21a9d0.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm not going to sit here and complain\" – Luke Humphries responds to concerns over new Ally Pally venue",
-          "url": "https://dartsnews.com/pdc/im-not-going-to-sit-here-and-complain-luke-humphries-responds-to-concerns-over-new-ally-pally-venue",
-          "publishedAt": "2026-12-17T08:12:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-2-6b231d2adf26a.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"The money is not changing my life\" – Why Adam Gawlas still delivers pizzas alongside professional darts",
-          "url": "https://dartsnews.com/pdc/the-money-is-not-changing-my-life-why-adam-gawlas-still-delivers-pizzas-alongside-professional-darts",
-          "publishedAt": "2026-12-17T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/adam-gawlas-1-6b22c02aac689.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Sleepless nights for Van Duijvenbode and a crowd battle for Bunting – World Darts Championship preview",
-          "url": "https://dartsnews.com/pdc/sleepless-nights-for-van-duijvenbode-and-a-crowd-battle-for-bunting-world-darts-championship-preview",
-          "publishedAt": "2026-12-17T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbuntingdirkcollage-6b22d2be44025.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"This is it, you know?\": Alone in his hotel room, Raymond van Barneveld wondered if his career was over",
-          "url": "https://dartsnews.com/pdc/this-is-it-you-know-alone-in-his-hotel-room-raymond-van-barneveld-wondered-if-his-career-was-over",
-          "publishedAt": "2026-12-16T23:44:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b231d2b0a2bf.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"The top 16, maybe some of the top 32, are protected\" – Robert Owen questions fairness of PDC system",
-          "url": "https://dartsnews.com/pdc/the-top-16-maybe-some-of-the-top-32-are-protected-robert-owen-questions-fairness-of-pdc-system",
-          "publishedAt": "2026-12-16T20:37:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-owen-2-6b22a92545aa4.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,55 +420,62 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T16:44:45.142189Z",
       "items": [
+        {
+          "title": "Adam Gawlas sort la tête de série Josh Rock dès le premier tour du Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/adam-gawlas-sort-josh-rock-premier-tour-mondial-pdc-17-12-2026",
+          "publishedAt": "2026-12-17T16:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1860/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Peter Wright promet de faire taire ses détracteurs face à Henry Coates au Mondial",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026",
           "publishedAt": "2026-12-17T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1832/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1844/conversions/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Joe Hunt sort Jonny Clayton au premier tour du Mondial et défiera Archie Self",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/joe-hunt-sort-jonny-clayton-premier-tour-mondial-pdc-archie-self-16-12-2026",
           "publishedAt": "2026-12-16T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1830/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1846/conversions/joe-hunt-sort-jonny-clayton-premier-tour-mondial-pdc-archie-self-16-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Michael Smith retrouve son mentor Gary Anderson au deuxième tour du Mondial",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/michael-smith-retrouve-mentor-gary-anderson-deuxieme-tour-mondial-pdc-15-12-2026",
           "publishedAt": "2026-12-15T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1828/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1848/conversions/michael-smith-retrouve-mentor-gary-anderson-deuxieme-tour-mondial-pdc-15-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Rob Cross ouvre son Mondial face à Derek Coulson, débutant de 58 ans",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/rob-cross-derek-coulson-debutant-58-ans-mondial-pdc-14-12-2026",
           "publishedAt": "2026-12-14T16:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1826/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1850/conversions/rob-cross-derek-coulson-debutant-58-ans-mondial-pdc-14-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Cor Dekker renverse Chris Dobey au tie-break du Mondial PDC 2027",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/cor-dekker-renverse-chris-dobey-tie-break-mondial-pdc-14-12-2026",
           "publishedAt": "2026-12-14T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1824/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1852/conversions/cor-dekker-renverse-chris-dobey-tie-break-mondial-pdc-14-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Jack Drayton, ex-golfeur de 20 ans, sort Menzies pour ses débuts au Mondial PDC",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/jack-drayton-ex-golfeur-sort-menzies-debut-mondial-pdc-13-12-2026",
           "publishedAt": "2026-12-13T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1822/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1854/conversions/jack-drayton-ex-golfeur-sort-menzies-debut-mondial-pdc-13-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
           "title": "Wade face à Greaves : le choc du premier tour du Mondial PDC ce samedi soir",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/wade-greaves-choc-premier-tour-mondial-pdc-12-12-2026",
           "publishedAt": "2026-12-12T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1820/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1856/conversions/wade-greaves-choc-premier-tour-mondial-pdc-12-12-2026-hero.webp",
           "kind": "Actualité"
         },
         {
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/pro-tour/news/reglement-classements-pdc-2027-players-championship-finals-128-11-12-2026",
           "publishedAt": "2026-12-11T09:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1817/conversions/fallback-analysis-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Littler face à Kist en troisième match, Cullen-Morris ouvre le Mondial PDC",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/mondial-pdc-ordre-de-jeu-ouverture-littler-kist-cullen-morris-09-12-2026",
-          "publishedAt": "2026-12-09T08:50:00Z",
-          "image": "https://www.darts-nerd.com/storage/1815/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
