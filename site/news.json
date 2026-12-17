@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T16:44:45.142189Z",
+  "generatedAt": "2026-12-17T20:51:24.406776Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day six latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-17T10:12:23.505178Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -333,15 +333,29 @@
           "kind": "Résultats & calendriers"
         }
       ],
-      "error": true
+      "error": false
     },
     {
       "id": "dartsnews",
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
+        {
+          "title": "\"I'm not going down that road again\": Dirk van Duijvenbode wants to put the controversy surrounding Van Barneveld match",
+          "url": "https://dartsnews.com/pdc/im-not-going-down-that-road-again-dirk-van-duijvenbode-wants-to-put-the-controversy-surrounding-van-barneveld-match",
+          "publishedAt": "2026-12-17T20:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-6b2408855af4f.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Bradley Brooks wins last seven legs on the spin to complete astonishing turnaround win over Paul Krohne at Ally Pally",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-2027-thursday-17-december-evening-session",
+          "publishedAt": "2026-12-17T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbradley-brooks-at-the-2027-pdc-world-darts-championship-6b2441313a033.jpg",
+          "kind": "Actualité"
+        },
         {
           "title": "\"The top 64 and the top 32 have to be tested regularly\" – Mensur Suljovic calls for a rethink of PDC doping controls",
           "url": "https://dartsnews.com/pdc/the-top-64-and-the-top-32-have-to-be-tested-regularly-mensur-suljovic-calls-for-a-rethink-of-pdc-doping-controls",
@@ -381,7 +395,7 @@
           "title": "Stephen Bunting wins battle of crowd favourites after Motomu Sakai lets golden opportunity slip",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-bunting-and-van-duijvenbode-bid-to-avoid-becoming-the-latest-big-name-casualties",
           "publishedAt": "2026-12-17T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fstephen-bunting-1-6b240bb58172a.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/stephen-bunting-1-6b240bb58172a.JPG@webp",
           "kind": "Actualité"
         },
         {
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-17T10:06:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niko-springer-1-6b231d2ad6fb9.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Kevin Doets left frustrated amid personal issue despite easy win: \"My worst game ever on this stage\"",
-          "url": "https://dartsnews.com/pdc/kevin-doets-left-frustrated-amid-personal-issue-despite-easy-win-my-worst-game-ever-on-this-stage",
-          "publishedAt": "2026-12-17T10:02:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kevin-doets-6b22aac1c53e1.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm only a Czech player from a small village\" - Karel Sedlacek targets two major debuts after World Darts Championship win over David Munyua",
-          "url": "https://dartsnews.com/pdc/im-only-a-czech-player-from-a-small-village-karel-sedlacek-targets-two-major-debuts-after-world-darts-championship-win-over-david-munyua",
-          "publishedAt": "2026-12-17T09:46:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/karel-sedlacek-6b231d2aedd59.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-17T16:44:45.142189Z",
+      "updatedAt": "2026-12-17T20:51:24.406776Z",
       "items": [
         {
           "title": "Adam Gawlas sort la tête de série Josh Rock dès le premier tour du Mondial",
