@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T11:41:27.673191Z",
+  "generatedAt": "2026-12-18T16:58:43.705736Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship day eight latest",
+          "url": "https://www.pdc.tv/news/2026/december/18/2026-27-paddy-power-world-darts-championship---day-eight-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Nerveless smith stuns price day seven alexandra palace",
           "url": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Van veen anderson progress with ruthless displays",
-          "url": "https://www.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,41 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
         {
-          "title": "LIVE World Darts Championship - Peter Wright fighting for his future as Henry Coates eyes major upset",
+          "title": "World Darts Championship preview: Michael van Gerwen begins bid for fourth world title as Fallon Sherrock dreams of another fairytale",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-michael-van-gerwen-begins-bid-for-fourth-world-title-as-fallon-sherrock-dreams-of-another-fairytale",
+          "publishedAt": "2026-12-18T14:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ffallon-sherrock-michael-van-gerwen.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I don't see why not\" - Move over, Beau Greaves? Fallon Sherrock still dreams of becoming the first female PDC world champion",
+          "url": "https://dartsnews.com/pdc/i-dont-see-why-not-move-over-beau-greaves-fallon-sherrock-still-dreams-of-becoming-the-first-female-pdc-world-champion",
+          "publishedAt": "2026-12-18T14:06:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/fallon-sherrock-at-beat-luke-littler-on-netflix-6ae5be4930369.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Danny Noppert criticises PDC major qualifying system: “They’ve achieved nothing all year”",
+          "url": "https://dartsnews.com/pdc/danny-noppert-criticises-pdc-major-qualifying-system-theyve-achieved-nothing-all-year",
+          "publishedAt": "2026-12-18T13:28:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/danny-noppert-3-6b253371d3eba.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "EXCLUSIVE: \"Whether I go up there or Lewis does\"– Philip Brzezinski responds to the MC debate at the 2027 Darts World Championship",
+          "url": "https://dartsnews.com/pdc/exclusive-whether-i-go-up-there-or-lewis-does-philip-brzezinski-responds-to-the-mc-debate-at-the-2027-darts-world-championship",
+          "publishedAt": "2026-12-18T11:54:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/philip-brzezinski-6b251ccfef04b.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Peter Wright's Ally Pally dream in tatters as Henry Coates produces statement performance",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-peter-wright-fighting-for-his-future-as-henry-coates-eyes-major-upset",
           "publishedAt": "2026-12-18T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-04%2Fpeter-wright-1-69d17a707f57f.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fhenry-coates-3-6b255c62a146b.JPG",
           "kind": "Actualité"
         },
         {
@@ -381,35 +409,7 @@
           "title": "Darts star risked losing it all two years after biggest career triumph: \"I've let myself go in the process\"",
           "url": "https://dartsnews.com/pdc/darts-star-risked-losing-it-all-two-years-after-biggest-career-triumph-ive-let-myself-go-in-the-process",
           "publishedAt": "2026-12-18T07:53:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ritchie-edhouse-2-6b23fed59a172.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It was a mistake on her part\": Stephen Bunting's unfortunate reason behind his new haircut after World Darts Championship scare",
-          "url": "https://dartsnews.com/pdc/it-was-a-mistake-on-her-part-stephen-buntings-unfortunate-reason-behind-his-new-haircut-after-world-darts-championship-scare",
-          "publishedAt": "2026-12-18T06:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/stephen-bunting-1-6b24627b3de91.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "PDC World Darts Championship Preview: Could Peter Wright face another early exit against rising talent Henry Coates?",
-          "url": "https://dartsnews.com/pdc/pdc-world-darts-championship-preview-could-peter-wright-face-another-early-exit-against-rising-talent-henry-coates",
-          "publishedAt": "2026-12-18T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/wrightcoates-6b1548930a7bf.png@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm not going down that road again\": Dirk van Duijvenbode wants to put the controversy surrounding Van Barneveld match aside",
-          "url": "https://dartsnews.com/pdc/im-not-going-down-that-road-again-dirk-van-duijvenbode-wants-to-put-the-controversy-surrounding-van-barneveld-match",
-          "publishedAt": "2026-12-17T20:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fdirk-van-duijvenbode-6b2408855af4f.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Gerwyn Price frozen out as Raymond Smith sends shockwaves through Ally Pally on dramatic Thursday night",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night",
-          "publishedAt": "2026-12-17T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fritchie-edhouse-2-6b23fed59a172.JPG",
           "kind": "Actualité"
         }
       ],
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-18T11:41:27.673191Z",
+      "updatedAt": "2026-12-18T16:58:43.705736Z",
       "items": [
+        {
+          "title": "Ryuta Arihara bat Brendan Dolan en mort subite pour ses débuts au Mondial PDC",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/ryuta-arihara-bat-brendan-dolan-mort-subite-mondial-pdc-18-12-2026",
+          "publishedAt": "2026-12-18T15:55:00Z",
+          "image": "https://www.darts-nerd.com/storage/1864/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Raymond Smith sort Gerwyn Price dès le premier tour du Mondial",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/raymond-smith-sort-gerwyn-price-premier-tour-mondial-pdc-17-12-2026",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/wade-greaves-choc-premier-tour-mondial-pdc-12-12-2026",
           "publishedAt": "2026-12-12T09:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1856/conversions/wade-greaves-choc-premier-tour-mondial-pdc-12-12-2026-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Dix joueurs et deux éliminés après la soirée 15 : la Premier League 2027 change de format",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/premier-league-darts-2027-dix-joueurs-rotation-eliminations-11-12-2026",
-          "publishedAt": "2026-12-11T15:50:00Z",
-          "image": "https://www.darts-nerd.com/storage/1818/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
