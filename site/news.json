@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T00:07:55.547318Z",
+  "generatedAt": "2026-12-18T05:40:25.743296Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "Nerveless smith stuns price day seven alexandra palace",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,20 +340,27 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
+        {
+          "title": "PDC World Darts Championship Preview: Could Peter Wright face another early exit against rising talent Henry Coates?",
+          "url": "https://dartsnews.com/pdc/pdc-world-darts-championship-preview-could-peter-wright-face-another-early-exit-against-rising-talent-henry-coates",
+          "publishedAt": "2026-12-18T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwrightcoates-6b1548930a7bf.png",
+          "kind": "Actualité"
+        },
         {
           "title": "\"I'm not going down that road again\": Dirk van Duijvenbode wants to put the controversy surrounding Van Barneveld match",
           "url": "https://dartsnews.com/pdc/im-not-going-down-that-road-again-dirk-van-duijvenbode-wants-to-put-the-controversy-surrounding-van-barneveld-match",
           "publishedAt": "2026-12-17T20:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-6b2408855af4f.jpg@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fdirk-van-duijvenbode-6b2408855af4f.jpg",
           "kind": "Actualité"
         },
         {
           "title": "World Darts Championship - Gerwyn Price frozen out as Raymond Smith sends shockwaves through Ally Pally on dramatic Thursday night",
           "url": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night",
           "publishedAt": "2026-12-17T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-17T10:57:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fphilip-brzezinski-lewis-jones-world-darts-championship-2027-6b23bfe961890.png",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"It just burst out of me\" - Niko Springer finally puts a year of hurt behind him with dramatic first World Darts Championship win",
-          "url": "https://dartsnews.com/pdc/it-just-burst-out-of-me-niko-springer-finally-puts-a-year-of-hurt-behind-him-with-dramatic-first-world-darts-championship-win",
-          "publishedAt": "2026-12-17T10:06:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niko-springer-1-6b231d2ad6fb9.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-18T00:07:55.547318Z",
+      "updatedAt": "2026-12-18T05:40:25.743296Z",
       "items": [
         {
           "title": "Adam Gawlas sort la tête de série Josh Rock dès le premier tour du Mondial",
