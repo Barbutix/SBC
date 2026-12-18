@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T20:51:24.406776Z",
+  "generatedAt": "2026-12-18T00:07:55.547318Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day six latest",
-          "url": "https://www.pdc.tv/news/2026/december/17/2026-27-paddy-power-world-darts-championship---day-six-latest/",
+          "title": "Nerveless smith stuns price day seven alexandra palace",
+          "url": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,7 +340,7 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "\"I'm not going down that road again\": Dirk van Duijvenbode wants to put the controversy surrounding Van Barneveld match",
@@ -350,10 +350,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Bradley Brooks wins last seven legs on the spin to complete astonishing turnaround win over Paul Krohne at Ally Pally",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-2027-thursday-17-december-evening-session",
+          "title": "World Darts Championship - Gerwyn Price frozen out as Raymond Smith sends shockwaves through Ally Pally on dramatic Thursday night",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night",
           "publishedAt": "2026-12-17T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbradley-brooks-at-the-2027-pdc-world-darts-championship-6b2441313a033.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg",
           "kind": "Actualité"
         },
         {
@@ -374,7 +374,7 @@
           "title": "Gerwyn Price dreaming of second world title as Ricky Evans brings Christmas cheer - World Darts Championship preview",
           "url": "https://dartsnews.com/pdc/gerwyn-price-dreaming-of-second-world-title-as-ricky-evans-brings-christmas-cheer-world-darts-championship-preview",
           "publishedAt": "2026-12-17T14:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcollagepriceevans-6b22f537ea7d4.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/collagepriceevans-6b22f537ea7d4.png@webp",
           "kind": "Actualité"
         },
         {
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-17T20:51:24.406776Z",
+      "updatedAt": "2026-12-18T00:07:55.547318Z",
       "items": [
         {
           "title": "Adam Gawlas sort la tête de série Josh Rock dès le premier tour du Mondial",
