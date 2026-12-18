@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T16:58:43.705736Z",
+  "generatedAt": "2026-12-18T21:14:38.428881Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
+        {
+          "title": "Wright vows to fight on despite ally pally exit",
+          "url": "https://www.pdc.tv/news/2026/december/18/wright-vows-to-fight-on-despite-ally-pally-exit/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "2026 27 paddy power world darts championship day eight latest",
           "url": "https://www.pdc.tv/news/2026/december/18/2026-27-paddy-power-world-darts-championship---day-eight-latest/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Entries remain open for 2027 pdc qualifying schools",
-          "url": "https://www.pdc.tv/news/2026/december/14/entries-remain-open-for-2027-pdc-qualifying-schools/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,43 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
+        {
+          "title": "\"The PDC can do what it wants\" – Martin Schindler leaves Premier League Darts hopes in PDC hands",
+          "url": "https://dartsnews.com/pdc/the-pdc-can-do-what-it-wants-martin-schindler-leaves-premier-league-darts-hopes-in-pdc-hands",
+          "publishedAt": "2026-12-18T20:11:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/martin-schindler-2-6b25915ac2936.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Peter Wright refuses to think about retirement after painful World Championship exit: \"I will win another before I retire\"",
+          "url": "https://dartsnews.com/pdc/peter-wright-refuses-to-think-about-retirement-after-painful-world-championship-exit-i-will-win-another-before-i-retire",
+          "publishedAt": "2026-12-18T20:06:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-wright10.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I think Dad will give me the days off\": Henry Coates cooked a thousand burgers ahead of his World Championship victory over Peter Wright:",
+          "url": "https://dartsnews.com/pdc/i-think-dad-will-give-me-the-days-off-henry-coates-cooked-a-thousand-burgers-ahead-of-his-world-championship-victory-over-peter-wright",
+          "publishedAt": "2026-12-18T19:20:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/henry-coates-1-6b255c62ba054.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship – Cam Crabtree makes light work of Mickey Mansell, Fallon Sherrock on stage now",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-van-gerwen-begins-title-bid-as-sherrock-hunts-another-famous-victory",
+          "publishedAt": "2026-12-18T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Ffallon-sherrock-1-6ae6fdc48a210.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Believe that things will happen when the time is right\" – Cam Crabtree draws inspiration from Peter Wright’s career",
+          "url": "https://dartsnews.com/pdc/believe-that-things-will-happen-when-the-time-is-right-cam-crabtree-draws-inspiration-from-peter-wrights-career",
+          "publishedAt": "2026-12-18T17:40:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cameron-crabtree-1-6b256da795280.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "World Darts Championship preview: Michael van Gerwen begins bid for fourth world title as Fallon Sherrock dreams of another fairytale",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-michael-van-gerwen-begins-bid-for-fourth-world-title-as-fallon-sherrock-dreams-of-another-fairytale",
@@ -371,45 +406,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Peter Wright's Ally Pally dream in tatters as Henry Coates produces statement performance",
+          "title": "World Darts Championship - The future is now: Peter Wright unable to roll back the years as Henry Coates impresses on Ally Pally debut",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-peter-wright-fighting-for-his-future-as-henry-coates-eyes-major-upset",
           "publishedAt": "2026-12-18T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fhenry-coates-3-6b255c62a146b.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Michael van Gerwen opens up about the impact of his divorce: “Perhaps I was too eager to get back out there”",
-          "url": "https://dartsnews.com/pdc/michael-van-gerwen-opens-up-about-the-impact-of-his-divorce-perhaps-i-was-too-eager-to-get-back-out-there",
-          "publishedAt": "2026-12-18T10:21:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-6b250bd565690.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I was ready to pack it all in\" - Bradley Brooks' Ally Pally breakthrough sets up dream showdown with Luke Humphries",
-          "url": "https://dartsnews.com/pdc/i-was-ready-to-pack-it-all-in-bradley-brooks-ally-pally-breakthrough-sets-up-dream-showdown-with-luke-humphries",
-          "publishedAt": "2026-12-18T09:36:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/bradley-brooks-at-the-2027-pdc-world-darts-championship-6b24485b50065.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I could beat anyone and Christmas is my time\" - Ricky Evans goes from thoughts of quitting darts to dreaming of Ally Pally glory",
-          "url": "https://dartsnews.com/pdc/i-could-beat-anyone-and-christmas-is-my-time-ricky-evans-goes-from-thoughts-of-quitting-darts-to-dreaming-of-ally-pally-glory",
-          "publishedAt": "2026-12-18T09:19:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ricky-evans-at-the-2027-pdc-world-darts-championship-6b24f94186fc8.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It's time to stop wondering\" - Q-School finally on the cards for Raymond Smith after stunning a flu-stricken Gerwyn Price at Ally Pally",
-          "url": "https://dartsnews.com/pdc/its-time-to-stop-wondering-q-school-finally-on-the-cards-for-raymond-smith-after-stunning-a-flu-stricken-gerwyn-price-at-ally-pally",
-          "publishedAt": "2026-12-18T08:52:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-smith-2-6b2467a4dfec6.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Darts star risked losing it all two years after biggest career triumph: \"I've let myself go in the process\"",
-          "url": "https://dartsnews.com/pdc/darts-star-risked-losing-it-all-two-years-after-biggest-career-triumph-ive-let-myself-go-in-the-process",
-          "publishedAt": "2026-12-18T07:53:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fritchie-edhouse-2-6b23fed59a172.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/henry-coates-peter-wright-1-6b255c62bbac4.JPG@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-18T16:58:43.705736Z",
+      "updatedAt": "2026-12-18T21:14:38.428881Z",
       "items": [
         {
           "title": "Ryuta Arihara bat Brendan Dolan en mort subite pour ses débuts au Mondial PDC",
