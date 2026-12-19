@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T15:58:15.517674Z",
+  "generatedAt": "2026-12-19T19:54:39.311722Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day nine latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,29 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
+        {
+          "title": "LIVE World Darts Championship - Nathan Aspinall begins world title bid as Mike De Decker returns to scene of Ally Pally collapse",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-saturday-evening-19-december-2026",
+          "publishedAt": "2026-12-19T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2025-12%2Fnathan-aspinall-2-6952a8f40a267.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"My divorce papers!\" – Michael van Gerwen comes up with savage answer to innocent question",
+          "url": "https://dartsnews.com/pdc/my-divorce-papers-michael-van-gerwen-comes-up-with-savage-answer-to-innocent-question",
+          "publishedAt": "2026-12-19T17:35:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/michael-van-gerwen-1-6adbc938a1f0b.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Luke Littler joins backlash after 13-year-old receives cardboard fish instead of £10,000 darts prize",
+          "url": "https://dartsnews.com/pdc/luke-littler-joins-backlash-after-13-year-old-receives-cardboard-fish-instead-of-ps10000-darts-prize",
+          "publishedAt": "2026-12-19T17:06:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwickeslittler-6b26b97a2c1fe.png",
+          "kind": "Actualité"
+        },
         {
           "title": "Gerwyn Price suffers heartbreaking loss away from darts just days after Alexandra Palace nightmare",
           "url": "https://dartsnews.com/pdc/gerwyn-price-suffers-heartbreaking-loss-away-from-darts-just-days-after-alexandra-palace-nightmare",
@@ -371,10 +392,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Ratajski beats Long, with Noppert v Hall closing out the session",
+          "title": "World Darts Championship - Dave Chisnall deals with Ashton challenge as Noppert survives five-set thriller",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-dave-chisnall-v-lisa-ashton-headlines-saturday-afternoon",
           "publishedAt": "2026-12-19T12:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fdanny-noppert-6b0c24933680f.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/dave-chisnall-6acb6b8283e5f.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -390,27 +411,6 @@
           "publishedAt": "2026-12-19T09:49:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2023-03/2023plsf-michael-van-gerwen-peter-wright2-640a6b13e1fce.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"I just wanted to get off the stage\" - Keane Barry admits Ally Pally crowd got to him during victory over Fallon Sherrock",
-          "url": "https://dartsnews.com/pdc/i-just-wanted-to-get-off-the-stage-keane-barry-admits-ally-pally-crowd-got-to-him-during-victory-over-fallon-sherrock",
-          "publishedAt": "2026-12-19T09:12:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/keane-barry-2-6b25a26f666ac.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm embarrassing myself here in front of millions\" - Ryan Joyce feels the heat as big names tumble at Ally Pally",
-          "url": "https://dartsnews.com/pdc/im-embarrassing-myself-here-in-front-of-millions-ryan-joyce-feels-the-heat-as-big-names-tumble-at-ally-pally",
-          "publishedAt": "2026-12-19T08:55:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryan-joyce-2-6b255c6317979.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Entitled to say what he's going to say\": Cam Crabtree received a text message from Rob Owen amid critical comments",
-          "url": "https://dartsnews.com/pdc/entitled-to-say-what-hes-going-to-say-cam-crabtree-received-a-text-message-from-rob-owen-amid-critical-comments",
-          "publishedAt": "2026-12-19T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-1-6b259d0d9766f.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-19T15:58:15.517674Z",
+      "updatedAt": "2026-12-19T19:54:39.311722Z",
       "items": [
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
