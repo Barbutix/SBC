@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T00:45:02.447076Z",
+  "generatedAt": "2026-12-19T05:47:54.596708Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "Van gerwen powers through as coates knocks out wright",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
+        {
+          "title": "World Darts Championship Preview - Can Lisa Ashton capitalise on Dave Chisnall’s dip in form?",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-can-lisa-ashton-capitalise-on-dave-chisnalls-dip-in-form",
+          "publishedAt": "2026-12-19T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Flisa-ashton-6af86eec86fed.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "Michael van Gerwen makes eyebrow-raising remark after World Championship win: \"I was playing against a bit of a fanboy\"",
           "url": "https://dartsnews.com/pdc/michael-van-gerwen-makes-eyebrow-raising-remark-after-world-championship-win-i-was-playing-against-a-bit-of-a-fanboy",
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-18T13:28:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/danny-noppert-3-6b253371d3eba.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "EXCLUSIVE: \"Whether I go up there or Lewis does\"– Philip Brzezinski responds to the MC debate at the 2027 Darts World Championship",
-          "url": "https://dartsnews.com/pdc/exclusive-whether-i-go-up-there-or-lewis-does-philip-brzezinski-responds-to-the-mc-debate-at-the-2027-darts-world-championship",
-          "publishedAt": "2026-12-18T11:54:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/philip-brzezinski-6b251ccfef04b.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-19T00:45:02.447076Z",
+      "updatedAt": "2026-12-19T05:47:54.596708Z",
       "items": [
         {
           "title": "Ryuta Arihara bat Brendan Dolan en mort subite pour ses débuts au Mondial PDC",
