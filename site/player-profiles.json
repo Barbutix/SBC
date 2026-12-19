@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T00:33:37.483959Z",
+  "generatedAt": "2026-12-19T05:45:43.093025Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "England",
       "age": 21,
       "rank": 78,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -101,11 +101,37 @@
         "Last 64 P31"
       ],
       "url": "https://dartsexplorer.com/en/player/last-64-p31-sp1077423",
-      "updatedAt": null,
-      "stats": {},
+      "country": "",
+      "age": null,
+      "rank": null,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 0,
+      "coverage": {
+        "average": 0,
+        "maximums": 0,
+        "scores100plus": 0,
+        "scores140plus": 0,
+        "checkoutPercent": 0,
+        "highestCheckout": 0
+      },
+      "legMatches": 0,
+      "stats": {
+        "average": null,
+        "maximums": null,
+        "scores100plus": null,
+        "scores140plus": null,
+        "checkoutPercent": null,
+        "highestCheckout": null,
+        "bestAverage": null,
+        "wins": null,
+        "played": 0,
+        "winRate": null,
+        "legsWon": null,
+        "legsLost": null
+      },
       "trend": [],
       "form": [],
-      "stale": true
+      "stale": false
     },
     {
       "id": "sp:player:1178691",
@@ -117,7 +143,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -208,7 +234,7 @@
       "country": "Canada",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 2,
       "coverage": {
         "average": 2,
@@ -250,81 +276,94 @@
       "stale": false
     },
     {
-      "id": "sp:player:1315473",
-      "name": "Runner Up Group C",
+      "id": "sp:player:1326840",
+      "name": "Gofford J.",
       "aliases": [
-        "Runner Up Group C"
+        "Gofford J."
       ],
-      "url": "https://dartsexplorer.com/en/player/runner-up-group-c-sp1315473",
-      "country": "",
+      "url": "https://dartsexplorer.com/en/player/gofford-j-sp1326840",
+      "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
-      "sample": 0,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
       "coverage": {
-        "average": 0,
-        "maximums": 0,
-        "scores100plus": 0,
-        "scores140plus": 0,
-        "checkoutPercent": 0,
-        "highestCheckout": 0
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
       },
-      "legMatches": 0,
+      "legMatches": 10,
       "stats": {
-        "average": null,
-        "maximums": null,
-        "scores100plus": null,
-        "scores140plus": null,
-        "checkoutPercent": null,
-        "highestCheckout": null,
-        "bestAverage": null,
-        "wins": null,
-        "played": 0,
-        "winRate": null,
-        "legsWon": null,
-        "legsLost": null
+        "average": 74.99,
+        "maximums": 5,
+        "scores100plus": 46,
+        "scores140plus": 24,
+        "checkoutPercent": 33.3,
+        "highestCheckout": 154,
+        "bestAverage": 80.39,
+        "wins": 8,
+        "played": 10,
+        "winRate": 80.0,
+        "legsWon": 28,
+        "legsLost": 15
       },
-      "trend": [],
-      "form": [],
-      "stale": false
-    },
-    {
-      "id": "sp:player:1315475",
-      "name": "Runner Up Group B",
-      "aliases": [
-        "Runner Up Group B"
+      "trend": [
+        {
+          "average": 73.67,
+          "result": "W"
+        },
+        {
+          "average": 79.54,
+          "result": "W"
+        },
+        {
+          "average": 77.74,
+          "result": "W"
+        },
+        {
+          "average": 80.39,
+          "result": "W"
+        },
+        {
+          "average": 55.58,
+          "result": "W"
+        },
+        {
+          "average": 77.74,
+          "result": "W"
+        },
+        {
+          "average": 74.32,
+          "result": "L"
+        },
+        {
+          "average": 74.42,
+          "result": "L"
+        },
+        {
+          "average": 78.79,
+          "result": "W"
+        },
+        {
+          "average": 77.74,
+          "result": "W"
+        }
       ],
-      "url": "https://dartsexplorer.com/en/player/runner-up-group-b-sp1315475",
-      "country": "",
-      "age": null,
-      "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
-      "sample": 0,
-      "coverage": {
-        "average": 0,
-        "maximums": 0,
-        "scores100plus": 0,
-        "scores140plus": 0,
-        "checkoutPercent": 0,
-        "highestCheckout": 0
-      },
-      "legMatches": 0,
-      "stats": {
-        "average": null,
-        "maximums": null,
-        "scores100plus": null,
-        "scores140plus": null,
-        "checkoutPercent": null,
-        "highestCheckout": null,
-        "bestAverage": null,
-        "wins": null,
-        "played": 0,
-        "winRate": null,
-        "legsWon": null,
-        "legsLost": null
-      },
-      "trend": [],
-      "form": [],
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
       "stale": false
     },
     {
@@ -337,7 +376,7 @@
       "country": "Netherlands",
       "age": 34,
       "rank": 23,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -428,7 +467,7 @@
       "country": "Belgium",
       "age": 31,
       "rank": 35,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -516,11 +555,85 @@
         "Jermaine Wattimena"
       ],
       "url": "https://dartsexplorer.com/en/player/jermaine-wattimena-sp186078",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "Netherlands",
+      "age": 38,
+      "rank": 20,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 9,
+      "coverage": {
+        "average": 9,
+        "maximums": 9,
+        "scores100plus": 9,
+        "scores140plus": 9,
+        "checkoutPercent": 7,
+        "highestCheckout": 9
+      },
+      "legMatches": 27,
+      "stats": {
+        "average": 96.86,
+        "maximums": 36,
+        "scores100plus": 116,
+        "scores140plus": 54,
+        "checkoutPercent": 41.57,
+        "highestCheckout": 147,
+        "bestAverage": 103.37,
+        "wins": 16,
+        "played": 30,
+        "winRate": 53.33,
+        "legsWon": 138,
+        "legsLost": 154
+      },
+      "trend": [
+        {
+          "average": 103.37,
+          "result": "L"
+        },
+        {
+          "average": 100.86,
+          "result": "W"
+        },
+        {
+          "average": 96.86,
+          "result": "L"
+        },
+        {
+          "average": 87.8,
+          "result": "W"
+        },
+        {
+          "average": 97.45,
+          "result": "W"
+        },
+        {
+          "average": 101.7,
+          "result": "W"
+        },
+        {
+          "average": 94.13,
+          "result": "W"
+        },
+        {
+          "average": 97.62,
+          "result": "L"
+        },
+        {
+          "average": 91.94,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:190416",
@@ -532,7 +645,7 @@
       "country": "England",
       "age": 35,
       "rank": 9,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -623,7 +736,7 @@
       "country": "England",
       "age": 38,
       "rank": 19,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -714,7 +827,7 @@
       "country": "Poland",
       "age": 49,
       "rank": 21,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -805,7 +918,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -896,7 +1009,7 @@
       "country": "Netherlands",
       "age": 45,
       "rank": 57,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -987,7 +1100,7 @@
       "country": "England",
       "age": 36,
       "rank": 24,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1078,7 +1191,7 @@
       "country": "Netherlands",
       "age": 35,
       "rank": 15,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1169,7 +1282,7 @@
       "country": "Norway",
       "age": 39,
       "rank": 80,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1260,7 +1373,7 @@
       "country": "Germany",
       "age": 43,
       "rank": 43,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1351,7 +1464,7 @@
       "country": "Australia",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -1431,11 +1544,89 @@
         "Callan Rydz"
       ],
       "url": "https://dartsexplorer.com/en/player/callan-rydz-sp253804",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "England",
+      "age": 28,
+      "rank": 42,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 9,
+        "highestCheckout": 10
+      },
+      "legMatches": 29,
+      "stats": {
+        "average": 91.95,
+        "maximums": 21,
+        "scores100plus": 102,
+        "scores140plus": 49,
+        "checkoutPercent": 42.11,
+        "highestCheckout": 132,
+        "bestAverage": 104.13,
+        "wins": 9,
+        "played": 30,
+        "winRate": 30.0,
+        "legsWon": 114,
+        "legsLost": 156
+      },
+      "trend": [
+        {
+          "average": 80.86,
+          "result": "L"
+        },
+        {
+          "average": 97,
+          "result": "L"
+        },
+        {
+          "average": 104.13,
+          "result": "W"
+        },
+        {
+          "average": 85.31,
+          "result": "L"
+        },
+        {
+          "average": 97.16,
+          "result": "L"
+        },
+        {
+          "average": 80.43,
+          "result": "L"
+        },
+        {
+          "average": 94.06,
+          "result": "W"
+        },
+        {
+          "average": 95.47,
+          "result": "L"
+        },
+        {
+          "average": 91.89,
+          "result": "L"
+        },
+        {
+          "average": 93.24,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:26108",
@@ -1444,11 +1635,89 @@
         "Raymond van Barneveld"
       ],
       "url": "https://dartsexplorer.com/en/player/raymond-van-barneveld-sp26108",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "Netherlands",
+      "age": 59,
+      "rank": 50,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 4,
+        "highestCheckout": 10
+      },
+      "legMatches": 29,
+      "stats": {
+        "average": 90.9,
+        "maximums": 18,
+        "scores100plus": 122,
+        "scores140plus": 61,
+        "checkoutPercent": 29.5,
+        "highestCheckout": 170,
+        "bestAverage": 103.3,
+        "wins": 13,
+        "played": 30,
+        "winRate": 43.33,
+        "legsWon": 109,
+        "legsLost": 148
+      },
+      "trend": [
+        {
+          "average": 82.04,
+          "result": "L"
+        },
+        {
+          "average": 92.9,
+          "result": "W"
+        },
+        {
+          "average": 90.92,
+          "result": "W"
+        },
+        {
+          "average": 83.56,
+          "result": "L"
+        },
+        {
+          "average": 87.4,
+          "result": "L"
+        },
+        {
+          "average": 100.36,
+          "result": "W"
+        },
+        {
+          "average": 89.59,
+          "result": "W"
+        },
+        {
+          "average": 103.3,
+          "result": "W"
+        },
+        {
+          "average": 94.16,
+          "result": "L"
+        },
+        {
+          "average": 84.73,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:272992",
@@ -1460,7 +1729,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1551,7 +1820,7 @@
       "country": "England",
       "age": 26,
       "rank": 52,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1642,7 +1911,7 @@
       "country": "Wales",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1733,7 +2002,7 @@
       "country": "New Zealand",
       "age": 38,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1820,7 +2089,7 @@
       "country": "Germany",
       "age": 32,
       "rank": 34,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1911,7 +2180,7 @@
       "country": "Canada",
       "age": 58,
       "rank": 86,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2002,7 +2271,7 @@
       "country": "India",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 6,
       "coverage": {
         "average": 6,
@@ -2076,7 +2345,7 @@
       "country": "Germany",
       "age": 32,
       "rank": 65,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2167,7 +2436,7 @@
       "country": "Germany",
       "age": null,
       "rank": 135,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -2250,7 +2519,7 @@
       "country": "Netherlands",
       "age": 26,
       "rank": 11,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2341,7 +2610,7 @@
       "country": "Czechia",
       "age": 24,
       "rank": 98,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -2425,11 +2694,85 @@
         "Scott Williams"
       ],
       "url": "https://dartsexplorer.com/en/player/scott-williams-sp337886",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "England",
+      "age": 36,
+      "rank": 51,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 9,
+      "coverage": {
+        "average": 9,
+        "maximums": 9,
+        "scores100plus": 9,
+        "scores140plus": 9,
+        "checkoutPercent": 7,
+        "highestCheckout": 9
+      },
+      "legMatches": 27,
+      "stats": {
+        "average": 94.76,
+        "maximums": 37,
+        "scores100plus": 93,
+        "scores140plus": 64,
+        "checkoutPercent": 41.71,
+        "highestCheckout": 170,
+        "bestAverage": 105.47,
+        "wins": 13,
+        "played": 30,
+        "winRate": 43.33,
+        "legsWon": 117,
+        "legsLost": 132
+      },
+      "trend": [
+        {
+          "average": 94.79,
+          "result": "W"
+        },
+        {
+          "average": 99.95,
+          "result": "W"
+        },
+        {
+          "average": 96.25,
+          "result": "L"
+        },
+        {
+          "average": 96.23,
+          "result": "W"
+        },
+        {
+          "average": 86.01,
+          "result": "L"
+        },
+        {
+          "average": 90.18,
+          "result": "W"
+        },
+        {
+          "average": 105.47,
+          "result": "L"
+        },
+        {
+          "average": 90.41,
+          "result": "L"
+        },
+        {
+          "average": 93.59,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:337889",
@@ -2441,7 +2784,7 @@
       "country": "England",
       "age": 22,
       "rank": 73,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2532,7 +2875,7 @@
       "country": "England",
       "age": 33,
       "rank": 38,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2620,11 +2963,85 @@
         "Kevin Doets"
       ],
       "url": "https://dartsexplorer.com/en/player/kevin-doets-sp342180",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "Netherlands",
+      "age": 28,
+      "rank": 17,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 9,
+      "coverage": {
+        "average": 9,
+        "maximums": 9,
+        "scores100plus": 9,
+        "scores140plus": 9,
+        "checkoutPercent": 9,
+        "highestCheckout": 9
+      },
+      "legMatches": 28,
+      "stats": {
+        "average": 95.9,
+        "maximums": 51,
+        "scores100plus": 164,
+        "scores140plus": 86,
+        "checkoutPercent": 39.44,
+        "highestCheckout": 170,
+        "bestAverage": 107.34,
+        "wins": 18,
+        "played": 30,
+        "winRate": 60.0,
+        "legsWon": 188,
+        "legsLost": 152
+      },
+      "trend": [
+        {
+          "average": 101.51,
+          "result": "W"
+        },
+        {
+          "average": 94.06,
+          "result": "L"
+        },
+        {
+          "average": 107.34,
+          "result": "W"
+        },
+        {
+          "average": 103.61,
+          "result": "W"
+        },
+        {
+          "average": 90.04,
+          "result": "W"
+        },
+        {
+          "average": 95.87,
+          "result": "W"
+        },
+        {
+          "average": 89.5,
+          "result": "W"
+        },
+        {
+          "average": 96.71,
+          "result": "L"
+        },
+        {
+          "average": 84.45,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:35969",
@@ -2633,11 +3050,89 @@
         "Joe Cullen"
       ],
       "url": "https://dartsexplorer.com/en/player/joe-cullen-sp35969",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "England",
+      "age": 37,
+      "rank": 32,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
+      },
+      "legMatches": 28,
+      "stats": {
+        "average": 91.85,
+        "maximums": 18,
+        "scores100plus": 120,
+        "scores140plus": 59,
+        "checkoutPercent": 32.5,
+        "highestCheckout": 160,
+        "bestAverage": 103.22,
+        "wins": 12,
+        "played": 30,
+        "winRate": 40.0,
+        "legsWon": 122,
+        "legsLost": 139
+      },
+      "trend": [
+        {
+          "average": 88.67,
+          "result": "L"
+        },
+        {
+          "average": 93.98,
+          "result": "L"
+        },
+        {
+          "average": 83.72,
+          "result": "L"
+        },
+        {
+          "average": 84.7,
+          "result": "L"
+        },
+        {
+          "average": 95.25,
+          "result": "L"
+        },
+        {
+          "average": 76.93,
+          "result": "L"
+        },
+        {
+          "average": 103.22,
+          "result": "L"
+        },
+        {
+          "average": 102.02,
+          "result": "W"
+        },
+        {
+          "average": 93.05,
+          "result": "L"
+        },
+        {
+          "average": 96.96,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:390628",
@@ -2646,11 +3141,89 @@
         "Connor Scutt"
       ],
       "url": "https://dartsexplorer.com/en/player/connor-scutt-sp390628",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "England",
+      "age": 30,
+      "rank": 55,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 6,
+        "highestCheckout": 10
+      },
+      "legMatches": 28,
+      "stats": {
+        "average": 91.55,
+        "maximums": 27,
+        "scores100plus": 108,
+        "scores140plus": 51,
+        "checkoutPercent": 35.83,
+        "highestCheckout": 167,
+        "bestAverage": 105.9,
+        "wins": 14,
+        "played": 30,
+        "winRate": 46.67,
+        "legsWon": 126,
+        "legsLost": 130
+      },
+      "trend": [
+        {
+          "average": 105.9,
+          "result": "W"
+        },
+        {
+          "average": 87.94,
+          "result": "W"
+        },
+        {
+          "average": 89.9,
+          "result": "L"
+        },
+        {
+          "average": 85.8,
+          "result": "L"
+        },
+        {
+          "average": 75.89,
+          "result": "L"
+        },
+        {
+          "average": 97.4,
+          "result": "L"
+        },
+        {
+          "average": 93.02,
+          "result": "W"
+        },
+        {
+          "average": 93.39,
+          "result": "W"
+        },
+        {
+          "average": 86.16,
+          "result": "L"
+        },
+        {
+          "average": 100.1,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:39330",
@@ -2659,11 +3232,89 @@
         "Christian Perez"
       ],
       "url": "https://dartsexplorer.com/en/player/christian-perez-sp39330",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "Philippines",
+      "age": null,
+      "rank": null,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
+      },
+      "legMatches": 29,
+      "stats": {
+        "average": 88.66,
+        "maximums": 13,
+        "scores100plus": 84,
+        "scores140plus": 49,
+        "checkoutPercent": 37.4,
+        "highestCheckout": 116,
+        "bestAverage": 94.06,
+        "wins": 20,
+        "played": 30,
+        "winRate": 66.67,
+        "legsWon": 95,
+        "legsLost": 71
+      },
+      "trend": [
+        {
+          "average": 89.73,
+          "result": "W"
+        },
+        {
+          "average": 92.04,
+          "result": "W"
+        },
+        {
+          "average": 83.35,
+          "result": "W"
+        },
+        {
+          "average": 89.46,
+          "result": "L"
+        },
+        {
+          "average": 87.07,
+          "result": "W"
+        },
+        {
+          "average": 93.9,
+          "result": "L"
+        },
+        {
+          "average": 94.06,
+          "result": "W"
+        },
+        {
+          "average": 82.66,
+          "result": "L"
+        },
+        {
+          "average": 81.24,
+          "result": "W"
+        },
+        {
+          "average": 93.1,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:39340",
@@ -2675,7 +3326,7 @@
       "country": "Japan",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2766,7 +3417,7 @@
       "country": "Scotland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2778,13 +3429,13 @@
       },
       "legMatches": 29,
       "stats": {
-        "average": 69.99,
-        "maximums": 2,
-        "scores100plus": 55,
-        "scores140plus": 14,
-        "checkoutPercent": 27.4,
+        "average": 73.48,
+        "maximums": 3,
+        "scores100plus": 57,
+        "scores140plus": 15,
+        "checkoutPercent": 28.8,
         "highestCheckout": 154,
-        "bestAverage": 81.04,
+        "bestAverage": 86.26,
         "wins": 15,
         "played": 30,
         "winRate": 50.0,
@@ -2792,10 +3443,6 @@
         "legsLost": 58
       },
       "trend": [
-        {
-          "average": 51.34,
-          "result": "W"
-        },
         {
           "average": 80.15,
           "result": "W"
@@ -2831,9 +3478,14 @@
         {
           "average": 60.9,
           "result": "L"
+        },
+        {
+          "average": 86.26,
+          "result": "W"
         }
       ],
       "form": [
+        "W",
         "L",
         "L",
         "L",
@@ -2841,7 +3493,6 @@
         "L",
         "W",
         "L",
-        "W",
         "W",
         "W"
       ],
@@ -2857,7 +3508,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2948,7 +3599,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2958,26 +3609,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 29,
+      "legMatches": 30,
       "stats": {
-        "average": 72.36,
+        "average": 73.49,
         "maximums": 2,
-        "scores100plus": 79,
-        "scores140plus": 23,
-        "checkoutPercent": 31.3,
-        "highestCheckout": 156,
+        "scores100plus": 80,
+        "scores140plus": 21,
+        "checkoutPercent": 34.6,
+        "highestCheckout": 131,
         "bestAverage": 81.38,
-        "wins": 17,
-        "played": 29,
-        "winRate": 58.62,
-        "legsWon": 70,
-        "legsLost": 60
+        "wins": 18,
+        "played": 30,
+        "winRate": 60.0,
+        "legsWon": 73,
+        "legsLost": 61
       },
       "trend": [
-        {
-          "average": 58.66,
-          "result": "W"
-        },
         {
           "average": 73.69,
           "result": "W"
@@ -3013,18 +3660,22 @@
         {
           "average": 80.33,
           "result": "L"
+        },
+        {
+          "average": 69.99,
+          "result": "W"
         }
       ],
       "form": [
-        "L",
-        "W",
         "W",
         "L",
         "W",
         "W",
         "L",
-        "L",
         "W",
+        "W",
+        "L",
+        "L",
         "W"
       ],
       "stale": false
@@ -3036,11 +3687,89 @@
         "Ricky Evans"
       ],
       "url": "https://dartsexplorer.com/en/player/ricky-evans-sp42237",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "England",
+      "age": 36,
+      "rank": 46,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 6,
+        "highestCheckout": 10
+      },
+      "legMatches": 29,
+      "stats": {
+        "average": 89.84,
+        "maximums": 19,
+        "scores100plus": 112,
+        "scores140plus": 45,
+        "checkoutPercent": 27.5,
+        "highestCheckout": 170,
+        "bestAverage": 95.11,
+        "wins": 14,
+        "played": 30,
+        "winRate": 46.67,
+        "legsWon": 124,
+        "legsLost": 135
+      },
+      "trend": [
+        {
+          "average": 84.12,
+          "result": "W"
+        },
+        {
+          "average": 87.74,
+          "result": "L"
+        },
+        {
+          "average": 95.11,
+          "result": "L"
+        },
+        {
+          "average": 90.99,
+          "result": "L"
+        },
+        {
+          "average": 88.97,
+          "result": "L"
+        },
+        {
+          "average": 91.73,
+          "result": "W"
+        },
+        {
+          "average": 89.41,
+          "result": "L"
+        },
+        {
+          "average": 87.71,
+          "result": "W"
+        },
+        {
+          "average": 94.35,
+          "result": "L"
+        },
+        {
+          "average": 88.27,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:460615",
@@ -3052,7 +3781,7 @@
       "country": "Hong Kong",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -3133,7 +3862,7 @@
       "country": "England",
       "age": 46,
       "rank": 33,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3224,7 +3953,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -3260,11 +3989,37 @@
         "Last 64 P13"
       ],
       "url": "https://dartsexplorer.com/en/player/last-64-p13-sp465338",
-      "updatedAt": null,
-      "stats": {},
+      "country": "",
+      "age": null,
+      "rank": null,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 0,
+      "coverage": {
+        "average": 0,
+        "maximums": 0,
+        "scores100plus": 0,
+        "scores140plus": 0,
+        "checkoutPercent": 0,
+        "highestCheckout": 0
+      },
+      "legMatches": 0,
+      "stats": {
+        "average": null,
+        "maximums": null,
+        "scores100plus": null,
+        "scores140plus": null,
+        "checkoutPercent": null,
+        "highestCheckout": null,
+        "bestAverage": null,
+        "wins": null,
+        "played": 0,
+        "winRate": null,
+        "legsWon": null,
+        "legsLost": null
+      },
       "trend": [],
       "form": [],
-      "stale": true
+      "stale": false
     },
     {
       "id": "sp:player:465370",
@@ -3276,7 +4031,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -3315,7 +4070,7 @@
       "country": "Ireland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3325,30 +4080,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 29,
+      "legMatches": 30,
       "stats": {
-        "average": 70.79,
+        "average": 69.86,
         "maximums": 4,
-        "scores100plus": 36,
-        "scores140plus": 15,
-        "checkoutPercent": 27.8,
-        "highestCheckout": 82,
+        "scores100plus": 31,
+        "scores140plus": 13,
+        "checkoutPercent": 30.2,
+        "highestCheckout": 154,
         "bestAverage": 86.71,
         "wins": 16,
-        "played": 29,
-        "winRate": 55.17,
-        "legsWon": 60,
-        "legsLost": 56
+        "played": 30,
+        "winRate": 53.33,
+        "legsWon": 61,
+        "legsLost": 59
       },
       "trend": [
-        {
-          "average": 73.83,
-          "result": "L"
-        },
-        {
-          "average": 72.89,
-          "result": "W"
-        },
         {
           "average": 58.65,
           "result": "L"
@@ -3380,9 +4127,19 @@
         {
           "average": 68.93,
           "result": "W"
+        },
+        {
+          "average": 68.82,
+          "result": "L"
+        },
+        {
+          "average": 68.52,
+          "result": "L"
         }
       ],
       "form": [
+        "L",
+        "L",
         "W",
         "L",
         "W",
@@ -3390,8 +4147,6 @@
         "W",
         "W",
         "L",
-        "L",
-        "W",
         "L"
       ],
       "stale": false
@@ -3406,7 +4161,7 @@
       "country": "Netherlands",
       "age": 33,
       "rank": 89,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3497,7 +4252,7 @@
       "country": "England",
       "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3588,7 +4343,7 @@
       "country": "England",
       "age": 56,
       "rank": 59,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3679,7 +4434,7 @@
       "country": "Finland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3691,24 +4446,20 @@
       },
       "legMatches": 28,
       "stats": {
-        "average": 76.66,
-        "maximums": 8,
-        "scores100plus": 58,
-        "scores140plus": 15,
-        "checkoutPercent": 38.6,
-        "highestCheckout": 118,
+        "average": 76.12,
+        "maximums": 7,
+        "scores100plus": 53,
+        "scores140plus": 13,
+        "checkoutPercent": 40.9,
+        "highestCheckout": 135,
         "bestAverage": 91.18,
         "wins": 18,
         "played": 30,
         "winRate": 60.0,
         "legsWon": 63,
-        "legsLost": 55
+        "legsLost": 56
       },
       "trend": [
-        {
-          "average": 82.64,
-          "result": "W"
-        },
         {
           "average": 77.62,
           "result": "L"
@@ -3744,19 +4495,23 @@
         {
           "average": 91.18,
           "result": "W"
+        },
+        {
+          "average": 77.3,
+          "result": "W"
         }
       ],
       "form": [
         "W",
         "W",
         "W",
-        "L",
         "W",
         "L",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "W",
+        "L"
       ],
       "stale": false
     },
@@ -3770,7 +4525,7 @@
       "country": "USA",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3852,6 +4607,97 @@
       "stale": false
     },
     {
+      "id": "sp:player:62050",
+      "name": "Trina Gulliver",
+      "aliases": [
+        "Trina Gulliver"
+      ],
+      "url": "https://dartsexplorer.com/en/player/trina-gulliver-sp62050",
+      "country": "England",
+      "age": null,
+      "rank": null,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
+      },
+      "legMatches": 30,
+      "stats": {
+        "average": 71.05,
+        "maximums": 2,
+        "scores100plus": 45,
+        "scores140plus": 15,
+        "checkoutPercent": 28.4,
+        "highestCheckout": 97,
+        "bestAverage": 82.09,
+        "wins": 16,
+        "played": 30,
+        "winRate": 53.33,
+        "legsWon": 63,
+        "legsLost": 59
+      },
+      "trend": [
+        {
+          "average": 69.37,
+          "result": "L"
+        },
+        {
+          "average": 82.09,
+          "result": "L"
+        },
+        {
+          "average": 72.73,
+          "result": "W"
+        },
+        {
+          "average": 73.22,
+          "result": "W"
+        },
+        {
+          "average": 66.14,
+          "result": "W"
+        },
+        {
+          "average": 62.89,
+          "result": "W"
+        },
+        {
+          "average": 72.29,
+          "result": "W"
+        },
+        {
+          "average": 80.52,
+          "result": "W"
+        },
+        {
+          "average": 69.6,
+          "result": "W"
+        },
+        {
+          "average": 61.65,
+          "result": "L"
+        }
+      ],
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "stale": false
+    },
+    {
       "id": "sp:player:62052",
       "name": "Lisa Ashton",
       "aliases": [
@@ -3861,7 +4707,7 @@
       "country": "England",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3952,7 +4798,7 @@
       "country": "England",
       "age": 41,
       "rank": 10,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4043,7 +4889,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 63,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4131,11 +4977,89 @@
         "Jeffrey De Graaf"
       ],
       "url": "https://dartsexplorer.com/en/player/jeffrey-de-graaf-sp83897",
-      "updatedAt": null,
-      "stats": {},
-      "trend": [],
-      "form": [],
-      "stale": true
+      "country": "Sweden",
+      "age": 36,
+      "rank": 40,
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 7,
+        "highestCheckout": 10
+      },
+      "legMatches": 29,
+      "stats": {
+        "average": 91.5,
+        "maximums": 27,
+        "scores100plus": 100,
+        "scores140plus": 63,
+        "checkoutPercent": 41.14,
+        "highestCheckout": 141,
+        "bestAverage": 99.13,
+        "wins": 16,
+        "played": 30,
+        "winRate": 53.33,
+        "legsWon": 139,
+        "legsLost": 136
+      },
+      "trend": [
+        {
+          "average": 87.21,
+          "result": "L"
+        },
+        {
+          "average": 98.28,
+          "result": "W"
+        },
+        {
+          "average": 99.13,
+          "result": "W"
+        },
+        {
+          "average": 91.36,
+          "result": "L"
+        },
+        {
+          "average": 87.29,
+          "result": "L"
+        },
+        {
+          "average": 86.29,
+          "result": "L"
+        },
+        {
+          "average": 86.75,
+          "result": "L"
+        },
+        {
+          "average": 91.66,
+          "result": "W"
+        },
+        {
+          "average": 92.1,
+          "result": "L"
+        },
+        {
+          "average": 94.98,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "stale": false
     },
     {
       "id": "sp:player:937493",
@@ -4147,7 +5071,7 @@
       "country": "Scotland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T00:33:37.483959Z",
+      "updatedAt": "2026-12-19T05:45:43.093025Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4159,24 +5083,20 @@
       },
       "legMatches": 26,
       "stats": {
-        "average": 69.39,
+        "average": 68.03,
         "maximums": 0,
-        "scores100plus": 74,
-        "scores140plus": 16,
-        "checkoutPercent": 23.0,
-        "highestCheckout": 136,
-        "bestAverage": 83.5,
-        "wins": 15,
+        "scores100plus": 73,
+        "scores140plus": 15,
+        "checkoutPercent": 14.75,
+        "highestCheckout": 110,
+        "bestAverage": 73.23,
+        "wins": 14,
         "played": 30,
-        "winRate": 50.0,
-        "legsWon": 53,
-        "legsLost": 51
+        "winRate": 46.67,
+        "legsWon": 51,
+        "legsLost": 52
       },
       "trend": [
-        {
-          "average": 83.5,
-          "result": "W"
-        },
         {
           "average": 71.45,
           "result": "W"
@@ -4212,18 +5132,22 @@
         {
           "average": 68.32,
           "result": "W"
+        },
+        {
+          "average": 69.95,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "L",
-        "L",
-        "L",
         "L",
         "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
         "W"
       ],
       "stale": false
