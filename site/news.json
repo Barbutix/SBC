@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T21:14:38.428881Z",
+  "generatedAt": "2026-12-19T00:45:02.447076Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,19 +52,19 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
-          "title": "Wright vows to fight on despite ally pally exit",
-          "url": "https://www.pdc.tv/news/2026/december/18/wright-vows-to-fight-on-despite-ally-pally-exit/",
+          "title": "Van gerwen powers through as coates knocks out wright",
+          "url": "https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
         },
         {
-          "title": "2026 27 paddy power world darts championship day eight latest",
-          "url": "https://www.pdc.tv/news/2026/december/18/2026-27-paddy-power-world-darts-championship---day-eight-latest/",
+          "title": "Wright vows to fight on despite ally pally exit",
+          "url": "https://www.pdc.tv/news/2026/december/18/wright-vows-to-fight-on-despite-ally-pally-exit/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
+        {
+          "title": "Michael van Gerwen makes eyebrow-raising remark after World Championship win: \"I was playing against a bit of a fanboy\"",
+          "url": "https://dartsnews.com/pdc/michael-van-gerwen-makes-eyebrow-raising-remark-after-world-championship-win-i-was-playing-against-a-bit-of-a-fanboy",
+          "publishedAt": "2026-12-18T23:15:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b25bb8ec83b9.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "\"The PDC can do what it wants\" – Martin Schindler leaves Premier League Darts hopes in PDC hands",
           "url": "https://dartsnews.com/pdc/the-pdc-can-do-what-it-wants-martin-schindler-leaves-premier-league-darts-hopes-in-pdc-hands",
@@ -364,10 +371,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship – Cam Crabtree makes light work of Mickey Mansell, Fallon Sherrock on stage now",
+          "title": "Michael van Gerwen survives tougher-than-expected World Championship opener as Fallon Sherrock crashes out",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-van-gerwen-begins-title-bid-as-sherrock-hunts-another-famous-victory",
           "publishedAt": "2026-12-18T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Ffallon-sherrock-1-6ae6fdc48a210.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-6b250bd613529.jpg",
           "kind": "Actualité"
         },
         {
@@ -381,7 +388,7 @@
           "title": "World Darts Championship preview: Michael van Gerwen begins bid for fourth world title as Fallon Sherrock dreams of another fairytale",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-michael-van-gerwen-begins-bid-for-fourth-world-title-as-fallon-sherrock-dreams-of-another-fairytale",
           "publishedAt": "2026-12-18T14:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ffallon-sherrock-michael-van-gerwen.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/fallon-sherrock-michael-van-gerwen.png@webp",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-18T11:54:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/philip-brzezinski-6b251ccfef04b.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - The future is now: Peter Wright unable to roll back the years as Henry Coates impresses on Ally Pally debut",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-peter-wright-fighting-for-his-future-as-henry-coates-eyes-major-upset",
-          "publishedAt": "2026-12-18T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/henry-coates-peter-wright-1-6b255c62bbac4.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-18T21:14:38.428881Z",
+      "updatedAt": "2026-12-19T00:45:02.447076Z",
       "items": [
         {
           "title": "Ryuta Arihara bat Brendan Dolan en mort subite pour ses débuts au Mondial PDC",
