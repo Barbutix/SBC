@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T05:45:43.093025Z",
+  "generatedAt": "2026-12-19T11:04:26.269339Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "England",
       "age": 21,
       "rank": 78,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -104,7 +104,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -143,7 +143,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -234,7 +234,7 @@
       "country": "Canada",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 2,
       "coverage": {
         "average": 2,
@@ -285,7 +285,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -376,7 +376,7 @@
       "country": "Netherlands",
       "age": 34,
       "rank": 23,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -467,7 +467,7 @@
       "country": "Belgium",
       "age": 31,
       "rank": 35,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -558,7 +558,7 @@
       "country": "Netherlands",
       "age": 38,
       "rank": 20,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -645,7 +645,7 @@
       "country": "England",
       "age": 35,
       "rank": 9,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -736,7 +736,7 @@
       "country": "England",
       "age": 38,
       "rank": 19,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -827,7 +827,7 @@
       "country": "Poland",
       "age": 49,
       "rank": 21,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -918,7 +918,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1009,7 +1009,7 @@
       "country": "Netherlands",
       "age": 45,
       "rank": 57,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1100,7 +1100,7 @@
       "country": "England",
       "age": 36,
       "rank": 24,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1191,7 +1191,7 @@
       "country": "Netherlands",
       "age": 35,
       "rank": 15,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1282,7 +1282,7 @@
       "country": "Norway",
       "age": 39,
       "rank": 80,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1373,7 +1373,7 @@
       "country": "Germany",
       "age": 43,
       "rank": 43,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1464,7 +1464,7 @@
       "country": "Australia",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -1547,7 +1547,7 @@
       "country": "England",
       "age": 28,
       "rank": 42,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1638,7 +1638,7 @@
       "country": "Netherlands",
       "age": 59,
       "rank": 50,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1729,7 +1729,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1820,7 +1820,7 @@
       "country": "England",
       "age": 26,
       "rank": 52,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1911,7 +1911,7 @@
       "country": "Wales",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2002,7 +2002,7 @@
       "country": "New Zealand",
       "age": 38,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -2089,7 +2089,7 @@
       "country": "Germany",
       "age": 32,
       "rank": 34,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2180,7 +2180,7 @@
       "country": "Canada",
       "age": 58,
       "rank": 86,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2271,7 +2271,7 @@
       "country": "India",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 6,
       "coverage": {
         "average": 6,
@@ -2345,7 +2345,7 @@
       "country": "Germany",
       "age": 32,
       "rank": 65,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2436,7 +2436,7 @@
       "country": "Germany",
       "age": null,
       "rank": 135,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -2519,7 +2519,7 @@
       "country": "Netherlands",
       "age": 26,
       "rank": 11,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2610,7 +2610,7 @@
       "country": "Czechia",
       "age": 24,
       "rank": 98,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -2697,7 +2697,7 @@
       "country": "England",
       "age": 36,
       "rank": 51,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -2784,7 +2784,7 @@
       "country": "England",
       "age": 22,
       "rank": 73,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2875,7 +2875,7 @@
       "country": "England",
       "age": 33,
       "rank": 38,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2966,7 +2966,7 @@
       "country": "Netherlands",
       "age": 28,
       "rank": 17,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -3053,7 +3053,7 @@
       "country": "England",
       "age": 37,
       "rank": 32,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3144,7 +3144,7 @@
       "country": "England",
       "age": 30,
       "rank": 55,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3235,7 +3235,7 @@
       "country": "Philippines",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3326,7 +3326,7 @@
       "country": "Japan",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3417,7 +3417,7 @@
       "country": "Scotland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3508,7 +3508,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3599,7 +3599,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3690,7 +3690,7 @@
       "country": "England",
       "age": 36,
       "rank": 46,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3781,7 +3781,7 @@
       "country": "Hong Kong",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -3862,7 +3862,7 @@
       "country": "England",
       "age": 46,
       "rank": 33,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -3953,7 +3953,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -3992,7 +3992,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -4031,7 +4031,7 @@
       "country": "",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 0,
       "coverage": {
         "average": 0,
@@ -4070,7 +4070,7 @@
       "country": "Ireland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4161,7 +4161,7 @@
       "country": "Netherlands",
       "age": 33,
       "rank": 89,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4252,7 +4252,7 @@
       "country": "England",
       "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4343,7 +4343,7 @@
       "country": "England",
       "age": 56,
       "rank": 59,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4434,7 +4434,7 @@
       "country": "Finland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4525,7 +4525,7 @@
       "country": "USA",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4616,7 +4616,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4707,7 +4707,7 @@
       "country": "England",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4798,7 +4798,7 @@
       "country": "England",
       "age": 41,
       "rank": 10,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4889,7 +4889,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 63,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -4980,7 +4980,7 @@
       "country": "Sweden",
       "age": 36,
       "rank": 40,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -5071,7 +5071,7 @@
       "country": "Scotland",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-19T05:45:43.093025Z",
+      "updatedAt": "2026-12-19T11:04:26.269339Z",
       "sample": 10,
       "coverage": {
         "average": 10,
