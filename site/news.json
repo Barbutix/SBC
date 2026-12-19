@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T11:07:51.900359Z",
+  "generatedAt": "2026-12-19T15:58:15.517674Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship day nine latest",
+          "url": "https://www.pdc.tv/news/2026/december/19/2026-27-paddy-power-world-darts-championship---day-nine-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Van gerwen powers through as coates knocks out wright",
           "url": "https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Voltage rediscovering his spark ahead of ally pally title tilt",
-          "url": "https://www.pdc.tv/news/2026/december/14/voltage-rediscovering-his-spark-ahead-of-ally-pally-title-tilt/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,43 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
+        {
+          "title": "Gerwyn Price suffers heartbreaking loss away from darts just days after Alexandra Palace nightmare",
+          "url": "https://dartsnews.com/pdc/gerwyn-price-suffers-heartbreaking-loss-away-from-darts-just-days-after-alexandra-palace-nightmare",
+          "publishedAt": "2026-12-19T14:49:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fgerwyn-price-at-the-2026-european-championship-6ade5b1a88c70.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship preview: Nathan Aspinall faces world champion as Mike De Decker feels the pressure",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-nathan-aspinall-faces-world-champion-as-mike-de-decker-feels-the-pressure",
+          "publishedAt": "2026-12-19T14:35:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fnathan-aspinall-6afcd78c80db7.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"There’s no trace of that player left\" – Vincent van der Voort fears Peter Wright’s World Darts Championship career may be over",
+          "url": "https://dartsnews.com/pdc/theres-no-trace-of-that-player-left-vincent-van-der-voort-fears-peter-wrights-world-darts-championship-career-may-be-over",
+          "publishedAt": "2026-12-19T13:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kc-2027wcr1-wright06.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"It’s not over yet. Of course, I want more\" - Japanese debutant far from finished after incredible World Championship victory",
+          "url": "https://dartsnews.com/pdc/its-not-over-yet-of-course-i-want-more-japanese-debutant-far-from-finished-after-incredible-world-championship-victory",
+          "publishedAt": "2026-12-19T12:33:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryuta-arihara-2-6b2677de3cbdd.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Ratajski beats Long, with Noppert v Hall closing out the session",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-dave-chisnall-v-lisa-ashton-headlines-saturday-afternoon",
+          "publishedAt": "2026-12-19T12:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fdanny-noppert-6b0c24933680f.jpg",
+          "kind": "Actualité"
+        },
         {
           "title": "\"I'm not here for the good of my health\" – Darts star makes brutally honest World Championship admission",
           "url": "https://dartsnews.com/pdc/im-not-here-for-the-good-of-my-health-darts-star-makes-brutally-honest-world-championship-admission",
@@ -376,41 +411,6 @@
           "publishedAt": "2026-12-19T07:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-1-6b259d0d9766f.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship Preview - Can Lisa Ashton capitalise on Dave Chisnall’s dip in form?",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-can-lisa-ashton-capitalise-on-dave-chisnalls-dip-in-form",
-          "publishedAt": "2026-12-19T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Flisa-ashton-6af86eec86fed.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Michael van Gerwen makes eyebrow-raising remark after World Championship win: \"I was playing against a bit of a fanboy\"",
-          "url": "https://dartsnews.com/pdc/michael-van-gerwen-makes-eyebrow-raising-remark-after-world-championship-win-i-was-playing-against-a-bit-of-a-fanboy",
-          "publishedAt": "2026-12-18T23:15:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b25bb8ec83b9.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"The PDC can do what it wants\" – Martin Schindler leaves Premier League Darts hopes in PDC hands",
-          "url": "https://dartsnews.com/pdc/the-pdc-can-do-what-it-wants-martin-schindler-leaves-premier-league-darts-hopes-in-pdc-hands",
-          "publishedAt": "2026-12-18T20:11:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/martin-schindler-2-6b25915ac2936.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Peter Wright refuses to think about retirement after painful World Championship exit: \"I will win another before I retire\"",
-          "url": "https://dartsnews.com/pdc/peter-wright-refuses-to-think-about-retirement-after-painful-world-championship-exit-i-will-win-another-before-i-retire",
-          "publishedAt": "2026-12-18T20:06:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-wright10.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I think Dad will give me the days off\": Henry Coates cooked a thousand burgers ahead of his World Championship victory over Peter Wright:",
-          "url": "https://dartsnews.com/pdc/i-think-dad-will-give-me-the-days-off-henry-coates-cooked-a-thousand-burgers-ahead-of-his-world-championship-victory-over-peter-wright",
-          "publishedAt": "2026-12-18T19:20:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/henry-coates-1-6b255c62ba054.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-19T11:07:51.900359Z",
+      "updatedAt": "2026-12-19T15:58:15.517674Z",
       "items": [
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
