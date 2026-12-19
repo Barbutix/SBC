@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T19:54:39.311722Z",
+  "generatedAt": "2026-12-19T23:14:16.535415Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day nine latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,27 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
-          "title": "LIVE World Darts Championship - Nathan Aspinall begins world title bid as Mike De Decker returns to scene of Ally Pally collapse",
+          "title": "\"I feel sorry for Mike\" – Nitin Kumar reveals how Ally Pally crowd contributed to De Decker's downfall",
+          "url": "https://dartsnews.com/pdc/i-feel-sorry-for-mike-nitin-kumar-reveals-how-ally-pally-crowd-contributed-to-de-deckers-downfall",
+          "publishedAt": "2026-12-19T22:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/nitin-kumar-at-the-2027-pdc-world-darts-championship-6b26f1dd17990.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Danny Noppert avoids early exit at the World Darts Championship and gets a chance for revenge: “It has to be much, much better”",
+          "url": "https://dartsnews.com/pdc/danny-noppert-avoids-early-exit-at-the-world-darts-championship-and-gets-a-chance-for-revenge-it-has-to-be-much-much-better",
+          "publishedAt": "2026-12-19T19:58:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/tl-2027wcr1-noppert2.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Nathan Aspinall puts in career-best Ally Pally performance to silence Van Schie onslaught with near-105 average",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-saturday-evening-19-december-2026",
           "publishedAt": "2026-12-19T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2025-12%2Fnathan-aspinall-2-6952a8f40a267.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26fe7bbeb22.JPG",
           "kind": "Actualité"
         },
         {
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-19T12:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/dave-chisnall-6acb6b8283e5f.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm not here for the good of my health\" – Darts star makes brutally honest World Championship admission",
-          "url": "https://dartsnews.com/pdc/im-not-here-for-the-good-of-my-health-darts-star-makes-brutally-honest-world-championship-admission",
-          "publishedAt": "2026-12-19T10:51:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/william-oconnor-1-6adbbb60ea6b3.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"He's out, isn't he?\" – Michael van Gerwen cannot resist Peter Wright joke after World Championship win",
-          "url": "https://dartsnews.com/pdc/hes-out-isnt-he-michael-van-gerwen-cannot-resist-peter-wright-joke-after-world-championship-win",
-          "publishedAt": "2026-12-19T09:49:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2023-03/2023plsf-michael-van-gerwen-peter-wright2-640a6b13e1fce.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-19T19:54:39.311722Z",
+      "updatedAt": "2026-12-19T23:14:16.535415Z",
       "items": [
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
