@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T23:14:16.535415Z",
+  "generatedAt": "2026-12-20T02:01:52.058327Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day nine latest",
-          "url": "https://www.pdc.tv/news/2026/december/19/2026-27-paddy-power-world-darts-championship---day-nine-latest/",
+          "title": "Emotional aspinall produces stellar display day nine",
+          "url": "https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
+        {
+          "title": "\"My grandad just died. Who cares?\" – Emotional Nathan Aspinall puts £1 million World Championship prize into perspective",
+          "url": "https://dartsnews.com/pdc/my-grandad-just-died-who-cares-emotional-nathan-aspinall-puts-ps1-million-world-championship-prize-into-perspective",
+          "publishedAt": "2026-12-20T00:29:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26fe7bbeb22.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "\"I feel sorry for Mike\" – Nitin Kumar reveals how Ally Pally crowd contributed to De Decker's downfall",
           "url": "https://dartsnews.com/pdc/i-feel-sorry-for-mike-nitin-kumar-reveals-how-ally-pally-crowd-contributed-to-de-deckers-downfall",
@@ -357,10 +364,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Nathan Aspinall puts in career-best Ally Pally performance to silence Van Schie onslaught with near-105 average",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-saturday-evening-19-december-2026",
+          "title": "World Darts Championship - Emotional Nathan Aspinall honours late grandfather after career-best display as Nitin Kumar hands Mike De Decker Ally Pally de-ja vu",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-emotional-nathan-aspinall-honours-late-grandfather-after-career-best-display-as-nitin-kumar-hands-mike-de-decker-ally-pally-de-ja-vu",
           "publishedAt": "2026-12-19T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26fe7bbeb22.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26ffd65d832.jpg",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-19T12:33:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryuta-arihara-2-6b2677de3cbdd.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Dave Chisnall deals with Ashton challenge as Noppert survives five-set thriller",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-dave-chisnall-v-lisa-ashton-headlines-saturday-afternoon",
-          "publishedAt": "2026-12-19T12:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/dave-chisnall-6acb6b8283e5f.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-19T23:14:16.535415Z",
+      "updatedAt": "2026-12-20T02:01:52.058327Z",
       "items": [
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
