@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T14:39:31.330178Z",
+  "generatedAt": "2026-12-20T18:53:54.012478Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "England",
       "age": 21,
       "rank": 78,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -104,7 +104,7 @@
       "country": "England",
       "age": null,
       "rank": 84,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -195,7 +195,7 @@
       "country": "England",
       "age": null,
       "rank": 151,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -286,7 +286,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -296,26 +296,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 28,
+      "legMatches": 27,
       "stats": {
-        "average": 86.44,
-        "maximums": 18,
-        "scores100plus": 74,
-        "scores140plus": 26,
-        "checkoutPercent": 46.1,
+        "average": 88.24,
+        "maximums": 21,
+        "scores100plus": 102,
+        "scores140plus": 35,
+        "checkoutPercent": 47.3,
         "highestCheckout": 141,
-        "bestAverage": 97.1,
+        "bestAverage": 99.12,
         "wins": 23,
         "played": 29,
         "winRate": 79.31,
-        "legsWon": 101,
+        "legsWon": 97,
         "legsLost": 50
       },
       "trend": [
-        {
-          "average": 81.08,
-          "result": "W"
-        },
         {
           "average": 83.83,
           "result": "W"
@@ -351,6 +347,10 @@
         {
           "average": 89.84,
           "result": "W"
+        },
+        {
+          "average": 99.12,
+          "result": "W"
         }
       ],
       "form": [
@@ -377,7 +377,7 @@
       "country": "Czechia",
       "age": 47,
       "rank": 38,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -468,7 +468,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 12,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -559,7 +559,7 @@
       "country": "Netherlands",
       "age": 38,
       "rank": 20,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -646,7 +646,7 @@
       "country": "England",
       "age": 35,
       "rank": 9,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -737,7 +737,7 @@
       "country": "England",
       "age": 43,
       "rank": 58,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -824,7 +824,7 @@
       "country": "Poland",
       "age": 49,
       "rank": 21,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -915,7 +915,7 @@
       "country": "England",
       "age": 36,
       "rank": 24,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1006,36 +1006,32 @@
       "country": "Norway",
       "age": 39,
       "rank": 80,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
         "maximums": 10,
         "scores100plus": 10,
         "scores140plus": 10,
-        "checkoutPercent": 7,
+        "checkoutPercent": 8,
         "highestCheckout": 10
       },
       "legMatches": 27,
       "stats": {
-        "average": 88.7,
-        "maximums": 16,
-        "scores100plus": 116,
-        "scores140plus": 59,
-        "checkoutPercent": 41.14,
-        "highestCheckout": 124,
+        "average": 88.58,
+        "maximums": 18,
+        "scores100plus": 130,
+        "scores140plus": 64,
+        "checkoutPercent": 39.62,
+        "highestCheckout": 161,
         "bestAverage": 95.42,
-        "wins": 10,
-        "played": 29,
-        "winRate": 34.48,
+        "wins": 11,
+        "played": 30,
+        "winRate": 36.67,
         "legsWon": 104,
         "legsLost": 143
       },
       "trend": [
-        {
-          "average": 89.26,
-          "result": "L"
-        },
         {
           "average": 84.97,
           "result": "L"
@@ -1071,10 +1067,15 @@
         {
           "average": 91.98,
           "result": "W"
+        },
+        {
+          "average": 88.08,
+          "result": "W"
         }
       ],
       "form": [
         "W",
+        "W",
         "L",
         "L",
         "L",
@@ -1082,7 +1083,6 @@
         "L",
         "L",
         "W",
-        "L",
         "L"
       ],
       "stale": false
@@ -1097,7 +1097,7 @@
       "country": "Germany",
       "age": 43,
       "rank": 43,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1188,7 +1188,7 @@
       "country": "England",
       "age": 28,
       "rank": 42,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1279,7 +1279,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1370,7 +1370,7 @@
       "country": "England",
       "age": 26,
       "rank": 52,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1461,7 +1461,7 @@
       "country": "Germany",
       "age": 32,
       "rank": 34,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1552,7 +1552,7 @@
       "country": "Czechia",
       "age": 24,
       "rank": 98,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1639,36 +1639,32 @@
       "country": "England",
       "age": 36,
       "rank": 51,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
         "maximums": 9,
         "scores100plus": 9,
         "scores140plus": 9,
-        "checkoutPercent": 7,
+        "checkoutPercent": 8,
         "highestCheckout": 9
       },
-      "legMatches": 27,
+      "legMatches": 26,
       "stats": {
-        "average": 94.76,
-        "maximums": 37,
-        "scores100plus": 93,
-        "scores140plus": 64,
-        "checkoutPercent": 41.71,
+        "average": 94.66,
+        "maximums": 39,
+        "scores100plus": 101,
+        "scores140plus": 67,
+        "checkoutPercent": 44.0,
         "highestCheckout": 170,
         "bestAverage": 105.47,
         "wins": 13,
         "played": 30,
         "winRate": 43.33,
-        "legsWon": 117,
-        "legsLost": 132
+        "legsWon": 111,
+        "legsLost": 130
       },
       "trend": [
-        {
-          "average": 94.79,
-          "result": "W"
-        },
         {
           "average": 99.95,
           "result": "W"
@@ -1700,18 +1696,22 @@
         {
           "average": 93.59,
           "result": "W"
+        },
+        {
+          "average": 93.85,
+          "result": "W"
         }
       ],
       "form": [
         "W",
-        "L",
-        "L",
-        "W",
         "W",
         "L",
+        "L",
+        "W",
         "W",
         "L",
         "W",
+        "L",
         "W"
       ],
       "stale": false
@@ -1726,7 +1726,7 @@
       "country": "England",
       "age": 22,
       "rank": 73,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1817,7 +1817,7 @@
       "country": "Netherlands",
       "age": 28,
       "rank": 17,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1904,7 +1904,7 @@
       "country": "England",
       "age": 37,
       "rank": 32,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1914,26 +1914,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 28,
+      "legMatches": 27,
       "stats": {
-        "average": 91.85,
-        "maximums": 18,
-        "scores100plus": 120,
-        "scores140plus": 59,
-        "checkoutPercent": 32.5,
+        "average": 92.62,
+        "maximums": 21,
+        "scores100plus": 126,
+        "scores140plus": 63,
+        "checkoutPercent": 33.4,
         "highestCheckout": 160,
         "bestAverage": 103.22,
-        "wins": 12,
+        "wins": 11,
         "played": 30,
-        "winRate": 40.0,
-        "legsWon": 122,
-        "legsLost": 139
+        "winRate": 36.67,
+        "legsWon": 116,
+        "legsLost": 135
       },
       "trend": [
-        {
-          "average": 88.67,
-          "result": "L"
-        },
         {
           "average": 93.98,
           "result": "L"
@@ -1969,13 +1965,17 @@
         {
           "average": 96.96,
           "result": "W"
+        },
+        {
+          "average": 96.34,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
         "L",
         "W",
         "L",
+        "W",
         "L",
         "L",
         "L",
@@ -1995,7 +1995,7 @@
       "country": "England",
       "age": 30,
       "rank": 55,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2086,7 +2086,7 @@
       "country": "Philippines",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2177,7 +2177,7 @@
       "country": "Japan",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2187,26 +2187,22 @@
         "checkoutPercent": 8,
         "highestCheckout": 10
       },
-      "legMatches": 26,
+      "legMatches": 25,
       "stats": {
-        "average": 25.69,
-        "maximums": 6,
-        "scores100plus": 106,
-        "scores140plus": 69,
-        "checkoutPercent": 36.5,
-        "highestCheckout": 141,
+        "average": 34.7,
+        "maximums": 8,
+        "scores100plus": 112,
+        "scores140plus": 81,
+        "checkoutPercent": 37.0,
+        "highestCheckout": 161,
         "bestAverage": 92.46,
         "wins": 13,
         "played": 30,
         "winRate": 43.33,
-        "legsWon": 73,
-        "legsLost": 87
+        "legsWon": 71,
+        "legsLost": 82
       },
       "trend": [
-        {
-          "average": 0,
-          "result": "L"
-        },
         {
           "average": 0,
           "result": "W"
@@ -2242,19 +2238,23 @@
         {
           "average": 92.46,
           "result": "W"
+        },
+        {
+          "average": 90.11,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L",
         "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
       ],
       "stale": false
     },
@@ -2268,7 +2268,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2359,7 +2359,7 @@
       "country": "England",
       "age": 36,
       "rank": 46,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2450,7 +2450,7 @@
       "country": "Ireland",
       "age": 40,
       "rank": 29,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -2537,36 +2537,32 @@
       "country": "England",
       "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
         "maximums": 10,
         "scores100plus": 10,
         "scores140plus": 10,
-        "checkoutPercent": 9,
+        "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 28,
+      "legMatches": 27,
       "stats": {
-        "average": 87.48,
-        "maximums": 20,
-        "scores100plus": 125,
-        "scores140plus": 63,
-        "checkoutPercent": 37.33,
-        "highestCheckout": 126,
+        "average": 88.15,
+        "maximums": 23,
+        "scores100plus": 137,
+        "scores140plus": 68,
+        "checkoutPercent": 36.7,
+        "highestCheckout": 124,
         "bestAverage": 96.58,
-        "wins": 15,
+        "wins": 16,
         "played": 30,
-        "winRate": 50.0,
-        "legsWon": 133,
-        "legsLost": 132
+        "winRate": 53.33,
+        "legsWon": 129,
+        "legsLost": 126
       },
       "trend": [
-        {
-          "average": 85.99,
-          "result": "W"
-        },
         {
           "average": 82.55,
           "result": "L"
@@ -2602,19 +2598,23 @@
         {
           "average": 96.58,
           "result": "W"
+        },
+        {
+          "average": 92.6,
+          "result": "W"
         }
       ],
       "form": [
         "W",
-        "L",
-        "L",
         "W",
         "L",
         "L",
         "W",
         "L",
         "L",
-        "W"
+        "W",
+        "L",
+        "L"
       ],
       "stale": false
     },
@@ -2628,7 +2628,7 @@
       "country": "England",
       "age": 56,
       "rank": 59,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2640,24 +2640,20 @@
       },
       "legMatches": 26,
       "stats": {
-        "average": 88.5,
-        "maximums": 24,
-        "scores100plus": 98,
-        "scores140plus": 47,
-        "checkoutPercent": 40.89,
+        "average": 89.0,
+        "maximums": 25,
+        "scores100plus": 116,
+        "scores140plus": 48,
+        "checkoutPercent": 39.78,
         "highestCheckout": 149,
         "bestAverage": 98.13,
         "wins": 9,
-        "played": 29,
-        "winRate": 31.03,
+        "played": 30,
+        "winRate": 30.0,
         "legsWon": 94,
         "legsLost": 139
       },
       "trend": [
-        {
-          "average": 83.8,
-          "result": "L"
-        },
         {
           "average": 78.72,
           "result": "L"
@@ -2693,17 +2689,21 @@
         {
           "average": 96.39,
           "result": "W"
+        },
+        {
+          "average": 88.76,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
-        "L",
         "L",
         "W",
         "L",
-        "W",
+        "L",
         "W",
         "L",
+        "W",
+        "W",
         "L",
         "L"
       ],
@@ -2719,7 +2719,7 @@
       "country": "USA",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2810,7 +2810,7 @@
       "country": "Sweden",
       "age": 36,
       "rank": 40,
-      "updatedAt": "2026-12-20T14:39:31.330178Z",
+      "updatedAt": "2026-12-20T18:53:54.012478Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -2820,26 +2820,22 @@
         "checkoutPercent": 7,
         "highestCheckout": 10
       },
-      "legMatches": 29,
+      "legMatches": 28,
       "stats": {
-        "average": 91.5,
-        "maximums": 27,
-        "scores100plus": 100,
-        "scores140plus": 63,
-        "checkoutPercent": 41.14,
+        "average": 91.96,
+        "maximums": 28,
+        "scores100plus": 120,
+        "scores140plus": 64,
+        "checkoutPercent": 39.71,
         "highestCheckout": 141,
         "bestAverage": 99.13,
         "wins": 16,
         "played": 30,
         "winRate": 53.33,
-        "legsWon": 139,
-        "legsLost": 136
+        "legsWon": 134,
+        "legsLost": 130
       },
       "trend": [
-        {
-          "average": 87.21,
-          "result": "L"
-        },
         {
           "average": 98.28,
           "result": "W"
@@ -2875,19 +2871,23 @@
         {
           "average": 94.98,
           "result": "W"
+        },
+        {
+          "average": 91.79,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
         "L",
         "W",
         "L",
+        "W",
+        "L",
         "L",
         "L",
         "L",
         "W",
-        "W",
-        "L"
+        "W"
       ],
       "stale": false
     }
