@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T08:29:06.265596Z",
+  "generatedAt": "2026-12-20T14:56:09.387517Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,40 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
+        {
+          "title": "Jack johnson claims jdc world championship in last leg thriller",
+          "url": "https://www.pdc.tv/news/2026/december/20/jack-johnson-claims-jdc-world-championship-in-last-leg-thriller/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "2026 27 paddy power world darts championship day ten latest",
+          "url": "https://www.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Doets chasing world championship target",
+          "url": "https://www.pdc.tv/news/2026/december/20/doets-chasing-world-championship-target/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Asian tour representatives thriving as more history beckons at world championship",
+          "url": "https://www.pdc.tv/news/2026/december/20/asian-tour-representatives-thriving-as-more-history-beckons-at-world-championship/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Emotional aspinall produces stellar display day nine",
           "url": "https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine/",
@@ -101,38 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Humphries eyeing alexandra palace legacy",
-          "url": "https://www.pdc.tv/news/2026/december/16/humphries-eyeing-alexandra-palace-legacy/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Hunt dumps out clayton as searle wins ally pally classic",
-          "url": "https://www.pdc.tv/news/2026/december/15/Hunt-dumps-out-Clayton-as-Searle-wins-Ally-Pally-classic/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Searle to continue support for cure adoa foundation at ally pally",
-          "url": "https://www.pdc.tv/news/2026/december/15/searle-to-continue-support-for-cure-adoa-foundation-at-ally-pally/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Sensational smith sets anderson showdown world darts championship",
-          "url": "https://www.pdc.tv/news/2026/december/14/sensational-smith-sets-anderson-showdown-world-darts-championship/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,76 +340,76 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
+        {
+          "title": "“What on earth am I doing here?” – Raymond van Barneveld's Ally Pally negativity becomes a laughing matter",
+          "url": "https://dartsnews.com/pdc/what-on-earth-am-i-doing-here-raymond-van-barnevelds-ally-pally-negativity-becomes-a-laughing-matter",
+          "publishedAt": "2026-12-20T14:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-1-6b27d6841cfe0.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship Preview - Luke Littler continues historic title pursuit as Beau Greaves eyes another major scalp",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-luke-littler-continues-historic-title-pursuit-as-beau-greaves-eyes-another-major-scalp",
+          "publishedAt": "2026-12-20T13:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-littler-beau-greaves-sunday-evening-pdc-world-darts-championship-preview-collage-6b26820666113.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Dartitis is an arsehole\": Ricardo Pietreczko overcomes slump to send statement in Daniel Klose win",
+          "url": "https://dartsnews.com/pdc/dartitis-is-an-arsehole-ricardo-pietreczko-overcomes-slump-to-send-statement-in-daniel-klose-win",
+          "publishedAt": "2026-12-20T12:10:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ricardo-pietreczko-2-6b27aa148486d.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Vincent van der Voort fears for the future of Belgian darts after another World Championship fiasco: \"It’s not exactly a strong group, is it?\"",
+          "url": "https://dartsnews.com/pdc/vincent-van-der-voort-fears-for-the-future-of-belgian-darts-after-another-world-championship-fiasco-its-not-exactly-a-strong-group-is-it",
+          "publishedAt": "2026-12-20T12:08:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/mike-de-decker-6b27c3dc05292.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Gilding defeats Muramatsu, with Joe Cullen v Showman Scott Williams closing out the session later",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-joe-cullen-v-showman-scott-williams-headlines-start-to-second-round",
+          "publishedAt": "2026-12-20T11:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fandrew-gilding-6ad231e9ecc6c.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Darts player who beat Luke Littler earlier this year now surprises even himself at the World Championship",
+          "url": "https://dartsnews.com/pdc/darts-player-who-beat-luke-littler-earlier-this-year-now-surprises-even-himself-at-the-world-championship",
+          "publishedAt": "2026-12-20T09:37:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2025-12/krzysztof-ratajski-6953e716c9b53.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "First Gian van Veen, now Richard Veenstra: Asian darts star suspects he is being underestimated",
+          "url": "https://dartsnews.com/pdc/first-gian-van-veen-now-richard-veenstra-asian-darts-star-suspects-he-is-being-underestimated",
+          "publishedAt": "2026-12-20T09:22:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/man-lok-leung-1-6b2685e859912.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Teach me to open my mouth\" - Luke Woodhouse jokes PDC had the last laugh with his nine-day Ally Pally wait",
+          "url": "https://dartsnews.com/pdc/teach-me-to-open-my-mouth-luke-woodhouse-jokes-pdc-had-the-last-laugh-with-his-nine-day-ally-pally-wait",
+          "publishedAt": "2026-12-20T09:03:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-woodhouse-at-the-2027-pdc-world-darts-championship-6b2711310c0ac.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"This makes no sense\" – Mike De Decker frustrated after another disappointment at the World Darts Championship",
+          "url": "https://dartsnews.com/pdc/this-makes-no-sense-mike-de-decker-frustrated-after-another-disappointment-at-the-world-darts-championship",
+          "publishedAt": "2026-12-20T08:46:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/mike-de-decker-1-6b2795bf8d049.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Dave Chisnall's wife delivered unwelcome news before World Championship: \"I went, oh no\"",
           "url": "https://dartsnews.com/pdc/dave-chisnalls-wife-delivered-unwelcome-news-before-world-championship-i-went-oh-no",
           "publishedAt": "2026-12-20T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/dave-chisnall-6adbabbe0b672.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship Preview - Joe Cullen and Scott Williams battle for potential Luke Littler showdown at Ally Pally",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-joe-cullen-and-scott-williams-battle-for-potential-luke-littler-showdown-at-ally-pally",
-          "publishedAt": "2026-12-20T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjoe-cullen-scott-williams-pdc-world-darts-championship-sunday-afternoon-preview-collage-6b2680739f597.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"My grandad just died. Who cares?\" – Emotional Nathan Aspinall puts £1 million World Championship prize into perspective",
-          "url": "https://dartsnews.com/pdc/my-grandad-just-died-who-cares-emotional-nathan-aspinall-puts-ps1-million-world-championship-prize-into-perspective",
-          "publishedAt": "2026-12-20T00:29:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26fe7bbeb22.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I feel sorry for Mike\" – Nitin Kumar reveals how Ally Pally crowd contributed to De Decker's downfall",
-          "url": "https://dartsnews.com/pdc/i-feel-sorry-for-mike-nitin-kumar-reveals-how-ally-pally-crowd-contributed-to-de-deckers-downfall",
-          "publishedAt": "2026-12-19T22:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/nitin-kumar-at-the-2027-pdc-world-darts-championship-6b26f1dd17990.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Danny Noppert avoids early exit at the World Darts Championship and gets a chance for revenge: “It has to be much, much better”",
-          "url": "https://dartsnews.com/pdc/danny-noppert-avoids-early-exit-at-the-world-darts-championship-and-gets-a-chance-for-revenge-it-has-to-be-much-much-better",
-          "publishedAt": "2026-12-19T19:58:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/tl-2027wcr1-noppert2.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Emotional Nathan Aspinall honours late grandfather after career-best display as Nitin Kumar hands Mike De Decker Ally Pally de-ja vu",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-emotional-nathan-aspinall-honours-late-grandfather-after-career-best-display-as-nitin-kumar-hands-mike-de-decker-ally-pally-de-ja-vu",
-          "publishedAt": "2026-12-19T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/nathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26ffd65d832.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"My divorce papers!\" – Michael van Gerwen comes up with savage answer to innocent question",
-          "url": "https://dartsnews.com/pdc/my-divorce-papers-michael-van-gerwen-comes-up-with-savage-answer-to-innocent-question",
-          "publishedAt": "2026-12-19T17:35:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/michael-van-gerwen-1-6adbc938a1f0b.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Luke Littler joins backlash after 13-year-old receives cardboard fish instead of £10,000 darts prize",
-          "url": "https://dartsnews.com/pdc/luke-littler-joins-backlash-after-13-year-old-receives-cardboard-fish-instead-of-ps10000-darts-prize",
-          "publishedAt": "2026-12-19T17:06:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwickeslittler-6b26b97a2c1fe.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Gerwyn Price suffers heartbreaking loss away from darts just days after Alexandra Palace nightmare",
-          "url": "https://dartsnews.com/pdc/gerwyn-price-suffers-heartbreaking-loss-away-from-darts-just-days-after-alexandra-palace-nightmare",
-          "publishedAt": "2026-12-19T14:49:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fgerwyn-price-at-the-2026-european-championship-6ade5b1a88c70.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship preview: Nathan Aspinall faces world champion as Mike De Decker feels the pressure",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-nathan-aspinall-faces-world-champion-as-mike-de-decker-feels-the-pressure",
-          "publishedAt": "2026-12-19T14:35:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fnathan-aspinall-6afcd78c80db7.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fdave-chisnall-6adbabbe0b672.jpg",
           "kind": "Actualité"
         }
       ],
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-20T08:29:06.265596Z",
+      "updatedAt": "2026-12-20T14:56:09.387517Z",
       "items": [
+        {
+          "title": "Aspinall dédie à son grand-père sa victoire à 104 de moyenne au Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/aspinall-dedie-victoire-grand-pere-104-moyenne-mondial-pdc-20-12-2026",
+          "publishedAt": "2026-12-20T08:58:58Z",
+          "image": "https://www.darts-nerd.com/storage/1868/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/henry-coates-boucher-sort-peter-wright-debuts-mondial-pdc-19-12-2026",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/cor-dekker-renverse-chris-dobey-tie-break-mondial-pdc-14-12-2026",
           "publishedAt": "2026-12-14T09:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1852/conversions/cor-dekker-renverse-chris-dobey-tie-break-mondial-pdc-14-12-2026-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Jack Drayton, ex-golfeur de 20 ans, sort Menzies pour ses débuts au Mondial PDC",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/jack-drayton-ex-golfeur-sort-menzies-debut-mondial-pdc-13-12-2026",
-          "publishedAt": "2026-12-13T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1854/conversions/jack-drayton-ex-golfeur-sort-menzies-debut-mondial-pdc-13-12-2026-hero.webp",
           "kind": "Actualité"
         }
       ],
