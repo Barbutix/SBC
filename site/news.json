@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T02:01:52.058327Z",
+  "generatedAt": "2026-12-20T08:29:06.265596Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "Emotional aspinall produces stellar display day nine",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
+        {
+          "title": "Dave Chisnall's wife delivered unwelcome news before World Championship: \"I went, oh no\"",
+          "url": "https://dartsnews.com/pdc/dave-chisnalls-wife-delivered-unwelcome-news-before-world-championship-i-went-oh-no",
+          "publishedAt": "2026-12-20T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/dave-chisnall-6adbabbe0b672.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship Preview - Joe Cullen and Scott Williams battle for potential Luke Littler showdown at Ally Pally",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-joe-cullen-and-scott-williams-battle-for-potential-luke-littler-showdown-at-ally-pally",
+          "publishedAt": "2026-12-20T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjoe-cullen-scott-williams-pdc-world-darts-championship-sunday-afternoon-preview-collage-6b2680739f597.png",
+          "kind": "Actualité"
+        },
         {
           "title": "\"My grandad just died. Who cares?\" – Emotional Nathan Aspinall puts £1 million World Championship prize into perspective",
           "url": "https://dartsnews.com/pdc/my-grandad-just-died-who-cares-emotional-nathan-aspinall-puts-ps1-million-world-championship-prize-into-perspective",
@@ -367,7 +381,7 @@
           "title": "World Darts Championship - Emotional Nathan Aspinall honours late grandfather after career-best display as Nitin Kumar hands Mike De Decker Ally Pally de-ja vu",
           "url": "https://dartsnews.com/pdc/world-darts-championship-emotional-nathan-aspinall-honours-late-grandfather-after-career-best-display-as-nitin-kumar-hands-mike-de-decker-ally-pally-de-ja-vu",
           "publishedAt": "2026-12-19T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26ffd65d832.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/nathan-aspinall-at-the-2027-pdc-world-darts-championship-6b26ffd65d832.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-19T14:35:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fnathan-aspinall-6afcd78c80db7.jpg",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"There’s no trace of that player left\" – Vincent van der Voort fears Peter Wright’s World Darts Championship career may be over",
-          "url": "https://dartsnews.com/pdc/theres-no-trace-of-that-player-left-vincent-van-der-voort-fears-peter-wrights-world-darts-championship-career-may-be-over",
-          "publishedAt": "2026-12-19T13:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kc-2027wcr1-wright06.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It’s not over yet. Of course, I want more\" - Japanese debutant far from finished after incredible World Championship victory",
-          "url": "https://dartsnews.com/pdc/its-not-over-yet-of-course-i-want-more-japanese-debutant-far-from-finished-after-incredible-world-championship-victory",
-          "publishedAt": "2026-12-19T12:33:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryuta-arihara-2-6b2677de3cbdd.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-20T02:01:52.058327Z",
+      "updatedAt": "2026-12-20T08:29:06.265596Z",
       "items": [
         {
           "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
