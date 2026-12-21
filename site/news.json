@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T22:55:54.674281Z",
+  "generatedAt": "2026-12-21T02:23:57.001575Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,19 +52,19 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
-          "title": "Jack johnson claims jdc world championship in last leg thriller",
-          "url": "https://www.pdc.tv/news/2026/december/20/jack-johnson-claims-jdc-world-championship-in-last-leg-thriller/",
+          "title": "2026 27 paddy power world darts championship day ten latest",
+          "url": "https://www.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
         },
         {
-          "title": "2026 27 paddy power world darts championship day ten latest",
-          "url": "https://www.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/",
+          "title": "Jack johnson claims jdc world championship in last leg thriller",
+          "url": "https://www.pdc.tv/news/2026/december/20/jack-johnson-claims-jdc-world-championship-in-last-leg-thriller/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
           "title": "Slovak Classic and Masters entries open in January",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
           "title": "IDF World Championship 2027 – Caorle, Italy",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,20 +340,27 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
+        {
+          "title": "\"I never thought I was good enough\" – Beau Greaves makes emotional admission after historic victory",
+          "url": "https://dartsnews.com/pdc/i-never-thought-i-was-good-enough-beau-greaves-makes-emotional-admission-after-historic-victory",
+          "publishedAt": "2026-12-20T23:11:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-1-6b2851fb432ac.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Jermaine Wattimena turns Ally Pally crowd against him as tensions boil over with Ricky Evans",
           "url": "https://dartsnews.com/pdc/jermaine-wattimena-turns-ally-pally-crowd-against-him-as-tensions-boil-over-with-ricky-evans",
           "publishedAt": "2026-12-20T22:54:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/evanswatti-6b285c8428361.png@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fevanswatti-6b285c8428361.png",
           "kind": "Actualité"
         },
         {
           "title": "The price of success: Beau Greaves' historic World Championship victory leaves her facing PDC exclusion",
           "url": "https://dartsnews.com/pdc/the-price-of-success-beau-greaves-historic-world-championship-victory-leaves-her-facing-pdc-exclusion",
           "publishedAt": "2026-12-20T22:09:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbeau-greaves-2-6b2851fb4a58c.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-2-6b2851fb4a58c.JPG@webp",
           "kind": "Actualité"
         },
         {
@@ -371,10 +378,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Encouraging signs as Luke Littler claims good win over Adam Sevada to reach third round",
+          "title": "Nine legs in a row! Beau Greaves produces sensational comeback as Luke Littler cruises but Jamie O'Hara mask steals spotlight",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-beau-greaves-headline-blockbuster-second-round-session-on-sunday",
           "publishedAt": "2026-12-20T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-littler-2-6b1c71ecf3486.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbeau-greaves-3-6b2851fb5bfa0.JPG",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-20T12:08:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/mike-de-decker-6b27c3dc05292.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Scott Williams dazzles on stage against Joe Cullen as Jack Drayton continues to impress",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-joe-cullen-v-showman-scott-williams-headlines-start-to-second-round",
-          "publishedAt": "2026-12-20T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/scott-williams-2-6b2803cb546b9.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-20T22:55:54.674281Z",
+      "updatedAt": "2026-12-21T02:23:57.001575Z",
       "items": [
         {
           "title": "Aspinall dédie à son grand-père sa victoire à 104 de moyenne au Mondial",
