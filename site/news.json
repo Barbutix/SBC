@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T17:00:44.269436Z",
+  "generatedAt": "2026-12-22T22:14:42.036958Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "Michael smith relishing return to world championship limelight",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "Anca Zijlstra appointed interim WDF Athletes Representative",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,36 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
+        {
+          "title": "“The other ones, not a chance” – Gary Anderson makes feelings on media clear after beating Michael Smith",
+          "url": "https://dartsnews.com/pdc/the-other-ones-not-a-chance-gary-anderson-makes-feelings-on-media-clear-after-beating-michael-smith",
+          "publishedAt": "2026-12-22T21:48:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b2aed0b2bf7f.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“He was being rude” – Justin Hood reveals James Wade spat and contrasts him with Gary Anderson",
+          "url": "https://dartsnews.com/pdc/he-was-being-rude-justin-hood-reveals-james-wade-spat-and-contrasts-him-with-gary-anderson",
+          "publishedAt": "2026-12-22T20:25:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/justin-hood-2-6b2533731cd51.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Gian van Veen averages 103+ in statement straight sets win over Henry Coates despite some double trouble",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-tuesday-evening-22-december-2026",
+          "publishedAt": "2026-12-22T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgian-van-veen-at-the-2027-pdc-world-darts-championship-6b2aee3415c12.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Gian van Veen enjoys a break during the World Darts Championship and puts golf plans on hold for girlfriend Kyana Frauenfelder",
+          "url": "https://dartsnews.com/pdc/gian-van-veen-enjoys-a-break-during-the-world-darts-championship-and-puts-golf-plans-on-hold-for-girlfriend-kyana-frauenfelder",
+          "publishedAt": "2026-12-22T17:48:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-1-6b2a96416e64c.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Zonneveld claims emotional World Championship win after unexpected death in his inner circle: “It hits you hard”",
           "url": "https://dartsnews.com/pdc/zonneveld-claims-emotional-world-championship-win-after-unexpected-death-in-his-inner-circle-it-hits-hard",
@@ -374,7 +402,7 @@
           "title": "World Darts Championship Preview: Anderson and Smith headline a mouthwatering night at Alexandra Palace",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-anderson-and-smith-headline-a-mouthwatering-night-at-alexandra-palace",
           "publishedAt": "2026-12-22T13:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b1f1b926b47c.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-6b1f1b926b47c.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -382,34 +410,6 @@
           "url": "https://dartsnews.com/pdc/polish-darts-hero-saves-his-christmas-but-reveals-why-his-wife-is-not-his-practice-partner",
           "publishedAt": "2026-12-22T12:19:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/krzysztof-ratajski-1-6b294d7a4060a.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "LIVE World Darts Championship: Hood beats Noppert once again, with Bunting v Wenig up next",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-justin-hood-eyes-another-scalp-as-stephen-bunting-takes-centre-stage",
-          "publishedAt": "2026-12-22T11:33:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjustin-hood-3-6b215007c9ee9.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Ricky Evans becomes the latest target of death threats after defeat to Wattimena: \"Really worry about some people\"",
-          "url": "https://dartsnews.com/pdc/ricky-evans-becomes-the-latest-target-of-death-threats-after-defeat-to-wattimena-really-worry-about-some-people",
-          "publishedAt": "2026-12-22T11:16:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kc-2027wcr2-evans03.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I've got the utmost respect for him” – Shared personal tragedy gives Rydz special bond with Aspinall",
-          "url": "https://dartsnews.com/pdc/ive-got-the-utmost-respect-for-him-shared-personal-tragedy-gives-rydz-special-bond-with-aspinall",
-          "publishedAt": "2026-12-22T11:05:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/callan-rydz-1-6b29b1f0bdab5.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Becomes a trauma in your mind\" – Dirk van Duijvenbode faces Raymond van Barneveld after infamous blunder on Ally Pally debut",
-          "url": "https://dartsnews.com/pdc/becomes-a-trauma-in-your-mind-dirk-van-duijvenbode-faces-raymond-van-barneveld-after-infamous-blunder-on-ally-pally-debut",
-          "publishedAt": "2026-12-22T10:41:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-raymond-van-barneveld.png@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-22T17:00:44.269436Z",
+      "updatedAt": "2026-12-22T22:14:42.036958Z",
       "items": [
         {
           "title": "Michael van Gerwen face à Keane Barry mercredi soir au Mondial de fléchettes",
