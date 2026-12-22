@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T19:38:00.119621Z",
+  "generatedAt": "2026-12-22T01:55:10.538255Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day 11 latest",
-          "url": "https://www.pdc.tv/news/2026/december/21/2026-27-paddy-power-world-darts-championship---day-11-latest/",
+          "title": "Self shines as humphries rolls on at ally pally",
+          "url": "https://www.pdc.tv/news/2026/december/21/Self-shines-as-Humphries-rolls-on-at-Ally-Pally/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
           "title": "Anca Zijlstra appointed interim WDF Athletes Representative",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,34 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
-          "title": "LIVE World Darts Championship - Humphries and Aspinall aim to keep title dreams alive before Christmas",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-humphries-and-aspinall-aim-to-keep-title-dreams-alive-before-christmas",
+          "title": "“Never moans, and just carries on” – Luke Humphries praises Van Gerwen after Gerwyn Price withdrawal",
+          "url": "https://dartsnews.com/pdc/never-moans-and-just-carries-on-luke-humphries-praises-van-gerwen-after-gerwyn-price-withdrawal",
+          "publishedAt": "2026-12-21T23:31:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-1-6b29a9ff571fa.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I'll be more like a short-legged Chihuahua\": Rob Cross sees a big difference between himself and Luke Littler",
+          "url": "https://dartsnews.com/pdc/ill-be-more-like-a-short-legged-chihuahua-rob-cross-sees-a-big-difference-between-himself-and-luke-littler",
+          "publishedAt": "2026-12-21T20:56:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b2963472aec8.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"He may regret his decision\" – Wayne Mardle questions Gerwyn Price's Premier League Darts withdrawal",
+          "url": "https://dartsnews.com/pdc/he-may-regret-his-decision-wayne-mardle-questions-gerwyn-prices-premier-league-darts-withdrawal",
+          "publishedAt": "2026-12-21T19:20:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship - Two days after career-best display, Nathan Aspinall falls to Callan Rydz as 17-year-old Archie Self wins five-set thriller",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-two-days-after-career-best-display-nathan-aspinall-falls-to-callan-rydz-as-17-year-old-archie-self-wins-five-set-thriller",
           "publishedAt": "2026-12-21T18:37:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-2-6b231d2adf26a.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fnathan-aspinall-6b02e48a4b7fa.JPG",
           "kind": "Actualité"
         },
         {
@@ -360,7 +381,7 @@
           "title": "Former Arsenal and Tottenham star thrown out of World Darts Championship after bizarre Ally Pally incident",
           "url": "https://dartsnews.com/pdc/former-arsenal-and-tottenham-star-thrown-out-of-world-darts-championship-after-bizarre-ally-pally-incident",
           "publishedAt": "2026-12-21T17:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/0-david-bentley-6b29619739d5b.jpg@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F0-david-bentley-6b29619739d5b.jpg",
           "kind": "Actualité"
         },
         {
@@ -381,7 +402,7 @@
           "title": "World Darts Championship Preview: Humphries and Aspinall take centre stage as teenage sensation dreams of more",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-humphries-and-aspinall-take-centre-stage-as-teenage-sensation-dreams-of-more",
           "publishedAt": "2026-12-21T14:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2025-11%2Fnathan-aspinall-luke-humphries-691331f9d6787.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2025-11/nathan-aspinall-luke-humphries-691331f9d6787.JPG@webp",
           "kind": "Actualité"
         },
         {
@@ -389,27 +410,6 @@
           "url": "https://dartsnews.com/pdc/oh-darts-is-a-game-for-fat-people-who-want-to-have-a-beer-barry-hearn-takes-aim-at-darting-image-while-unveiling-ambitious-plans",
           "publishedAt": "2026-12-21T13:33:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/barry-hearn-6b29292628e27.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Gabriel Clemens and his family threatened after World Championship defeat to Beau Greaves: \"You should be role models for your children\"",
-          "url": "https://dartsnews.com/pdc/gabriel-clemens-and-his-family-threatened-after-world-championship-defeat-to-beau-greaves-you-should-be-role-models-for-your-children",
-          "publishedAt": "2026-12-21T12:41:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgabriel-clemens-2-6b291d2fed4d1.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'm the happiest I've been for probably two or three years\": Scott Williams opens up about dartitis and the threat of losing his Tour Card",
-          "url": "https://dartsnews.com/pdc/im-the-happiest-ive-been-for-probably-two-or-three-years-scott-williams-opens-up-about-dartitis-and-the-threat-of-losing-his-tour-card",
-          "publishedAt": "2026-12-21T11:58:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/scott-williams-6b1e9500c8030.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Rob Cross sends warning at World Darts Championship as Adam Gawlas makes Czech darts history",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-returns-against-ricardo-pietreczko-as-charlie-manby-aims-to-continue-ally-pally-success",
-          "publishedAt": "2026-12-21T11:28:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b29593ad54a8.JPG@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-21T19:38:00.119621Z",
+      "updatedAt": "2026-12-22T01:55:10.538255Z",
       "items": [
         {
           "title": "Humphries contre Brooks, Aspinall face à Rydz : le programme du soir au Mondial PDC",
