@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T09:16:32.396113Z",
+  "generatedAt": "2026-12-22T17:00:44.269436Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,24 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
+        {
+          "title": "Michael smith relishing return to world championship limelight",
+          "url": "https://www.pdc.tv/news/2026/december/22/michael-smith-relishing-return-to-world-championship-limelight/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "2026 27 paddy power world darts championship day 12 latest",
+          "url": "https://www.pdc.tv/news/2026/december/22/2026-27-paddy-power-world-darts-championship---day-12-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Self shines as humphries rolls on at ally pally",
           "url": "https://www.pdc.tv/news/2026/december/21/Self-shines-as-Humphries-rolls-on-at-Ally-Pally/",
@@ -117,22 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Wright vows to fight on despite ally pally exit",
-          "url": "https://www.pdc.tv/news/2026/december/18/wright-vows-to-fight-on-despite-ally-pally-exit/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Nerveless smith stuns price day seven alexandra palace",
-          "url": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
         {
           "title": "Anca Zijlstra appointed interim WDF Athletes Representative",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,76 +340,76 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
         {
-          "title": "\"I think I will buy a few apartments\" - Pizza delivery driver Adam Gawlas has a new family venture in mind if he wins £1m at Ally Pally",
-          "url": "https://dartsnews.com/pdc/i-think-i-will-buy-a-few-apartments-pizza-delivery-driver-adam-gawlas-has-a-new-family-venture-in-mind-if-he-wins-1m-at-ally-pally",
-          "publishedAt": "2026-12-22T08:48:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/adam-gawlas-3-6b295557a5385.JPG@webp",
+          "title": "Zonneveld claims emotional World Championship win after unexpected death in his inner circle: “It hits you hard”",
+          "url": "https://dartsnews.com/pdc/zonneveld-claims-emotional-world-championship-win-after-unexpected-death-in-his-inner-circle-it-hits-hard",
+          "publishedAt": "2026-12-22T16:50:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niels-zonneveld-6b2aa54b65d06.jpg@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"I would have had a year out\" - Ritchie Edhouse puts honeymoon headache behind him with Tour Card-saving Ally Pally breakthrough",
-          "url": "https://dartsnews.com/pdc/i-would-have-had-a-year-out-ritchie-edhouse-puts-honeymoon-headache-behind-him-with-tour-card-saving-ally-pally-breakthrough",
-          "publishedAt": "2026-12-22T08:33:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ritchie-edhouse-1-6b293b3d80011.JPG@webp",
+          "title": "\"Thinking you will never see the like again\" – Wayne Mardle blown away by 17-year-old darts sensation with Littler comparison",
+          "url": "https://dartsnews.com/pdc/thinking-you-will-never-see-the-like-again-wayne-mardle-blown-away-by-17-year-old-darts-sensation-with-littler-comparison",
+          "publishedAt": "2026-12-22T14:08:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/archie-self-1-6b219fdf73957.jpg@webp",
           "kind": "Actualité"
         },
         {
-          "title": "“I'm not really looking at the final” – Teenage sensation Archie Self refuses to get carried away",
-          "url": "https://dartsnews.com/pdc/im-not-really-looking-at-the-final-teenage-sensation-archie-self-refuses-to-get-carried-away",
-          "publishedAt": "2026-12-22T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/archie-self-1-6b29a0f971f68.JPG@webp",
+          "title": "“That is absolutely sick” – Martin Schindler suspects gambling link to death threats against darts stars",
+          "url": "https://dartsnews.com/pdc/that-is-absolutely-sick-martin-schindler-suspects-gambling-link-to-death-threats-against-darts-stars",
+          "publishedAt": "2026-12-22T13:46:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-06/wcod24-r1-d2-germany-14-667f320d95439.jpg@webp",
           "kind": "Actualité"
         },
         {
-          "title": "World Darts Championship Preview: Bunting bids to shine, Hood eyes more glory and Suljovic returns",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-bunting-bids-to-shine-hood-eyes-more-glory-and-suljovic-returns",
-          "publishedAt": "2026-12-22T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fstephen-bunting-3-6b240fdfab19b.JPG",
+          "title": "\"With that mindset, always rise to the top\": Raymond van Barneveld sees shirts and darting image as key to success",
+          "url": "https://dartsnews.com/pdc/with-that-mindset-always-rise-to-the-top-raymond-van-barneveld-sees-shirts-and-darting-image-as-key-to-success",
+          "publishedAt": "2026-12-22T13:35:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b2a78b6cae80.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "“Never moans, and just carries on” – Luke Humphries praises Van Gerwen after Gerwyn Price withdrawal",
-          "url": "https://dartsnews.com/pdc/never-moans-and-just-carries-on-luke-humphries-praises-van-gerwen-after-gerwyn-price-withdrawal",
-          "publishedAt": "2026-12-21T23:31:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-1-6b29a9ff571fa.JPG@webp",
+          "title": "World Darts Championship Preview: Anderson and Smith headline a mouthwatering night at Alexandra Palace",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-anderson-and-smith-headline-a-mouthwatering-night-at-alexandra-palace",
+          "publishedAt": "2026-12-22T13:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b1f1b926b47c.jpg",
           "kind": "Actualité"
         },
         {
-          "title": "\"I'll be more like a short-legged Chihuahua\": Rob Cross sees a big difference between himself and Luke Littler",
-          "url": "https://dartsnews.com/pdc/ill-be-more-like-a-short-legged-chihuahua-rob-cross-sees-a-big-difference-between-himself-and-luke-littler",
-          "publishedAt": "2026-12-21T20:56:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b2963472aec8.JPG@webp",
+          "title": "Polish darts hero saves his Christmas but reveals why his wife is not his practice partner",
+          "url": "https://dartsnews.com/pdc/polish-darts-hero-saves-his-christmas-but-reveals-why-his-wife-is-not-his-practice-partner",
+          "publishedAt": "2026-12-22T12:19:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/krzysztof-ratajski-1-6b294d7a4060a.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"He may regret his decision\" – Wayne Mardle questions Gerwyn Price's Premier League Darts withdrawal",
-          "url": "https://dartsnews.com/pdc/he-may-regret-his-decision-wayne-mardle-questions-gerwyn-prices-premier-league-darts-withdrawal",
-          "publishedAt": "2026-12-21T19:20:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gerwyn-price-at-the-2027-pdc-world-darts-championship-6b246031a5b2c.jpg@webp",
+          "title": "LIVE World Darts Championship: Hood beats Noppert once again, with Bunting v Wenig up next",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-justin-hood-eyes-another-scalp-as-stephen-bunting-takes-centre-stage",
+          "publishedAt": "2026-12-22T11:33:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fjustin-hood-3-6b215007c9ee9.JPG",
           "kind": "Actualité"
         },
         {
-          "title": "World Darts Championship - Two days after career-best display, Nathan Aspinall falls to Callan Rydz as 17-year-old Archie Self wins five-set thriller",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-two-days-after-career-best-display-nathan-aspinall-falls-to-callan-rydz-as-17-year-old-archie-self-wins-five-set-thriller",
-          "publishedAt": "2026-12-21T18:37:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/nathan-aspinall-6b02e48a4b7fa.JPG@webp",
+          "title": "Ricky Evans becomes the latest target of death threats after defeat to Wattimena: \"Really worry about some people\"",
+          "url": "https://dartsnews.com/pdc/ricky-evans-becomes-the-latest-target-of-death-threats-after-defeat-to-wattimena-really-worry-about-some-people",
+          "publishedAt": "2026-12-22T11:16:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kc-2027wcr2-evans03.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"I feel that most take it less seriously\" – Kevin Doets is not surprised by the Belgian collapse at the World Darts Championship",
-          "url": "https://dartsnews.com/pdc/i-feel-that-most-take-it-less-seriously-kevin-doets-is-not-surprised-by-the-belgian-collapse-at-the-world-darts-championship",
-          "publishedAt": "2026-12-21T17:45:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/2026-12-21-16-53-landscape.png@webp",
+          "title": "“I've got the utmost respect for him” – Shared personal tragedy gives Rydz special bond with Aspinall",
+          "url": "https://dartsnews.com/pdc/ive-got-the-utmost-respect-for-him-shared-personal-tragedy-gives-rydz-special-bond-with-aspinall",
+          "publishedAt": "2026-12-22T11:05:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/callan-rydz-1-6b29b1f0bdab5.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "Former Arsenal and Tottenham star thrown out of World Darts Championship after bizarre Ally Pally incident",
-          "url": "https://dartsnews.com/pdc/former-arsenal-and-tottenham-star-thrown-out-of-world-darts-championship-after-bizarre-ally-pally-incident",
-          "publishedAt": "2026-12-21T17:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F0-david-bentley-6b29619739d5b.jpg",
+          "title": "\"Becomes a trauma in your mind\" – Dirk van Duijvenbode faces Raymond van Barneveld after infamous blunder on Ally Pally debut",
+          "url": "https://dartsnews.com/pdc/becomes-a-trauma-in-your-mind-dirk-van-duijvenbode-faces-raymond-van-barneveld-after-infamous-blunder-on-ally-pally-debut",
+          "publishedAt": "2026-12-22T10:41:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-raymond-van-barneveld.png@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-22T09:16:32.396113Z",
+      "updatedAt": "2026-12-22T17:00:44.269436Z",
       "items": [
+        {
+          "title": "Michael van Gerwen face à Keane Barry mercredi soir au Mondial de fléchettes",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-gerwen-keane-barry-mercredi-mondial-flechettes-22-12-2026",
+          "publishedAt": "2026-12-22T08:59:47Z",
+          "image": "https://www.darts-nerd.com/storage/1877/conversions/cover-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Self renverse Hunt, Aspinall éliminé : résultats du Mondial de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/self-renverse-hunt-aspinall-elimine-resultats-mondial-flechettes-22-12-2026",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026",
           "publishedAt": "2026-12-17T09:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1844/conversions/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Joe Hunt sort Jonny Clayton au premier tour du Mondial et défiera Archie Self",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/joe-hunt-sort-jonny-clayton-premier-tour-mondial-pdc-archie-self-16-12-2026",
-          "publishedAt": "2026-12-16T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1846/conversions/joe-hunt-sort-jonny-clayton-premier-tour-mondial-pdc-archie-self-16-12-2026-hero.webp",
           "kind": "Actualité"
         }
       ],
