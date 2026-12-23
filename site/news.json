@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T09:16:40.070500Z",
+  "generatedAt": "2026-12-23T16:45:56.731795Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,24 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship day 13 latest",
+          "url": "https://www.pdc.tv/news/2026/december/23/2026-27-paddy-power-world-darts-championship---day-13-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Time is now for raymond smith",
+          "url": "https://www.pdc.tv/news/2026/december/23/time-is-now-for-raymond-smith/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Van veen delivers statement display former champions progress",
           "url": "https://www.pdc.tv/news/2026/december/22/Van-Veen-delivers-statement-display-former-champions-progress/",
@@ -117,22 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Emotional aspinall produces stellar display day nine",
-          "url": "https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Van gerwen powers through as coates knocks out wright",
-          "url": "https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,57 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
+        {
+          "title": "\"I'd love to see her at the Premier League\": World Championship sensation Beau Greaves dream of a historic call-up?",
+          "url": "https://dartsnews.com/pdc/id-love-to-see-her-at-the-premier-league-world-championship-sensation-beau-greaves-dream-of-a-historic-call-up",
+          "publishedAt": "2026-12-23T15:56:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-6b292ca82fdeb.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Going on rides and waiting in queues takes so much energy\": Raymond van Barneveld's World Championship run ended in EuroDisney",
+          "url": "https://dartsnews.com/pdc/going-on-rides-and-waiting-in-queues-takes-so-much-energy-raymond-van-barnevelds-world-championship-run-ended-in-eurodisney",
+          "publishedAt": "2026-12-23T13:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-6b2bc9e88b94d.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship preview: Can Michael van Gerwen enjoy Christmas dinner without a worry as first half draws to a close",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-can-michael-van-gerwen-enjoy-christmas-dinner-without-a-worry-as-first-half-draws-to-a-close",
+          "publishedAt": "2026-12-23T13:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen7.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"We've got to pay for the frigging presents\" – Gary Anderson jokes about the reason behind his strong World Darts Championship performances",
+          "url": "https://dartsnews.com/pdc/weve-got-to-pay-for-the-frigging-presents-gary-anderson-jokes-about-the-reason-behind-his-strong-world-darts-championship-performances",
+          "publishedAt": "2026-12-23T12:56:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-6b2aed0b2bf7f.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Michael van Gerwen still struggling with medical issue at the World Darts Championship: “It still hasn't cleared up\"",
+          "url": "https://dartsnews.com/pdc/michael-van-gerwen-still-struggling-with-medical-issue-at-the-world-darts-championship-it-still-hasnt-cleared-up",
+          "publishedAt": "2026-12-23T12:16:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-6b2bbb4707ffe.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Raymond Smith's run ends at hands of Alan Soutar in thrilling contest",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-raymond-smith-and-nitin-kumar-return-to-ally-pally-as-niko-springer-and-luke-woodhouse-headline",
+          "publishedAt": "2026-12-23T12:04:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Falan-soutar-2-6b216332db45a.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Another deadline missed, still no prize money: WDF responds to growing anger among darts players",
+          "url": "https://dartsnews.com/wdf/another-deadline-missed-still-no-prize-money-wdf-responds-to-growing-anger-among-darts-players",
+          "publishedAt": "2026-12-23T11:17:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/brian-raman-3-6b11a1646c514.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "\"The conditions are not up to standard\" - William O'Connor hits out at PDC over World Darts Championship draught undermining a year's preparation",
           "url": "https://dartsnews.com/pdc/the-conditions-are-not-up-to-standard-william-oconnor-hits-out-at-pdc-over-world-darts-championship-draught-undermining-a-years-preparation",
@@ -362,55 +411,6 @@
           "publishedAt": "2026-12-23T07:50:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b20721109730.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "“I think I missed doubles in every leg” - Dirk van Duijvenbode rues sloppy finishes in World Darts Championship disappointment",
-          "url": "https://dartsnews.com/pdc/i-think-i-missed-doubles-in-every-leg-dirk-van-duijvenbode-rues-sloppy-finishes-in-world-darts-championship-disappointment",
-          "publishedAt": "2026-12-23T07:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-1-6b2b01b8c042a.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I was fighting demons in my own head” – Stephen Bunting reveals reality behind dominant Ally Pally win",
-          "url": "https://dartsnews.com/pdc/i-was-fighting-demons-in-my-own-head-stephen-bunting-reveals-reality-behind-dominant-ally-pally-win",
-          "publishedAt": "2026-12-23T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/stephen-bunting-6b2aed0b25889.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Punch him straight from the get-go\" - Gian van Veen sends statement to next generation with 103+ average in Henry Coates whitewash",
-          "url": "https://dartsnews.com/pdc/punch-him-straight-from-the-get-go-gian-van-veen-sends-statement-to-next-generation-with-103-average-in-henry-coates-whitewash",
-          "publishedAt": "2026-12-23T06:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-at-the-2027-pdc-world-darts-championship-6b2aee3415c12.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship preview: Can Raymond Smith and Nitin Kumar build on their upsets against Gerwyn Price and Mike De Decker?",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-can-raymond-smith-and-nitin-kumar-build-on-their-upsets-against-gerwyn-price-and-mike-de-decker",
-          "publishedAt": "2026-12-23T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F2026-12-21-16-31-landscape.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“Nobody should give me the microphone” – Van Barneveld's Disney plans at risk as Bunting 2015 re-run set after monologue",
-          "url": "https://dartsnews.com/pdc/nobody-should-give-me-the-microphone-van-barnevelds-disney-plans-at-risk-as-bunting-2015-re-run-set-after-monologue",
-          "publishedAt": "2026-12-22T22:52:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-6b2aed0b31192.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“The other ones, not a chance” – Gary Anderson makes feelings on media clear after beating Michael Smith",
-          "url": "https://dartsnews.com/pdc/the-other-ones-not-a-chance-gary-anderson-makes-feelings-on-media-clear-after-beating-michael-smith",
-          "publishedAt": "2026-12-22T21:48:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b2aed0b2bf7f.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“He was being rude” – Justin Hood reveals James Wade spat and contrasts him with Gary Anderson",
-          "url": "https://dartsnews.com/pdc/he-was-being-rude-justin-hood-reveals-james-wade-spat-and-contrasts-him-with-gary-anderson",
-          "publishedAt": "2026-12-22T20:25:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/justin-hood-2-6b2533731cd51.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,13 +420,13 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-23T09:16:40.070500Z",
+      "updatedAt": "2026-12-23T16:45:56.731795Z",
       "items": [
         {
           "title": "Gerwyn Price renonce à la Premier League 2027 de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/gerwyn-price-renonce-premier-league-flechettes-2027-23-12-2026",
           "publishedAt": "2026-12-23T09:00:25Z",
-          "image": "https://www.darts-nerd.com/storage/1881/conversions/cover-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1883/conversions/c504-hero.webp",
           "kind": "Actualité"
         },
         {
