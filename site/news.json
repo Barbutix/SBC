@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T22:14:42.036958Z",
+  "generatedAt": "2026-12-23T02:39:29.550860Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,19 +52,19 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
-          "title": "Michael smith relishing return to world championship limelight",
-          "url": "https://www.pdc.tv/news/2026/december/22/michael-smith-relishing-return-to-world-championship-limelight/",
+          "title": "Van veen delivers statement display former champions progress",
+          "url": "https://www.pdc.tv/news/2026/december/22/Van-Veen-delivers-statement-display-former-champions-progress/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
         },
         {
-          "title": "2026 27 paddy power world darts championship day 12 latest",
-          "url": "https://www.pdc.tv/news/2026/december/22/2026-27-paddy-power-world-darts-championship---day-12-latest/",
+          "title": "Michael smith relishing return to world championship limelight",
+          "url": "https://www.pdc.tv/news/2026/december/22/michael-smith-relishing-return-to-world-championship-limelight/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
           "title": "Anca Zijlstra appointed interim WDF Athletes Representative",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
+        {
+          "title": "“Nobody should give me the microphone” – Van Barneveld's Disney plans at risk as Bunting 2015 re-run set after monologue",
+          "url": "https://dartsnews.com/pdc/nobody-should-give-me-the-microphone-van-barnevelds-disney-plans-at-risk-as-bunting-2015-re-run-set-after-monologue",
+          "publishedAt": "2026-12-22T22:52:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-6b2aed0b31192.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "“The other ones, not a chance” – Gary Anderson makes feelings on media clear after beating Michael Smith",
           "url": "https://dartsnews.com/pdc/the-other-ones-not-a-chance-gary-anderson-makes-feelings-on-media-clear-after-beating-michael-smith",
@@ -357,10 +364,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Gian van Veen averages 103+ in statement straight sets win over Henry Coates despite some double trouble",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-tuesday-evening-22-december-2026",
+          "title": "World Darts Championship - Gary Anderson and Raymond van Barneveld give darts' old guard a night to savour as Ross Smith and Van Veen make statement Ally Pally wins",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-gary-anderson-and-raymond-van-barneveld-give-darts-old-guard-a-night-to-savour-as-ross-smith-and-van-veen-make-statement-ally-pally-wins",
           "publishedAt": "2026-12-22T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgian-van-veen-at-the-2027-pdc-world-darts-championship-6b2aee3415c12.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b2aed0b2bf7f.jpg",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-22T13:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-6b1f1b926b47c.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Polish darts hero saves his Christmas but reveals why his wife is not his practice partner",
-          "url": "https://dartsnews.com/pdc/polish-darts-hero-saves-his-christmas-but-reveals-why-his-wife-is-not-his-practice-partner",
-          "publishedAt": "2026-12-22T12:19:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/krzysztof-ratajski-1-6b294d7a4060a.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-22T22:14:42.036958Z",
+      "updatedAt": "2026-12-23T02:39:29.550860Z",
       "items": [
         {
           "title": "Michael van Gerwen face à Keane Barry mercredi soir au Mondial de fléchettes",
