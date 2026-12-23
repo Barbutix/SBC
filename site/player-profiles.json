@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T01:26:37.698924Z",
+  "generatedAt": "2026-12-23T07:53:41.172673Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "Japan",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 1,
       "coverage": {
         "average": 1,
@@ -59,7 +59,7 @@
       "country": "Australia",
       "age": 39,
       "rank": 22,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -150,7 +150,7 @@
       "country": "England",
       "age": 38,
       "rank": 19,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -241,7 +241,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -332,7 +332,7 @@
       "country": "England",
       "age": 41,
       "rank": 27,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -423,7 +423,7 @@
       "country": "Australia",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -506,7 +506,7 @@
       "country": "England",
       "age": 39,
       "rank": 14,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -597,7 +597,7 @@
       "country": "Netherlands",
       "age": 37,
       "rank": 6,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -688,7 +688,7 @@
       "country": "India",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 7,
       "coverage": {
         "average": 7,
@@ -767,7 +767,7 @@
       "country": "Netherlands",
       "age": 26,
       "rank": 11,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -858,7 +858,7 @@
       "country": "Ireland",
       "age": 24,
       "rank": 54,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -949,7 +949,7 @@
       "country": "Germany",
       "age": 26,
       "rank": 30,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1040,7 +1040,7 @@
       "country": "England",
       "age": 23,
       "rank": 67,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1131,7 +1131,7 @@
       "country": "Hong Kong",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1217,7 +1217,7 @@
       "country": "England",
       "age": 46,
       "rank": 33,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1308,7 +1308,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 63,
-      "updatedAt": "2026-12-23T01:26:37.698924Z",
+      "updatedAt": "2026-12-23T07:53:41.172673Z",
       "sample": 10,
       "coverage": {
         "average": 10,
