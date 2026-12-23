@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T16:45:56.731795Z",
+  "generatedAt": "2026-12-23T21:40:37.563344Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
+        {
+          "title": "Community sessions across",
+          "url": "https://www.pdc.tv/news/2026/december/23/community-sessions-across-/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "2026 27 paddy power world darts championship day 13 latest",
           "url": "https://www.pdc.tv/news/2026/december/23/2026-27-paddy-power-world-darts-championship---day-13-latest/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Asian tour representatives thriving as more history beckons at world championship",
-          "url": "https://www.pdc.tv/news/2026/december/20/asian-tour-representatives-thriving-as-more-history-beckons-at-world-championship/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
+        {
+          "title": "LIVE World Darts Championship - Shazam stuns Searle as Cam Crabtree subjects Ryan Searle to another early TV exit",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-dutch-king-michael-van-gerwen-returns-to-ally-pally-in-last-action-before-christmas",
+          "publishedAt": "2026-12-23T17:49:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcam-crabtree-2-6b259d0d996a0.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "\"I'd love to see her at the Premier League\": World Championship sensation Beau Greaves dream of a historic call-up?",
           "url": "https://dartsnews.com/pdc/id-love-to-see-her-at-the-premier-league-world-championship-sensation-beau-greaves-dream-of-a-historic-call-up",
@@ -378,10 +385,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Raymond Smith's run ends at hands of Alan Soutar in thrilling contest",
+          "title": "Man-Lok Leung continues to produce huge upsets as Luke Woodhouse dumped out of PDC World Darts Championship",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-raymond-smith-and-nitin-kumar-return-to-ally-pally-as-niko-springer-and-luke-woodhouse-headline",
           "publishedAt": "2026-12-23T12:04:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Falan-soutar-2-6b216332db45a.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fman-lok-leung-1-6b2685e859912.JPG",
           "kind": "Actualité"
         },
         {
@@ -395,7 +402,7 @@
           "title": "\"The conditions are not up to standard\" - William O'Connor hits out at PDC over World Darts Championship draught undermining a year's preparation",
           "url": "https://dartsnews.com/pdc/the-conditions-are-not-up-to-standard-william-oconnor-hits-out-at-pdc-over-world-darts-championship-draught-undermining-a-years-preparation",
           "publishedAt": "2026-12-23T09:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwilliam-oconnor-1-6b292ca866022.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/william-oconnor-1-6b292ca866022.JPG@webp",
           "kind": "Actualité"
         },
         {
@@ -403,13 +410,6 @@
           "url": "https://dartsnews.com/pdc/luke-littler-coming-on-the-scene-has-closed-the-gap-daryl-gurney-believes-darts-can-challenge-football-for-the-title-of-worlds-biggest-sport",
           "publishedAt": "2026-12-23T08:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/daryl-gurney-6b2a90fcd6f8e.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I needed to grow up and get a mortgage\" - Fatherhood fuels Ross Smith's rise as three-time major winner bids to break Ally Pally third-round cursee",
-          "url": "https://dartsnews.com/pdc/i-needed-to-grow-up-and-get-a-mortgage-fatherhood-fuels-ross-smiths-rise-as-three-time-major-winner-bids-to-break-ally-pally-third-round-cursee",
-          "publishedAt": "2026-12-23T07:50:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b20721109730.JPG@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-23T16:45:56.731795Z",
+      "updatedAt": "2026-12-23T21:40:37.563344Z",
       "items": [
         {
           "title": "Gerwyn Price renonce à la Premier League 2027 de fléchettes",
