@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T02:39:29.550860Z",
+  "generatedAt": "2026-12-23T09:16:40.070500Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
         {
           "title": "Van veen delivers statement display former champions progress",
@@ -142,8 +142,15 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
+        {
+          "title": "Hungarian Prize Money Situation - Statement",
+          "url": "https://dartswdf.com/news/hungarian-prize-money-situation-statement",
+          "publishedAt": "2026-12-23T09:05:45Z",
+          "image": "https://dartswdf.com/img/bce88a53-fda1-43ad-8c00-44bb83d529e0/wdf-executives-announcement.jpg?fm=jpg&q=80&fit=max&crop=709%2C398%2C0%2C0",
+          "kind": "Actualité"
+        },
         {
           "title": "Anca Zijlstra appointed interim WDF Athletes Representative",
           "url": "https://dartswdf.com/news/anca-zijlstra-appointed-interim-wdf-athletes-representative",
@@ -156,13 +163,6 @@
           "url": "https://dartswdf.com/news/slovak-classic-and-masters-entries-open-in-january",
           "publishedAt": "2026-12-13T12:13:57Z",
           "image": "https://dartswdf.com/img/b9d38ad0-df16-4d21-b1d6-a3af8f57bdf1/whatsapp-image-2026-11-09-at-143035.jpeg?fm=jpg&q=80&fit=max&crop=1123%2C1600%2C0%2C0",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Dudbridge does the double at Target ParaDarts World Masters and Championships",
-          "url": "https://dartswdf.com/news/dudbridge-does-the-double-at-target-paradarts-world-masters-and-championships",
-          "publishedAt": "2026-12-09T12:00:00Z",
-          "image": "https://dartswdf.com/img/650e4dc9-74cc-4cbd-9874-21ec3595a21d/3-standing-masters-players.jpg?fm=jpg&q=80&fit=max&crop=2048%2C1153%2C0%2C0",
           "kind": "Actualité"
         },
         {
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,57 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
+        {
+          "title": "\"The conditions are not up to standard\" - William O'Connor hits out at PDC over World Darts Championship draught undermining a year's preparation",
+          "url": "https://dartsnews.com/pdc/the-conditions-are-not-up-to-standard-william-oconnor-hits-out-at-pdc-over-world-darts-championship-draught-undermining-a-years-preparation",
+          "publishedAt": "2026-12-23T09:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwilliam-oconnor-1-6b292ca866022.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Luke Littler coming on the scene has closed the gap\" - Daryl Gurney believes darts can challenge football for the title of world's biggest sport",
+          "url": "https://dartsnews.com/pdc/luke-littler-coming-on-the-scene-has-closed-the-gap-daryl-gurney-believes-darts-can-challenge-football-for-the-title-of-worlds-biggest-sport",
+          "publishedAt": "2026-12-23T08:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/daryl-gurney-6b2a90fcd6f8e.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I needed to grow up and get a mortgage\" - Fatherhood fuels Ross Smith's rise as three-time major winner bids to break Ally Pally third-round cursee",
+          "url": "https://dartsnews.com/pdc/i-needed-to-grow-up-and-get-a-mortgage-fatherhood-fuels-ross-smiths-rise-as-three-time-major-winner-bids-to-break-ally-pally-third-round-cursee",
+          "publishedAt": "2026-12-23T07:50:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b20721109730.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I think I missed doubles in every leg” - Dirk van Duijvenbode rues sloppy finishes in World Darts Championship disappointment",
+          "url": "https://dartsnews.com/pdc/i-think-i-missed-doubles-in-every-leg-dirk-van-duijvenbode-rues-sloppy-finishes-in-world-darts-championship-disappointment",
+          "publishedAt": "2026-12-23T07:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dirk-van-duijvenbode-1-6b2b01b8c042a.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I was fighting demons in my own head” – Stephen Bunting reveals reality behind dominant Ally Pally win",
+          "url": "https://dartsnews.com/pdc/i-was-fighting-demons-in-my-own-head-stephen-bunting-reveals-reality-behind-dominant-ally-pally-win",
+          "publishedAt": "2026-12-23T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/stephen-bunting-6b2aed0b25889.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Punch him straight from the get-go\" - Gian van Veen sends statement to next generation with 103+ average in Henry Coates whitewash",
+          "url": "https://dartsnews.com/pdc/punch-him-straight-from-the-get-go-gian-van-veen-sends-statement-to-next-generation-with-103-average-in-henry-coates-whitewash",
+          "publishedAt": "2026-12-23T06:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-at-the-2027-pdc-world-darts-championship-6b2aee3415c12.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship preview: Can Raymond Smith and Nitin Kumar build on their upsets against Gerwyn Price and Mike De Decker?",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-can-raymond-smith-and-nitin-kumar-build-on-their-upsets-against-gerwyn-price-and-mike-de-decker",
+          "publishedAt": "2026-12-23T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F2026-12-21-16-31-landscape.png",
+          "kind": "Actualité"
+        },
         {
           "title": "“Nobody should give me the microphone” – Van Barneveld's Disney plans at risk as Bunting 2015 re-run set after monologue",
           "url": "https://dartsnews.com/pdc/nobody-should-give-me-the-microphone-van-barnevelds-disney-plans-at-risk-as-bunting-2015-re-run-set-after-monologue",
@@ -362,55 +411,6 @@
           "publishedAt": "2026-12-22T20:25:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/justin-hood-2-6b2533731cd51.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Gary Anderson and Raymond van Barneveld give darts' old guard a night to savour as Ross Smith and Van Veen make statement Ally Pally wins",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-gary-anderson-and-raymond-van-barneveld-give-darts-old-guard-a-night-to-savour-as-ross-smith-and-van-veen-make-statement-ally-pally-wins",
-          "publishedAt": "2026-12-22T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b2aed0b2bf7f.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Gian van Veen enjoys a break during the World Darts Championship and puts golf plans on hold for girlfriend Kyana Frauenfelder",
-          "url": "https://dartsnews.com/pdc/gian-van-veen-enjoys-a-break-during-the-world-darts-championship-and-puts-golf-plans-on-hold-for-girlfriend-kyana-frauenfelder",
-          "publishedAt": "2026-12-22T17:48:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-1-6b2a96416e64c.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Zonneveld claims emotional World Championship win after unexpected death in his inner circle: “It hits you hard”",
-          "url": "https://dartsnews.com/pdc/zonneveld-claims-emotional-world-championship-win-after-unexpected-death-in-his-inner-circle-it-hits-hard",
-          "publishedAt": "2026-12-22T16:50:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niels-zonneveld-6b2aa54b65d06.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Thinking you will never see the like again\" – Wayne Mardle blown away by 17-year-old darts sensation with Littler comparison",
-          "url": "https://dartsnews.com/pdc/thinking-you-will-never-see-the-like-again-wayne-mardle-blown-away-by-17-year-old-darts-sensation-with-littler-comparison",
-          "publishedAt": "2026-12-22T14:08:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/archie-self-1-6b219fdf73957.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“That is absolutely sick” – Martin Schindler suspects gambling link to death threats against darts stars",
-          "url": "https://dartsnews.com/pdc/that-is-absolutely-sick-martin-schindler-suspects-gambling-link-to-death-threats-against-darts-stars",
-          "publishedAt": "2026-12-22T13:46:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-06/wcod24-r1-d2-germany-14-667f320d95439.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"With that mindset, always rise to the top\": Raymond van Barneveld sees shirts and darting image as key to success",
-          "url": "https://dartsnews.com/pdc/with-that-mindset-always-rise-to-the-top-raymond-van-barneveld-sees-shirts-and-darting-image-as-key-to-success",
-          "publishedAt": "2026-12-22T13:35:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b2a78b6cae80.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship Preview: Anderson and Smith headline a mouthwatering night at Alexandra Palace",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-anderson-and-smith-headline-a-mouthwatering-night-at-alexandra-palace",
-          "publishedAt": "2026-12-22T13:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-6b1f1b926b47c.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,22 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-23T02:39:29.550860Z",
+      "updatedAt": "2026-12-23T09:16:40.070500Z",
       "items": [
+        {
+          "title": "Gerwyn Price renonce à la Premier League 2027 de fléchettes",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/gerwyn-price-renonce-premier-league-flechettes-2027-23-12-2026",
+          "publishedAt": "2026-12-23T09:00:25Z",
+          "image": "https://www.darts-nerd.com/storage/1881/conversions/cover-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Van Barneveld bat Van Duijvenbode, Anderson écrase Smith : résultats du Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-barneveld-anderson-van-veen-resultats-mondial-flechettes-23-12-2026",
+          "publishedAt": "2026-12-23T07:28:58Z",
+          "image": "https://www.darts-nerd.com/storage/1879/conversions/cover-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Michael van Gerwen face à Keane Barry mercredi soir au Mondial de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-gerwen-keane-barry-mercredi-mondial-flechettes-22-12-2026",
@@ -476,20 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/raymond-smith-sort-gerwyn-price-premier-tour-mondial-pdc-17-12-2026",
           "publishedAt": "2026-12-18T09:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1862/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Adam Gawlas sort la tête de série Josh Rock dès le premier tour du Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/adam-gawlas-sort-josh-rock-premier-tour-mondial-pdc-17-12-2026",
-          "publishedAt": "2026-12-17T16:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1860/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Peter Wright promet de faire taire ses détracteurs face à Henry Coates au Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026",
-          "publishedAt": "2026-12-17T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1844/conversions/peter-wright-promet-faire-taire-detracteurs-henry-coates-mondial-pdc-17-12-2026-hero.webp",
           "kind": "Actualité"
         }
       ],
