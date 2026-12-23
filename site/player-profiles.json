@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T07:53:41.172673Z",
+  "generatedAt": "2026-12-23T15:49:34.048457Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,28 +13,28 @@
       "country": "Japan",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
-      "sample": 1,
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
+      "sample": 2,
       "coverage": {
-        "average": 1,
-        "maximums": 1,
-        "scores100plus": 1,
-        "scores140plus": 1,
-        "checkoutPercent": 1,
-        "highestCheckout": 1
+        "average": 2,
+        "maximums": 2,
+        "scores100plus": 2,
+        "scores140plus": 2,
+        "checkoutPercent": 2,
+        "highestCheckout": 2
       },
       "legMatches": 0,
       "stats": {
-        "average": 90.99,
-        "maximums": 2,
-        "scores100plus": 41,
-        "scores140plus": 23,
-        "checkoutPercent": 47.0,
+        "average": 89.87,
+        "maximums": 6,
+        "scores100plus": 60,
+        "scores140plus": 31,
+        "checkoutPercent": 42.5,
         "highestCheckout": 147,
         "bestAverage": 90.99,
         "wins": 1,
-        "played": 1,
-        "winRate": 100.0,
+        "played": 2,
+        "winRate": 50.0,
         "legsWon": null,
         "legsLost": null
       },
@@ -42,9 +42,14 @@
         {
           "average": 90.99,
           "result": "W"
+        },
+        {
+          "average": 88.75,
+          "result": "L"
         }
       ],
       "form": [
+        "L",
         "W"
       ],
       "stale": false
@@ -59,7 +64,7 @@
       "country": "Australia",
       "age": 39,
       "rank": 22,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -150,7 +155,7 @@
       "country": "England",
       "age": 38,
       "rank": 19,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -241,7 +246,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -251,7 +256,7 @@
         "checkoutPercent": 8,
         "highestCheckout": 10
       },
-      "legMatches": 29,
+      "legMatches": 28,
       "stats": {
         "average": 93.16,
         "maximums": 30,
@@ -260,11 +265,11 @@
         "checkoutPercent": 33.12,
         "highestCheckout": 127,
         "bestAverage": 99.18,
-        "wins": 12,
-        "played": 30,
-        "winRate": 40.0,
-        "legsWon": 131,
-        "legsLost": 143
+        "wins": 11,
+        "played": 29,
+        "winRate": 37.93,
+        "legsWon": 125,
+        "legsLost": 140
       },
       "trend": [
         {
@@ -332,7 +337,7 @@
       "country": "England",
       "age": 41,
       "rank": 27,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -342,26 +347,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 26,
+      "legMatches": 25,
       "stats": {
-        "average": 89.14,
-        "maximums": 16,
-        "scores100plus": 145,
-        "scores140plus": 70,
-        "checkoutPercent": 44.3,
+        "average": 88.66,
+        "maximums": 15,
+        "scores100plus": 146,
+        "scores140plus": 67,
+        "checkoutPercent": 44.7,
         "highestCheckout": 161,
         "bestAverage": 99.39,
-        "wins": 18,
+        "wins": 19,
         "played": 30,
-        "winRate": 60.0,
-        "legsWon": 127,
-        "legsLost": 125
+        "winRate": 63.33,
+        "legsWon": 122,
+        "legsLost": 119
       },
       "trend": [
-        {
-          "average": 93.09,
-          "result": "W"
-        },
         {
           "average": 99.39,
           "result": "W"
@@ -397,18 +398,22 @@
         {
           "average": 89.49,
           "result": "W"
+        },
+        {
+          "average": 88.36,
+          "result": "W"
         }
       ],
       "form": [
         "W",
-        "L",
-        "L",
         "W",
         "L",
-        "W",
+        "L",
         "W",
         "L",
         "W",
+        "W",
+        "L",
         "W"
       ],
       "stale": false
@@ -423,7 +428,7 @@
       "country": "Australia",
       "age": null,
       "rank": 158,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 8,
       "coverage": {
         "average": 8,
@@ -433,7 +438,7 @@
         "checkoutPercent": 3,
         "highestCheckout": 8
       },
-      "legMatches": 27,
+      "legMatches": 26,
       "stats": {
         "average": 90.59,
         "maximums": 32,
@@ -442,11 +447,11 @@
         "checkoutPercent": 49.0,
         "highestCheckout": 160,
         "bestAverage": 97.19,
-        "wins": 21,
-        "played": 30,
-        "winRate": 70.0,
-        "legsWon": 118,
-        "legsLost": 84
+        "wins": 20,
+        "played": 29,
+        "winRate": 68.97,
+        "legsWon": 114,
+        "legsLost": 81
       },
       "trend": [
         {
@@ -506,7 +511,7 @@
       "country": "England",
       "age": 39,
       "rank": 14,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -597,7 +602,7 @@
       "country": "Netherlands",
       "age": 37,
       "rank": 6,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -688,28 +693,28 @@
       "country": "India",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
-      "sample": 7,
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
+      "sample": 8,
       "coverage": {
-        "average": 7,
-        "maximums": 7,
-        "scores100plus": 7,
-        "scores140plus": 7,
-        "checkoutPercent": 7,
-        "highestCheckout": 7
+        "average": 8,
+        "maximums": 8,
+        "scores100plus": 8,
+        "scores140plus": 8,
+        "checkoutPercent": 8,
+        "highestCheckout": 8
       },
       "legMatches": 6,
       "stats": {
-        "average": 72.29,
-        "maximums": 11,
-        "scores100plus": 101,
-        "scores140plus": 55,
-        "checkoutPercent": 32.29,
-        "highestCheckout": 120,
+        "average": 73.11,
+        "maximums": 13,
+        "scores100plus": 110,
+        "scores140plus": 60,
+        "checkoutPercent": 35.75,
+        "highestCheckout": 157,
         "bestAverage": 92.36,
         "wins": 2,
-        "played": 10,
-        "winRate": 20.0,
+        "played": 11,
+        "winRate": 18.18,
         "legsWon": 5,
         "legsLost": 27
       },
@@ -741,14 +746,18 @@
         {
           "average": 85.88,
           "result": "W"
+        },
+        {
+          "average": 78.84,
+          "result": "L"
         }
       ],
       "form": [
-        "W",
-        "L",
         "L",
         "W",
         "L",
+        "L",
+        "W",
         "L",
         "L",
         "L",
@@ -767,7 +776,7 @@
       "country": "Netherlands",
       "age": 26,
       "rank": 11,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -858,7 +867,7 @@
       "country": "Ireland",
       "age": 24,
       "rank": 54,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -949,7 +958,7 @@
       "country": "Germany",
       "age": 26,
       "rank": 30,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -959,26 +968,22 @@
         "checkoutPercent": 9,
         "highestCheckout": 10
       },
-      "legMatches": 28,
+      "legMatches": 27,
       "stats": {
-        "average": 95.03,
-        "maximums": 38,
-        "scores100plus": 152,
-        "scores140plus": 79,
-        "checkoutPercent": 44.67,
-        "highestCheckout": 112,
+        "average": 94.92,
+        "maximums": 35,
+        "scores100plus": 162,
+        "scores140plus": 76,
+        "checkoutPercent": 48.44,
+        "highestCheckout": 135,
         "bestAverage": 105.23,
         "wins": 14,
         "played": 30,
         "winRate": 46.67,
-        "legsWon": 142,
-        "legsLost": 137
+        "legsWon": 136,
+        "legsLost": 134
       },
       "trend": [
-        {
-          "average": 94.04,
-          "result": "L"
-        },
         {
           "average": 95.76,
           "result": "L"
@@ -1014,18 +1019,22 @@
         {
           "average": 91.25,
           "result": "W"
+        },
+        {
+          "average": 92.99,
+          "result": "W"
         }
       ],
       "form": [
         "W",
-        "L",
-        "L",
-        "W",
-        "W",
         "W",
         "L",
+        "L",
+        "W",
+        "W",
         "W",
         "L",
+        "W",
         "L"
       ],
       "stale": false
@@ -1040,7 +1049,7 @@
       "country": "England",
       "age": 23,
       "rank": 67,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1131,7 +1140,7 @@
       "country": "Hong Kong",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1217,7 +1226,7 @@
       "country": "England",
       "age": 46,
       "rank": 33,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1308,7 +1317,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 63,
-      "updatedAt": "2026-12-23T07:53:41.172673Z",
+      "updatedAt": "2026-12-23T15:49:34.048457Z",
       "sample": 10,
       "coverage": {
         "average": 10,
