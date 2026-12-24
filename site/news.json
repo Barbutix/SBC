@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T02:00:16.498739Z",
+  "generatedAt": "2026-12-24T09:02:12.707476Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,19 +52,19 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
         {
-          "title": "Community sessions across",
-          "url": "https://www.pdc.tv/news/2026/december/23/community-sessions-across-/",
+          "title": "Van gerwen powers on seeds scattered alexandra palace",
+          "url": "https://www.pdc.tv/news/2026/december/23/van-gerwen-powers-on-seeds-scattered-alexandra-palace/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
         },
         {
-          "title": "2026 27 paddy power world darts championship day 13 latest",
-          "url": "https://www.pdc.tv/news/2026/december/23/2026-27-paddy-power-world-darts-championship---day-13-latest/",
+          "title": "Community sessions across",
+          "url": "https://www.pdc.tv/news/2026/december/23/community-sessions-across-/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,55 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
+        {
+          "title": "\"I wanted to take my revenge\" - Niko Springer denied Gerwyn Price rematch but handed golden chance to reach World Darts Championship quarter-finals",
+          "url": "https://dartsnews.com/pdc/i-wanted-to-take-my-revenge-niko-springer-denied-gerwyn-price-rematch-but-handed-golden-chance-to-reach-world-darts-championship-quarter-finals",
+          "publishedAt": "2026-12-24T08:53:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niko-springer-2-6b231d2b06b64.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I want to go home!\" - Stuart Pyke latest target as online abuse reaches World Darts Championship commentary box",
+          "url": "https://dartsnews.com/pdc/i-want-to-go-home-stuart-pyke-latest-target-as-online-abuse-reaches-world-darts-championship-commentary-box",
+          "publishedAt": "2026-12-24T08:31:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2021-01/stuart-pyke-600e13a40a5bd.webp@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I know I can beat him\" - Ryan Joyce out to turn the tables on Michael van Gerwen eight years after World Darts Championship demolition",
+          "url": "https://dartsnews.com/pdc/i-know-i-can-beat-him-ryan-joyce-out-to-turn-the-tables-on-michael-van-gerwen-eight-years-after-world-darts-championship-demolition",
+          "publishedAt": "2026-12-24T08:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryan-joyce-2-6b255c6317979.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I'm working Christmas Day\" - Alan Soutar's World Darts Championship bid takes a back seat to four days of festive firefighting",
+          "url": "https://dartsnews.com/pdc/im-working-christmas-day-alan-soutars-world-darts-championship-bid-takes-a-back-seat-to-four-days-of-festive-firefighting",
+          "publishedAt": "2026-12-24T07:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alan-soutar-2-6b215b053d929.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Out of the conversation now, clearly\": Max Hopp ends Wessel Nijman's World Championship run and believes his Premier League hopes are over too",
+          "url": "https://dartsnews.com/pdc/out-of-the-conversation-now-clearly-max-hopp-ends-wessel-nijmans-world-championship-run-and-believes-his-premier-league-hopes-are-over-too",
+          "publishedAt": "2026-12-24T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/max-hopp-6b1c7b729de54.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "How does the tie-break work at the World Darts Championship, and why isn’t the bull-off repeated for a sudden-death leg?",
+          "url": "https://dartsnews.com/pdc/how-does-the-tie-break-work-at-the-world-darts-championship-and-why-isnt-the-bull-off-repeated-for-a-sudden-death-leg",
+          "publishedAt": "2026-12-24T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fkc-2027wcr1-littler02-6b2c2dfe9f361.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "Michael van Gerwen survives as Max Hopp delivers brutal blow to Wessel Nijman's Premier League hopes",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-dutch-king-michael-van-gerwen-returns-to-ally-pally-in-last-action-before-christmas",
           "publishedAt": "2026-12-23T17:49:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen7.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/tl-2027wcr1-vangerwen7.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -369,48 +411,6 @@
           "publishedAt": "2026-12-23T13:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen7.jpg",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"We've got to pay for the frigging presents\" – Gary Anderson jokes about the reason behind his strong World Darts Championship performances",
-          "url": "https://dartsnews.com/pdc/weve-got-to-pay-for-the-frigging-presents-gary-anderson-jokes-about-the-reason-behind-his-strong-world-darts-championship-performances",
-          "publishedAt": "2026-12-23T12:56:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-6b2aed0b2bf7f.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Michael van Gerwen still struggling with medical issue at the World Darts Championship: “It still hasn't cleared up\"",
-          "url": "https://dartsnews.com/pdc/michael-van-gerwen-still-struggling-with-medical-issue-at-the-world-darts-championship-it-still-hasnt-cleared-up",
-          "publishedAt": "2026-12-23T12:16:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-6b2bbb4707ffe.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Man-Lok Leung continues to produce huge upsets as Luke Woodhouse dumped out of PDC World Darts Championship",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-raymond-smith-and-nitin-kumar-return-to-ally-pally-as-niko-springer-and-luke-woodhouse-headline",
-          "publishedAt": "2026-12-23T12:04:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fman-lok-leung-1-6b2685e859912.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Another deadline missed, still no prize money: WDF responds to growing anger among darts players",
-          "url": "https://dartsnews.com/wdf/another-deadline-missed-still-no-prize-money-wdf-responds-to-growing-anger-among-darts-players",
-          "publishedAt": "2026-12-23T11:17:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/brian-raman-3-6b11a1646c514.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"The conditions are not up to standard\" - William O'Connor hits out at PDC over World Darts Championship draught undermining a year's preparation",
-          "url": "https://dartsnews.com/pdc/the-conditions-are-not-up-to-standard-william-oconnor-hits-out-at-pdc-over-world-darts-championship-draught-undermining-a-years-preparation",
-          "publishedAt": "2026-12-23T09:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/william-oconnor-1-6b292ca866022.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Luke Littler coming on the scene has closed the gap\" - Daryl Gurney believes darts can challenge football for the title of world's biggest sport",
-          "url": "https://dartsnews.com/pdc/luke-littler-coming-on-the-scene-has-closed-the-gap-daryl-gurney-believes-darts-can-challenge-football-for-the-title-of-worlds-biggest-sport",
-          "publishedAt": "2026-12-23T08:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/daryl-gurney-6b2a90fcd6f8e.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-24T02:00:16.498739Z",
+      "updatedAt": "2026-12-24T09:02:12.707476Z",
       "items": [
+        {
+          "title": "Van Gerwen résiste à Barry, Searle et Nijman éliminés : résultats du Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-gerwen-barry-searle-nijman-resultats-mondial-flechettes-24-12-2026",
+          "publishedAt": "2026-12-24T07:30:42Z",
+          "image": "https://www.darts-nerd.com/storage/1885/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Gerwyn Price renonce à la Premier League 2027 de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/gerwyn-price-renonce-premier-league-flechettes-2027-23-12-2026",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/ryuta-arihara-bat-brendan-dolan-mort-subite-mondial-pdc-18-12-2026",
           "publishedAt": "2026-12-18T15:55:00Z",
           "image": "https://www.darts-nerd.com/storage/1864/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Raymond Smith sort Gerwyn Price dès le premier tour du Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/raymond-smith-sort-gerwyn-price-premier-tour-mondial-pdc-17-12-2026",
-          "publishedAt": "2026-12-18T09:00:00Z",
-          "image": "https://www.darts-nerd.com/storage/1862/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
