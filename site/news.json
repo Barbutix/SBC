@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T21:40:37.563344Z",
+  "generatedAt": "2026-12-24T02:00:16.498739Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "Community sessions across",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,13 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
-          "title": "LIVE World Darts Championship - Shazam stuns Searle as Cam Crabtree subjects Ryan Searle to another early TV exit",
+          "title": "Michael van Gerwen survives as Max Hopp delivers brutal blow to Wessel Nijman's Premier League hopes",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-dutch-king-michael-van-gerwen-returns-to-ally-pally-in-last-action-before-christmas",
           "publishedAt": "2026-12-23T17:49:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcam-crabtree-2-6b259d0d996a0.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen7.jpg",
           "kind": "Actualité"
         },
         {
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-23T21:40:37.563344Z",
+      "updatedAt": "2026-12-24T02:00:16.498739Z",
       "items": [
         {
           "title": "Gerwyn Price renonce à la Premier League 2027 de fléchettes",
