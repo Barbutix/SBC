@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T16:39:31.529346Z",
+  "generatedAt": "2026-12-24T21:42:42.040621Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-24T09:02:12.707476Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -45,18 +45,26 @@
           "kind": "Actualité"
         }
       ],
-      "error": true
+      "error": false
     },
     {
       "id": "pdc",
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Matchroom charitable foundation continues support for alexandra palace s creative learning programme",
           "url": "https://www.pdc.tv/news/2026/december/24/matchroom-charitable-foundation-continues-support-for-alexandra-palace-s-creative-learning-programme/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Darting dreams come true for wish upon a star pair",
+          "url": "https://www.pdc.tv/news/2026/december/24/darting-dreams-come-true-for-wish-upon-a-star-pair/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "2026 27 paddy power world darts championship day ten latest",
-          "url": "https://www.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,7 +340,7 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Cam Crabtree gets exactly what he wanted after World Championship upset with immediate exclusion from Development Tour",
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-24T16:39:31.529346Z",
+      "updatedAt": "2026-12-24T21:42:42.040621Z",
       "items": [
         {
           "title": "Price, Wade, Aspinall : 15 têtes de série déjà éliminées du Mondial de fléchettes",
