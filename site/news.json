@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T09:15:27.707375Z",
+  "generatedAt": "2026-12-25T16:42:59.360742Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
+        {
+          "title": "Merry christmas from the pdc",
+          "url": "https://www.pdc.tv/news/2026/december/25/merry-christmas-from-the-pdc-/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Tributes paid to",
           "url": "https://www.pdc.tv/news/2026/december/24/tributes-paid-to-/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Self shines as humphries rolls on at ally pally",
-          "url": "https://www.pdc.tv/news/2026/december/21/Self-shines-as-Humphries-rolls-on-at-Ally-Pally/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,50 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
+        {
+          "title": "Retirement can wait: Steve Beaton reveals plans for another PDC comeback at the age of 62",
+          "url": "https://dartsnews.com/pdc/retirement-can-wait-steve-beaton-reveals-plans-for-another-pdc-comeback-at-the-age-of-62",
+          "publishedAt": "2026-12-25T16:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2025-12/steve-beaton-6939357b14967.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“They use the same clique” – Former world champion criticises Viaplay’s choice of analysts for the World Darts Championship",
+          "url": "https://dartsnews.com/pdc/they-use-the-same-clique-former-world-champion-criticises-viaplays-choice-of-analysts-for-the-world-darts-championship",
+          "publishedAt": "2026-12-25T14:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-06/dick-van-dijk.png@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Raymond van Barneveld responds to criticism over Christmas trip to Disneyland: “Seeing those happy faces means more to me than anything”",
+          "url": "https://dartsnews.com/pdc/raymond-van-barneveld-responds-to-criticism-over-christmas-trip-to-disneyland-seeing-those-happy-faces-means-more-to-me-than-anything",
+          "publishedAt": "2026-12-25T13:44:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b2e7201ce3e2.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Put her in, put her in\" – Chris Mason makes emphatic case for Beau Greaves in Premier League Darts amid shock Price snub",
+          "url": "https://dartsnews.com/pdc/put-her-in-put-her-in-chris-mason-makes-emphatic-case-for-beau-greaves-in-premier-league-darts-amid-shock-price-snub",
+          "publishedAt": "2026-12-25T13:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbeau-greaves-2-6b2851fb4a58c.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"New job\": Dirk van Duijvenbode hilariously pokes fun at himself after painful World Championship exit",
+          "url": "https://dartsnews.com/pdc/dirk-van-duijvenbode-hilariously-pokes-fun-at-himself-after-painful-world-championship-exit",
+          "publishedAt": "2026-12-25T12:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/vanduijvenbodepostman-6b2e65c248046.png@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship draw analysed: Why Van Gerwen has the easiest route to the final on paper",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-draw-analysed-why-van-gerwen-has-the-easiest-route-to-the-final-on-paper",
+          "publishedAt": "2026-12-25T10:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen2.jpg",
+          "kind": "Actualité"
+        },
         {
           "title": "Diabetes diagnosis turns Dutch darts player’s season upside down: “It has been a tough year”",
           "url": "https://dartsnews.com/pdc/diabetes-diagnosis-turns-dutch-darts-players-season-upside-down-it-has-been-a-tough-year",
@@ -369,48 +411,6 @@
           "publishedAt": "2026-12-25T05:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Frob-owen-1-6b22a92548309.JPG",
           "kind": "Actualité"
-        },
-        {
-          "title": "Darts mourns former PDC title winner who defeated Michael van Gerwen during fairytale hometown triumph",
-          "url": "https://dartsnews.com/pdc/darts-mourns-former-pdc-title-winner-who-defeated-michael-van-gerwen-during-fairytale-hometown-triumph",
-          "publishedAt": "2026-12-24T22:58:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fhavttmcwsaay5eu-6b2da4b283104.jpeg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Cam Crabtree gets exactly what he wanted after World Championship upset with immediate exclusion from Development Tour",
-          "url": "https://dartsnews.com/pdc/cam-crabtree-gets-exactly-what-he-wanted-after-world-championship-upset-with-immediate-exclusion-from-development-tour",
-          "publishedAt": "2026-12-24T16:21:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-1-6b2d45226c5ea.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "PDC Order of Merit Update: Michael van Gerwen plunges 12 spots, Nathan Aspinall hangs on in top 10 as Gary Anderson gains",
-          "url": "https://dartsnews.com/pdc/pdc-order-of-merit-update-michael-van-gerwen-plunges-12-spots-nathan-aspinall-hangs-on-in-top-10-as-gary-anderson-gains",
-          "publishedAt": "2026-12-24T16:14:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-09/vangerwenaspanderson-6ab54e8966a1c.png@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Mate, you've got to go on and practise more\" - Dave Chisnall heeds valuable advice in much-needed Ally Pally victory",
-          "url": "https://dartsnews.com/pdc/mate-youve-got-to-go-on-and-practise-more-dave-chisnall-heeds-valuable-advice-in-much-needed-ally-pally-victory",
-          "publishedAt": "2026-12-24T15:01:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dave-chisnall-2-6b27aa196596c.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "COLUMN: Why did Gerwyn Price shun the Premier League? Because he could afford to",
-          "url": "https://dartsnews.com/pdc/column-why-did-gerwyn-price-shun-the-premier-league-because-he-could-afford-to",
-          "publishedAt": "2026-12-24T14:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgerwyn-price-2-6b2466c6b6fad.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I had a torrid time mentally\" - Cam Crabtree turns a corner at Ally Pally after falling into 'vicious cycle'",
-          "url": "https://dartsnews.com/pdc/i-had-a-torrid-time-mentally-cam-crabtree-turns-a-corner-at-ally-pally-after-falling-into-vicious-cycle",
-          "publishedAt": "2026-12-24T11:49:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-1-6b259d0d9766f.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,22 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-25T09:15:27.707375Z",
+      "updatedAt": "2026-12-25T16:42:59.360742Z",
       "items": [
+        {
+          "title": "25 déc. · Actualités En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
+          "url": "https://www.darts-nerd.com/fr/news/joueurs-hongrie-trois-tournois-wdf-primes-impayees-25-12-2026",
+          "publishedAt": "2026-12-25T15:59:06Z",
+          "image": "https://www.darts-nerd.com/storage/1893/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Pourquoi Beau Greaves pourrait être privée de Women's Series en 2027",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/beau-greaves-womens-series-2027-regle-top-64-25-12-2026",
+          "publishedAt": "2026-12-25T09:02:16Z",
+          "image": "https://www.darts-nerd.com/storage/1891/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Price, Wade, Aspinall : 15 têtes de série déjà éliminées du Mondial de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/price-wade-aspinall-15-tetes-de-serie-eliminees-mondial-flechettes-24-12-2026",
@@ -476,20 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/greaves-renverse-clemens-rejoint-sherrock-troisieme-tour-mondial-pdc-21-12-2026",
           "publishedAt": "2026-12-21T07:29:58Z",
           "image": "https://www.darts-nerd.com/storage/1870/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Aspinall dédie à son grand-père sa victoire à 104 de moyenne au Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/aspinall-dedie-victoire-grand-pere-104-moyenne-mondial-pdc-20-12-2026",
-          "publishedAt": "2026-12-20T08:58:58Z",
-          "image": "https://www.darts-nerd.com/storage/1868/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Henry Coates, boucher à temps partiel, sort Peter Wright pour ses débuts au Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/henry-coates-boucher-sort-peter-wright-debuts-mondial-pdc-19-12-2026",
-          "publishedAt": "2026-12-19T09:00:39Z",
-          "image": "https://www.darts-nerd.com/storage/1866/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
