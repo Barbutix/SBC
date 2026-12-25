@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T01:57:21.239918Z",
+  "generatedAt": "2026-12-25T09:15:27.707375Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "Tributes paid to",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,36 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
+        {
+          "title": "Diabetes diagnosis turns Dutch darts player’s season upside down: “It has been a tough year”",
+          "url": "https://dartsnews.com/pdc/diabetes-diagnosis-turns-dutch-darts-players-season-upside-down-it-has-been-a-tough-year",
+          "publishedAt": "2026-12-25T09:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/wesley-plaisier-3-6b2d63ca6739e.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Beyond the cameras at Ally Pally: Inside the World Darts Championship press room before Christmas",
+          "url": "https://dartsnews.com/pdc/beyond-the-cameras-at-ally-pally-inside-the-world-darts-championship-press-room-before-christmas",
+          "publishedAt": "2026-12-25T08:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnicolas-gayers-image-of-michael-van-gerwen-in-a-post-match-press-conference-during-the-2027-pdc-world-darts-championship-6b2d0791a0ed2.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I'll definitely give it 12 months, two years probably\": William O'Connor casts doubt over darting future",
+          "url": "https://dartsnews.com/pdc/ill-definitely-give-it-12-months-two-years-probably-william-oconnor-casts-doubt-over-darting-future",
+          "publishedAt": "2026-12-25T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/william-oconnor-6b2978eb82e21.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Nine players officially lose PDC Tour Cards at World Darts Championship, including four Brits and former world champion",
+          "url": "https://dartsnews.com/pdc/nine-players-officially-lose-pdc-tour-cards-at-world-darts-championship-including-four-brits-and-former-world-champion",
+          "publishedAt": "2026-12-25T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Frob-owen-1-6b22a92548309.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "Darts mourns former PDC title winner who defeated Michael van Gerwen during fairytale hometown triumph",
           "url": "https://dartsnews.com/pdc/darts-mourns-former-pdc-title-winner-who-defeated-michael-van-gerwen-during-fairytale-hometown-triumph",
@@ -360,7 +388,7 @@
           "title": "PDC Order of Merit Update: Michael van Gerwen plunges 12 spots, Nathan Aspinall hangs on in top 10 as Gary Anderson gains",
           "url": "https://dartsnews.com/pdc/pdc-order-of-merit-update-michael-van-gerwen-plunges-12-spots-nathan-aspinall-hangs-on-in-top-10-as-gary-anderson-gains",
           "publishedAt": "2026-12-24T16:14:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-09%2Fvangerwenaspanderson-6ab54e8966a1c.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-09/vangerwenaspanderson-6ab54e8966a1c.png@webp",
           "kind": "Actualité"
         },
         {
@@ -383,34 +411,6 @@
           "publishedAt": "2026-12-24T11:49:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-1-6b259d0d9766f.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"Two days ago, there was real panic\" - Van der Voort details extent of Michael van Gerwen eye scare",
-          "url": "https://dartsnews.com/pdc/two-days-ago-there-was-real-panic-van-der-voort-details-extent-of-michael-van-gerwen-eye-scare",
-          "publishedAt": "2026-12-24T11:23:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-6b2bbb4707ffe.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Wessel Nijman scathing about his own performance after painful World Championship exit: “I simply didn't show up\"",
-          "url": "https://dartsnews.com/pdc/wessel-nijman-scathing-about-his-own-performance-after-painful-world-championship-exit-i-simply-didnt-show-up",
-          "publishedAt": "2026-12-24T11:13:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/wessel-nijman-1-6b2cfdfbd3e01.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Three days ago you didn't want to see it\" – Michael van Gerwen opens up on troublesome eye problem",
-          "url": "https://dartsnews.com/pdc/three-days-ago-you-didnt-want-to-see-it-michael-van-gerwen-opens-up-on-troublesome-eye-problem",
-          "publishedAt": "2026-12-24T09:39:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-1-6b2ceafe4d9a0.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Dreams are dreams and life is life\" - Man Lok Leung's £35,000 Ally Pally breakthrough could fund bid for PDC Tour Card",
-          "url": "https://dartsnews.com/pdc/dreams-are-dreams-and-life-is-life-man-lok-leungs-35000-ally-pally-breakthrough-could-fund-bid-for-pdc-tour-card",
-          "publishedAt": "2026-12-24T09:28:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/man-lok-leung-2-6b2685e84e115.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-25T01:57:21.239918Z",
+      "updatedAt": "2026-12-25T09:15:27.707375Z",
       "items": [
         {
           "title": "Price, Wade, Aspinall : 15 têtes de série déjà éliminées du Mondial de fléchettes",
