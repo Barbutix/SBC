@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T21:42:42.040621Z",
+  "generatedAt": "2026-12-25T01:57:21.239918Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,16 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
+        {
+          "title": "Tributes paid to",
+          "url": "https://www.pdc.tv/news/2026/december/24/tributes-paid-to-/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Matchroom charitable foundation continues support for alexandra palace s creative learning programme",
           "url": "https://www.pdc.tv/news/2026/december/24/matchroom-charitable-foundation-continues-support-for-alexandra-palace-s-creative-learning-programme/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Expectations rising for in form and focused martin schindler",
-          "url": "https://www.pdc.tv/news/2026/december/21/expectations-rising-for-in-form-and-focused-martin-schindler/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
+        {
+          "title": "Darts mourns former PDC title winner who defeated Michael van Gerwen during fairytale hometown triumph",
+          "url": "https://dartsnews.com/pdc/darts-mourns-former-pdc-title-winner-who-defeated-michael-van-gerwen-during-fairytale-hometown-triumph",
+          "publishedAt": "2026-12-24T22:58:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fhavttmcwsaay5eu-6b2da4b283104.jpeg",
+          "kind": "Actualité"
+        },
         {
           "title": "Cam Crabtree gets exactly what he wanted after World Championship upset with immediate exclusion from Development Tour",
           "url": "https://dartsnews.com/pdc/cam-crabtree-gets-exactly-what-he-wanted-after-world-championship-upset-with-immediate-exclusion-from-development-tour",
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-24T09:28:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/man-lok-leung-2-6b2685e84e115.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "\"I wanted to take my revenge\" - Niko Springer denied Gerwyn Price rematch but handed golden chance to reach World Darts Championship quarter-finals",
-          "url": "https://dartsnews.com/pdc/i-wanted-to-take-my-revenge-niko-springer-denied-gerwyn-price-rematch-but-handed-golden-chance-to-reach-world-darts-championship-quarter-finals",
-          "publishedAt": "2026-12-24T08:53:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niko-springer-2-6b231d2b06b64.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-24T21:42:42.040621Z",
+      "updatedAt": "2026-12-25T01:57:21.239918Z",
       "items": [
         {
           "title": "Price, Wade, Aspinall : 15 têtes de série déjà éliminées du Mondial de fléchettes",
