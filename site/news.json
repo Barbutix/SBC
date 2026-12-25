@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T16:42:59.360742Z",
+  "generatedAt": "2026-12-25T21:43:32.568133Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "Merry christmas from the pdc",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
+        {
+          "title": "Wayne Mardle somehow makes matters worse with hilarious Christmas Day apology over Santa controversy",
+          "url": "https://dartsnews.com/pdc/wayne-mardle-somehow-makes-matters-worse-with-hilarious-christmas-day-apology-over-santa-controversy",
+          "publishedAt": "2026-12-25T17:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwayne-mardle-at-pdc-world-darts-championship-6b2ac9929c87d.jpg",
+          "kind": "Actualité"
+        },
         {
           "title": "Retirement can wait: Steve Beaton reveals plans for another PDC comeback at the age of 62",
           "url": "https://dartsnews.com/pdc/retirement-can-wait-steve-beaton-reveals-plans-for-another-pdc-comeback-at-the-age-of-62",
@@ -381,7 +388,7 @@
           "title": "World Darts Championship draw analysed: Why Van Gerwen has the easiest route to the final on paper",
           "url": "https://dartsnews.com/pdc/world-darts-championship-draw-analysed-why-van-gerwen-has-the-easiest-route-to-the-final-on-paper",
           "publishedAt": "2026-12-25T10:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ftl-2027wcr1-vangerwen2.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/tl-2027wcr1-vangerwen2.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-25T07:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/william-oconnor-6b2978eb82e21.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Nine players officially lose PDC Tour Cards at World Darts Championship, including four Brits and former world champion",
-          "url": "https://dartsnews.com/pdc/nine-players-officially-lose-pdc-tour-cards-at-world-darts-championship-including-four-brits-and-former-world-champion",
-          "publishedAt": "2026-12-25T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Frob-owen-1-6b22a92548309.JPG",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-25T16:42:59.360742Z",
+      "updatedAt": "2026-12-25T21:43:32.568133Z",
       "items": [
         {
           "title": "25 déc. · Actualités En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
