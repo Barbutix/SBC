@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T15:00:28.315774Z",
+  "generatedAt": "2026-12-26T19:30:29.793724Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
         {
           "title": "Stats update 2026 27 paddy power world darts championship",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
+        {
+          "title": "The nine-darter curse and the 180 paradox – 19 years of World Darts Championship statistics",
+          "url": "https://dartsnews.com/pdc/the-nine-darter-curse-and-the-180-paradox-19-years-of-world-darts-championship-statistics",
+          "publishedAt": "2026-12-26T17:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-littler-6b1ab163424db.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I’m going to totally be a hypocrite” – Chris Mason identifies Luke Littler's next big rival",
+          "url": "https://dartsnews.com/pdc/im-going-to-totally-be-a-hypocrite-chris-mason-identifies-luke-littlers-next-big-rival",
+          "publishedAt": "2026-12-26T15:52:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-2-6b1c71ecf3486.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Nine of the world's top 16 are out of the World Darts Championship - only one was beaten by a 100-plus average",
           "url": "https://dartsnews.com/pdc/nine-of-the-worlds-top-16-are-out-of-the-world-darts-championship-only-one-was-beaten-by-a-100-plus-average",
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-25T17:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwayne-mardle-at-pdc-world-darts-championship-6b2ac9929c87d.jpg",
           "kind": "Actualité"
-        },
-        {
-          "title": "Retirement can wait: Steve Beaton reveals plans for another PDC comeback at the age of 62",
-          "url": "https://dartsnews.com/pdc/retirement-can-wait-steve-beaton-reveals-plans-for-another-pdc-comeback-at-the-age-of-62",
-          "publishedAt": "2026-12-25T16:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2025-12/steve-beaton-6939357b14967.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“They use the same clique” – Former world champion criticises Viaplay’s choice of analysts for the World Darts Championship",
-          "url": "https://dartsnews.com/pdc/they-use-the-same-clique-former-world-champion-criticises-viaplays-choice-of-analysts-for-the-world-darts-championship",
-          "publishedAt": "2026-12-25T14:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-06/dick-van-dijk.png@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-26T15:00:28.315774Z",
+      "updatedAt": "2026-12-26T19:30:29.793724Z",
       "items": [
+        {
+          "title": "Littler - Williams : aucun set perdu avant leur duel au Mondial de fléchettes",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/littler-williams-mondial-flechettes-aucun-set-perdu-26-12-2026",
+          "publishedAt": "2026-12-26T16:00:40Z",
+          "image": "https://www.darts-nerd.com/storage/1897/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Greaves - Drayton : une place en huitièmes en jeu dimanche au Mondial de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/greaves-drayton-huitiemes-mondial-flechettes-26-12-2026",
@@ -433,7 +440,7 @@
           "title": "25 déc. · Actualités En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
           "url": "https://www.darts-nerd.com/fr/news/joueurs-hongrie-trois-tournois-wdf-primes-impayees-25-12-2026",
           "publishedAt": "2026-12-25T15:59:06Z",
-          "image": "https://www.darts-nerd.com/storage/1895/conversions/cover-fr-hero.webp",
+          "image": "https://www.darts-nerd.com/storage/1897/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         },
         {
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/self-renverse-hunt-aspinall-elimine-resultats-mondial-flechettes-22-12-2026",
           "publishedAt": "2026-12-22T07:29:14Z",
           "image": "https://www.darts-nerd.com/storage/1874/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Humphries contre Brooks, Aspinall face à Rydz : le programme du soir au Mondial PDC",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/humphries-brooks-aspinall-rydz-programme-soir-mondial-pdc-21-12-2026",
-          "publishedAt": "2026-12-21T08:58:44Z",
-          "image": "https://www.darts-nerd.com/storage/1872/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
