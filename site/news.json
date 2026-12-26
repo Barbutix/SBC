@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T19:30:29.793724Z",
+  "generatedAt": "2026-12-26T23:11:35.905045Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "Stats update 2026 27 paddy power world darts championship",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
+        {
+          "title": "\"That lad isn’t very bright either\" – Van Gerwen hits back at eliminated Cullen after comments about World Championship draw",
+          "url": "https://dartsnews.com/pdc/that-lad-isnt-very-bright-either-van-gerwen-hits-back-at-eliminated-cullen-after-comments-about-world-championship-draw",
+          "publishedAt": "2026-12-26T20:05:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-joe-cullen.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Luke Littler only fifth for averages as surprise names dominate World Darts Championship statistics",
+          "url": "https://dartsnews.com/pdc/luke-littler-only-fifth-for-averages-as-surprise-names-dominate-world-darts-championship-statistics",
+          "publishedAt": "2026-12-26T19:51:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-1-6b1c7b7294be8.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "The nine-darter curse and the 180 paradox – 19 years of World Darts Championship statistics",
           "url": "https://dartsnews.com/pdc/the-nine-darter-curse-and-the-180-paradox-19-years-of-world-darts-championship-statistics",
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-26T08:06:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/belgium-1-6b2f747ccad4f.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Luke Littler gives two seriously ill darts fans an unforgettable night at the World Darts Championship",
-          "url": "https://dartsnews.com/pdc/luke-littler-gives-two-seriously-ill-darts-fans-an-unforgettable-night-at-the-world-darts-championship",
-          "publishedAt": "2026-12-26T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/llworlds.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Wayne Mardle somehow makes matters worse with hilarious Christmas Day apology over Santa controversy",
-          "url": "https://dartsnews.com/pdc/wayne-mardle-somehow-makes-matters-worse-with-hilarious-christmas-day-apology-over-santa-controversy",
-          "publishedAt": "2026-12-25T17:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fwayne-mardle-at-pdc-world-darts-championship-6b2ac9929c87d.jpg",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-26T19:30:29.793724Z",
+      "updatedAt": "2026-12-26T23:11:35.905045Z",
       "items": [
         {
           "title": "Littler - Williams : aucun set perdu avant leur duel au Mondial de fléchettes",
