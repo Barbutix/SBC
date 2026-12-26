@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T08:43:36.556917Z",
+  "generatedAt": "2026-12-26T15:20:21.491695Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "England",
       "age": null,
       "rank": null,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -104,7 +104,7 @@
       "country": "Germany",
       "age": 30,
       "rank": 12,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -195,7 +195,7 @@
       "country": "Netherlands",
       "age": 38,
       "rank": 20,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -282,7 +282,7 @@
       "country": "Poland",
       "age": 49,
       "rank": 21,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -364,97 +364,6 @@
       "stale": false
     },
     {
-      "id": "sp:player:212578",
-      "name": "Alan Soutar",
-      "aliases": [
-        "Alan Soutar"
-      ],
-      "url": "https://dartsexplorer.com/en/player/alan-soutar-sp212578",
-      "country": "Scotland",
-      "age": 48,
-      "rank": 56,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 9,
-        "highestCheckout": 10
-      },
-      "legMatches": 28,
-      "stats": {
-        "average": 92.58,
-        "maximums": 33,
-        "scores100plus": 106,
-        "scores140plus": 78,
-        "checkoutPercent": 33.56,
-        "highestCheckout": 127,
-        "bestAverage": 99.18,
-        "wins": 12,
-        "played": 30,
-        "winRate": 40.0,
-        "legsWon": 125,
-        "legsLost": 140
-      },
-      "trend": [
-        {
-          "average": 93.89,
-          "result": "L"
-        },
-        {
-          "average": 92.59,
-          "result": "W"
-        },
-        {
-          "average": 90.12,
-          "result": "L"
-        },
-        {
-          "average": 92.77,
-          "result": "L"
-        },
-        {
-          "average": 99.18,
-          "result": "L"
-        },
-        {
-          "average": 84.85,
-          "result": "W"
-        },
-        {
-          "average": 98.19,
-          "result": "L"
-        },
-        {
-          "average": 88.13,
-          "result": "L"
-        },
-        {
-          "average": 96.69,
-          "result": "W"
-        },
-        {
-          "average": 89.35,
-          "result": "W"
-        }
-      ],
-      "form": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "W",
-        "L",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "stale": false
-    },
-    {
       "id": "sp:player:215609",
       "name": "Rob Cross",
       "aliases": [
@@ -464,7 +373,7 @@
       "country": "England",
       "age": 36,
       "rank": 24,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -555,7 +464,7 @@
       "country": "Norway",
       "age": 39,
       "rank": 80,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -646,7 +555,7 @@
       "country": "England",
       "age": 28,
       "rank": 42,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -737,7 +646,7 @@
       "country": "Czechia",
       "age": 24,
       "rank": 98,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -824,7 +733,7 @@
       "country": "England",
       "age": 36,
       "rank": 51,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -911,7 +820,7 @@
       "country": "England",
       "age": 22,
       "rank": 73,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1002,7 +911,7 @@
       "country": "Netherlands",
       "age": 28,
       "rank": 17,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 9,
       "coverage": {
         "average": 9,
@@ -1080,97 +989,6 @@
       "stale": false
     },
     {
-      "id": "sp:player:409104",
-      "name": "Niko Springer",
-      "aliases": [
-        "Niko Springer"
-      ],
-      "url": "https://dartsexplorer.com/en/player/niko-springer-sp409104",
-      "country": "Germany",
-      "age": 26,
-      "rank": 30,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 9,
-        "highestCheckout": 10
-      },
-      "legMatches": 27,
-      "stats": {
-        "average": 94.92,
-        "maximums": 35,
-        "scores100plus": 162,
-        "scores140plus": 76,
-        "checkoutPercent": 48.44,
-        "highestCheckout": 135,
-        "bestAverage": 105.23,
-        "wins": 14,
-        "played": 30,
-        "winRate": 46.67,
-        "legsWon": 136,
-        "legsLost": 134
-      },
-      "trend": [
-        {
-          "average": 95.76,
-          "result": "L"
-        },
-        {
-          "average": 87.71,
-          "result": "W"
-        },
-        {
-          "average": 98.05,
-          "result": "L"
-        },
-        {
-          "average": 100.99,
-          "result": "W"
-        },
-        {
-          "average": 105.23,
-          "result": "W"
-        },
-        {
-          "average": 88.59,
-          "result": "W"
-        },
-        {
-          "average": 97.72,
-          "result": "L"
-        },
-        {
-          "average": 90.93,
-          "result": "L"
-        },
-        {
-          "average": 91.25,
-          "result": "W"
-        },
-        {
-          "average": 92.99,
-          "result": "W"
-        }
-      ],
-      "form": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "W",
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "stale": false
-    },
-    {
       "id": "sp:player:412122",
       "name": "Luke Littler",
       "aliases": [
@@ -1180,7 +998,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2026-12-26T08:43:36.556917Z",
+      "updatedAt": "2026-12-26T15:20:21.491695Z",
       "sample": 10,
       "coverage": {
         "average": 10,
