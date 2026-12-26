@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T01:53:19.866852Z",
+  "generatedAt": "2026-12-26T08:15:41.334790Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "Merry christmas from the pdc",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
+        {
+          "title": "Filling the void as new event set up in Wieze amid sudden loss of European Tour calendar spot",
+          "url": "https://dartsnews.com/pdc/filling-the-void-as-new-event-set-up-in-wieze-amid-sudden-loss-of-european-tour-calendar-spot",
+          "publishedAt": "2026-12-26T08:06:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/belgium-1-6b2f747ccad4f.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Luke Littler gives two seriously ill darts fans an unforgettable night at the World Darts Championship",
+          "url": "https://dartsnews.com/pdc/luke-littler-gives-two-seriously-ill-darts-fans-an-unforgettable-night-at-the-world-darts-championship",
+          "publishedAt": "2026-12-26T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/llworlds.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Wayne Mardle somehow makes matters worse with hilarious Christmas Day apology over Santa controversy",
           "url": "https://dartsnews.com/pdc/wayne-mardle-somehow-makes-matters-worse-with-hilarious-christmas-day-apology-over-santa-controversy",
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-25T09:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/wesley-plaisier-3-6b2d63ca6739e.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Beyond the cameras at Ally Pally: Inside the World Darts Championship press room before Christmas",
-          "url": "https://dartsnews.com/pdc/beyond-the-cameras-at-ally-pally-inside-the-world-darts-championship-press-room-before-christmas",
-          "publishedAt": "2026-12-25T08:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fnicolas-gayers-image-of-michael-van-gerwen-in-a-post-match-press-conference-during-the-2027-pdc-world-darts-championship-6b2d0791a0ed2.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I'll definitely give it 12 months, two years probably\": William O'Connor casts doubt over darting future",
-          "url": "https://dartsnews.com/pdc/ill-definitely-give-it-12-months-two-years-probably-william-oconnor-casts-doubt-over-darting-future",
-          "publishedAt": "2026-12-25T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/william-oconnor-6b2978eb82e21.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-26T01:53:19.866852Z",
+      "updatedAt": "2026-12-26T08:15:41.334790Z",
       "items": [
         {
           "title": "25 déc. · Actualités En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
