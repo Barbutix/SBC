@@ -7,7 +7,7 @@
   },
   "coverage": "FR",
   "radiusKm": null,
-  "attemptedAt": "2026-12-27T16:25:18+01:00",
+  "attemptedAt": "2026-12-27T21:44:09+01:00",
   "collectedAt": "2026-12-27T16:25:18+01:00",
   "events": [
     {
@@ -6731,5 +6731,10 @@
       "distanceKm": 391.2
     }
   ],
-  "sourceErrors": []
+  "sourceErrors": [
+    {
+      "source": "DartsMap",
+      "error": "HTTPError"
+    }
+  ]
 }
