@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T02:41:12.063567Z",
+  "generatedAt": "2026-12-27T09:34:16.697092Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
         {
           "title": "Stats update 2026 27 paddy power world darts championship",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,50 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
+        {
+          "title": "“I don’t watch. I can’t enjoy it – Beau Greaves’ brother details nerves of watching younger sibling as title chances outlined",
+          "url": "https://dartsnews.com/pdc/i-dont-watch-i-cant-enjoy-it-beau-greaves-brother-details-nerves-of-watching-younger-sibling-as-title-chances-outlined",
+          "publishedAt": "2026-12-27T09:15:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-3-6b30d5feee0de.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“Just an obstacle on the way to achieving my dream” – Cor Dekker outlines lofty ambitions after historic Ally Pally success",
+          "url": "https://dartsnews.com/pdc/just-an-obstacle-on-the-way-to-achieving-my-dream-cor-dekker-outlines-lofty-ambitions-after-historic-ally-pally-success",
+          "publishedAt": "2026-12-27T09:03:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cor-dekker-1-6b30d30847a84.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Glen Durrant questions players’ union decision and opens up about his own departure: “I wasn't doing a very good job”",
+          "url": "https://dartsnews.com/pdc/glen-durrant-questions-players-union-decision-and-opens-up-about-his-own-departure-i-wasnt-doing-a-very-good-job",
+          "publishedAt": "2026-12-27T08:51:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/glen-durrant-6b30ce4be6e54.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Luke Littler chimes with complaints about conditions at the World Darts Championship: \"It was warm, even hot, up there on stage\"",
+          "url": "https://dartsnews.com/pdc/luke-littler-chimes-with-complaints-about-conditions-at-the-world-darts-championship-it-was-warm-even-hot-up-there-on-stage",
+          "publishedAt": "2026-12-27T08:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-2-6b30a188762a4.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Can’t see a thing when I take the glasses off\": Why Beau Greaves always wears glasses on the oche amid Specsavers sponsorship",
+          "url": "https://dartsnews.com/pdc/cant-see-a-thing-when-i-take-the-glasses-off-why-beau-greaves-always-wears-glasses-on-the-oche-amid-specsavers-sponsorship",
+          "publishedAt": "2026-12-27T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-1-6b30a1954137e.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship preview: Rob Cross and Kevin Doets leads charge in first session after Christmas",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-rob-cross-and-kevin-doets-leads-charge-in-first-session-after-christmas",
+          "publishedAt": "2026-12-27T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Frob-cross-2-6b2963472aec8.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "\"That lad isn’t very bright either\" – Van Gerwen hits back at eliminated Cullen after comments about World Championship draw",
           "url": "https://dartsnews.com/pdc/that-lad-isnt-very-bright-either-van-gerwen-hits-back-at-eliminated-cullen-after-comments-about-world-championship-draw",
@@ -369,48 +411,6 @@
           "publishedAt": "2026-12-26T15:52:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-2-6b1c71ecf3486.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Nine of the world's top 16 are out of the World Darts Championship - only one was beaten by a 100-plus average",
-          "url": "https://dartsnews.com/pdc/nine-of-the-worlds-top-16-are-out-of-the-world-darts-championship-only-one-was-beaten-by-a-100-plus-average",
-          "publishedAt": "2026-12-26T14:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/price-wade-rock-world-darts-championship-2027-6b2fb6bc9b94e.png@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“So I hope Fallon’s happy about that!” – Luke Littler jokes as Sherrock spoils £501,000 charity plan",
-          "url": "https://dartsnews.com/pdc/so-i-hope-fallons-happy-about-that-luke-littler-jokes-as-sherrock-spoils-ps501000-charity-plan",
-          "publishedAt": "2026-12-26T12:26:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-12/fallon-sherrock-luke-littler-6752fdf2799c1.png@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Watchability Rankings - Beau Greaves ahead of Michael van Gerwen as we rank all 16 third-round ties",
-          "url": "https://dartsnews.com/pdc/watchability-rankings-beau-greaves-ahead-of-michael-van-gerwen-as-we-rank-all-16-third-round-ties",
-          "publishedAt": "2026-12-26T12:01:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fvangerwengreaves-6b2faa53c083a.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I like getting compared to him” – 17-year-old Archie Self relishes comparisons with Luke Littler",
-          "url": "https://dartsnews.com/pdc/i-like-getting-compared-to-him-17-year-old-archie-self-relishes-comparisons-with-luke-littler",
-          "publishedAt": "2026-12-26T10:56:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/archie-self-3-6b2f9b454a569.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"She's got to do a bit more\" - Mark Webster says it's too soon for Beau Greaves' Premier League Darts call-up",
-          "url": "https://dartsnews.com/pdc/shes-got-to-do-a-bit-more-mark-webster-says-its-too-soon-for-beau-greaves-premier-league-darts-call-up",
-          "publishedAt": "2026-12-26T09:19:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-6b292ca82fdeb.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Filling the void as new event set up in Wieze amid sudden loss of European Tour calendar spot",
-          "url": "https://dartsnews.com/pdc/filling-the-void-as-new-event-set-up-in-wieze-amid-sudden-loss-of-european-tour-calendar-spot",
-          "publishedAt": "2026-12-26T08:06:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/belgium-1-6b2f747ccad4f.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-27T02:41:12.063567Z",
+      "updatedAt": "2026-12-27T09:34:16.697092Z",
       "items": [
+        {
+          "title": "Self - Gilding : à 17 ans, Archie Self vise les huitièmes du Mondial",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/self-gilding-archie-self-mondial-flechettes-27-12-2026",
+          "publishedAt": "2026-12-27T09:01:50Z",
+          "image": "https://www.darts-nerd.com/storage/1899/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Littler - Williams : aucun set perdu avant leur duel au Mondial de fléchettes",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/littler-williams-mondial-flechettes-aucun-set-perdu-26-12-2026",
@@ -437,17 +444,17 @@
           "kind": "Actualité"
         },
         {
-          "title": "25 déc. · Actualités En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
-          "url": "https://www.darts-nerd.com/fr/news/joueurs-hongrie-trois-tournois-wdf-primes-impayees-25-12-2026",
-          "publishedAt": "2026-12-25T15:59:06Z",
-          "image": "https://www.darts-nerd.com/storage/1897/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
           "title": "Pourquoi Beau Greaves pourrait être privée de Women's Series en 2027",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/beau-greaves-womens-series-2027-regle-top-64-25-12-2026",
           "publishedAt": "2026-12-25T09:02:16Z",
           "image": "https://www.darts-nerd.com/storage/1891/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "En Hongrie, les joueurs de trois tournois WDF attendent toujours leurs primes",
+          "url": "https://www.darts-nerd.com/fr/news/joueurs-hongrie-trois-tournois-wdf-primes-impayees-25-12-2026",
+          "publishedAt": "2026-12-25T00:00:00Z",
+          "image": "https://www.darts-nerd.com/storage/1893/conversions/cover-fr-thumb.webp",
           "kind": "Actualité"
         },
         {
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-gerwen-keane-barry-mercredi-mondial-flechettes-22-12-2026",
           "publishedAt": "2026-12-22T08:59:47Z",
           "image": "https://www.darts-nerd.com/storage/1877/conversions/cover-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Self renverse Hunt, Aspinall éliminé : résultats du Mondial de fléchettes",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/self-renverse-hunt-aspinall-elimine-resultats-mondial-flechettes-22-12-2026",
-          "publishedAt": "2026-12-22T07:29:14Z",
-          "image": "https://www.darts-nerd.com/storage/1874/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
