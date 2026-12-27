@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T23:11:35.905045Z",
+  "generatedAt": "2026-12-27T02:41:12.063567Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "Stats update 2026 27 paddy power world darts championship",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,7 +340,7 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "\"That lad isn’t very bright either\" – Van Gerwen hits back at eliminated Cullen after comments about World Championship draw",
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-26T23:11:35.905045Z",
+      "updatedAt": "2026-12-27T02:41:12.063567Z",
       "items": [
         {
           "title": "Littler - Williams : aucun set perdu avant leur duel au Mondial de fléchettes",
