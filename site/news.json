@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T16:42:31.828493Z",
+  "generatedAt": "2026-12-27T21:09:56.698477Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day 14 latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,43 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
+        {
+          "title": "Martin Schindler hits first nine-dart finish in Great Hall at PDC World Darts Championship to send fans into pandemonium",
+          "url": "https://dartsnews.com/pdc/martin-schindler-hits-first-nine-dart-finish-in-great-hall-at-pdc-world-darts-championship-to-send-fans-into-pandemonium",
+          "publishedAt": "2026-12-27T20:24:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fscreenshot-2026-12-27-at-21-6b31756fa744f.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Best women's player in my lifetime\": Rob Cross praises Beau Greaves but relishes potential showdown with crowd on his back",
+          "url": "https://dartsnews.com/pdc/best-womens-player-in-my-lifetime-rob-cross-praises-beau-greaves-but-relishes-potential-showdown-with-crowd-on-his-back",
+          "publishedAt": "2026-12-27T18:36:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-1-6b31422b9a554.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Schindler hits a nine-darter and beats Ratajski, ahead of Greaves v Drayton and Littler v Williams",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-meets-badboy-scott-williams-also-beau-greaves-in-action-on-sunday-evening",
+          "publishedAt": "2026-12-27T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbeau-greaves-1-6b30a1954137e.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I'm ready to show the world what I can do” – Jack Drayton unfazed by upcoming Greaves challenge at Ally Pally",
+          "url": "https://dartsnews.com/pdc/im-ready-to-show-the-world-what-i-can-do-jack-drayton-is-not-afraid-of-facing-beau-greaves-after-dream-world-darts-championship-debut",
+          "publishedAt": "2026-12-27T17:09:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/jack-drayton-2-6b314463edc2e.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I want to play the best players in the world\" - Jermaine Wattimena relishes possible Luke Humphries last-16 showdown",
+          "url": "https://dartsnews.com/pdc/i-want-to-play-the-best-players-in-the-world-jermaine-wattimena-relishes-possible-luke-humphries-last-16-showdown",
+          "publishedAt": "2026-12-27T16:58:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/jermaine-wattimena-2-6b3119ab4567c.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "World Darts Championship preview Sunday evening: Luke Littler continues title defence as Beau Greaves sits on the cusp of history",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-luke-littler-continues-title-defence-as-beau-greaves-sits-on-the-cusp-of-history",
@@ -353,14 +388,14 @@
           "title": "World Darts Championship - Rob Cross dazzles on the Ally Pally stage as Doets stunned by history-making Dekker",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-and-kevin-doets-headline-as-third-round-action-begins",
           "publishedAt": "2026-12-27T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Frob-cross-2-6b3139edc606e.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b3139edc606e.JPG@webp",
           "kind": "Actualité"
         },
         {
           "title": "“I absolutely hate the whistling” – Russ Bray hits out at disruptive behaviour at World Championship and demands action",
           "url": "https://dartsnews.com/pdc/i-absolutely-hate-the-whistling-russ-bray-hits-out-at-disruptive-behaviour-at-world-championship-and-demands-action",
           "publishedAt": "2026-12-27T11:09:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2024-07%2Fruss-bray-669774a092cb9.jpeg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-07/russ-bray-669774a092cb9.jpeg@webp",
           "kind": "Actualité"
         },
         {
@@ -376,41 +411,6 @@
           "publishedAt": "2026-12-27T09:15:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-3-6b30d5feee0de.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Jelle Klaasen refuses to give up after years of medical problems: \"I had Botox injected into my arm\"",
-          "url": "https://dartsnews.com/pdc/jelle-klaasen-refuses-to-give-up-after-years-of-medical-problems-i-had-botox-injected-into-my-arm",
-          "publishedAt": "2026-12-27T09:10:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2023-05/jelle-klaasen1-cdo23-r1-645e5a5003926.jpeg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“Just an obstacle on the way to achieving my dream” – Cor Dekker outlines lofty ambitions after historic Ally Pally success",
-          "url": "https://dartsnews.com/pdc/just-an-obstacle-on-the-way-to-achieving-my-dream-cor-dekker-outlines-lofty-ambitions-after-historic-ally-pally-success",
-          "publishedAt": "2026-12-27T09:03:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cor-dekker-1-6b30d30847a84.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Glen Durrant questions players’ union decision and opens up about his own departure: “I wasn't doing a very good job”",
-          "url": "https://dartsnews.com/pdc/glen-durrant-questions-players-union-decision-and-opens-up-about-his-own-departure-i-wasnt-doing-a-very-good-job",
-          "publishedAt": "2026-12-27T08:51:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/glen-durrant-6b30ce4be6e54.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Luke Littler chimes with complaints about conditions at the World Darts Championship: \"It was warm, even hot, up there on stage\"",
-          "url": "https://dartsnews.com/pdc/luke-littler-chimes-with-complaints-about-conditions-at-the-world-darts-championship-it-was-warm-even-hot-up-there-on-stage",
-          "publishedAt": "2026-12-27T08:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-2-6b30a188762a4.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Can’t see a thing when I take the glasses off\": Why Beau Greaves always wears glasses on the oche amid Specsavers sponsorship",
-          "url": "https://dartsnews.com/pdc/cant-see-a-thing-when-i-take-the-glasses-off-why-beau-greaves-always-wears-glasses-on-the-oche-amid-specsavers-sponsorship",
-          "publishedAt": "2026-12-27T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-1-6b30a1954137e.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-27T16:42:31.828493Z",
+      "updatedAt": "2026-12-27T21:09:56.698477Z",
       "items": [
         {
           "title": "Hood - Anderson : revanche au Mondial de fléchettes, un an après le 5-2",
