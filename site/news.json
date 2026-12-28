@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T21:09:56.698477Z",
+  "generatedAt": "2026-12-28T01:25:10.931404Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day 14 latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
+        {
+          "title": "“Fallon will always be the Queen of the Palace” – Beau Greaves refuses crown after historic Ally Pally win",
+          "url": "https://dartsnews.com/pdc/fallon-will-always-be-the-queen-of-the-palace-beau-greaves-refuses-crown-after-historic-ally-pally-win",
+          "publishedAt": "2026-12-28T00:21:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-07/fallon-sherrock-beau-greaves-6a66504935fe3.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Martin Schindler hits first nine-dart finish in Great Hall at PDC World Darts Championship to send fans into pandemonium",
           "url": "https://dartsnews.com/pdc/martin-schindler-hits-first-nine-dart-finish-in-great-hall-at-pdc-world-darts-championship-to-send-fans-into-pandemonium",
@@ -357,10 +364,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Schindler hits a nine-darter and beats Ratajski, ahead of Greaves v Drayton and Littler v Williams",
+          "title": "Beau Greaves rewrites history, Luke Littler survives scare and Martin Schindler delivers perfection at PDC World Darts Championship",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-meets-badboy-scott-williams-also-beau-greaves-in-action-on-sunday-evening",
           "publishedAt": "2026-12-27T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fbeau-greaves-1-6b30a1954137e.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcollagelittlergreaves-6b2f8e9ab861e.png",
           "kind": "Actualité"
         },
         {
@@ -381,7 +388,7 @@
           "title": "World Darts Championship preview Sunday evening: Luke Littler continues title defence as Beau Greaves sits on the cusp of history",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-luke-littler-continues-title-defence-as-beau-greaves-sits-on-the-cusp-of-history",
           "publishedAt": "2026-12-27T13:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcollagelittlergreaves-6b2f8e9ab861e.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/collagelittlergreaves-6b2f8e9ab861e.png@webp",
           "kind": "Actualité"
         },
         {
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-27T10:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b30ddeaefb7c.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "“I don’t watch. I can’t enjoy it – Beau Greaves’ brother details nerves of watching younger sibling as title chances outlined",
-          "url": "https://dartsnews.com/pdc/i-dont-watch-i-cant-enjoy-it-beau-greaves-brother-details-nerves-of-watching-younger-sibling-as-title-chances-outlined",
-          "publishedAt": "2026-12-27T09:15:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-3-6b30d5feee0de.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-27T21:09:56.698477Z",
+      "updatedAt": "2026-12-28T01:25:10.931404Z",
       "items": [
         {
           "title": "Hood - Anderson : revanche au Mondial de fléchettes, un an après le 5-2",
