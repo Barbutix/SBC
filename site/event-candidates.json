@@ -1,10 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:44:09.764136+00:00",
+  "updatedAt": "2026-12-28T01:17:57.297333+00:00",
   "events": [],
-  "sourceErrors": [
-    {
-      "source": "DartsMap",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    }
-  ]
+  "sourceErrors": []
 }
