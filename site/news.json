@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T01:25:10.931404Z",
+  "generatedAt": "2026-12-28T08:56:21.188478Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day 14 latest",
-          "url": "https://www.pdc.tv/news/2026/december/27/2026-27-paddy-power-world-darts-championship---day-14-latest/",
+          "title": "Greaves schindler create history record breaking day ally pally",
+          "url": "https://www.pdc.tv/news/2026/december/27/greaves-schindler-create-history-record-breaking-day-ally-pally/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,29 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
+        {
+          "title": "“I think everyone's proud of her, even me” – Luke Littler relishes potential Beau Greaves showdown after WDF England days",
+          "url": "https://dartsnews.com/pdc/i-think-everyones-proud-of-her-even-me-luke-littler-relishes-potential-beau-greaves-showdown-after-wdf-england-days",
+          "publishedAt": "2026-12-28T08:10:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-littler-beau-greaves-sunday-evening-pdc-world-darts-championship-preview-collage-6b26820666113.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I’m now quite pessimistic about my chances” – Kevin Doets fears he may miss out on a Premier League spot after painful World Championship exit",
+          "url": "https://dartsnews.com/pdc/im-now-quite-pessimistic-about-my-chances-kevin-doets-fears-he-may-miss-out-on-a-premier-league-spot-after-painful-world-championship-exit",
+          "publishedAt": "2026-12-28T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/kevin-doets-6b3192416680f.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship Preview: Gary Anderson headlines Monday afternoon vs Justin Hood as Archie Self returns",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-gary-anderson-headlines-monday-afternoon-vs-justin-hood-as-archie-self-returns",
+          "publishedAt": "2026-12-28T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-6b2aed0b2bf7f.jpg",
+          "kind": "Actualité"
+        },
         {
           "title": "“Fallon will always be the Queen of the Palace” – Beau Greaves refuses crown after historic Ally Pally win",
           "url": "https://dartsnews.com/pdc/fallon-will-always-be-the-queen-of-the-palace-beau-greaves-refuses-crown-after-historic-ally-pally-win",
@@ -367,7 +388,7 @@
           "title": "Beau Greaves rewrites history, Luke Littler survives scare and Martin Schindler delivers perfection at PDC World Darts Championship",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-meets-badboy-scott-williams-also-beau-greaves-in-action-on-sunday-evening",
           "publishedAt": "2026-12-27T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fcollagelittlergreaves-6b2f8e9ab861e.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/collagelittlergreaves-6b2f8e9ab861e.png@webp",
           "kind": "Actualité"
         },
         {
@@ -390,27 +411,6 @@
           "publishedAt": "2026-12-27T13:00:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/collagelittlergreaves-6b2f8e9ab861e.png@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship - Rob Cross dazzles on the Ally Pally stage as Doets stunned by history-making Dekker",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-and-kevin-doets-headline-as-third-round-action-begins",
-          "publishedAt": "2026-12-27T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b3139edc606e.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I absolutely hate the whistling” – Russ Bray hits out at disruptive behaviour at World Championship and demands action",
-          "url": "https://dartsnews.com/pdc/i-absolutely-hate-the-whistling-russ-bray-hits-out-at-disruptive-behaviour-at-world-championship-and-demands-action",
-          "publishedAt": "2026-12-27T11:09:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2024-07/russ-bray-669774a092cb9.jpeg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It’s just a shame it came at Dirk’s expense\": Vincent van der Voort impressed by Raymond van Barneveld",
-          "url": "https://dartsnews.com/pdc/its-just-a-shame-it-came-at-dirks-expense-vincent-van-der-voort-impressed-by-raymond-van-barneveld",
-          "publishedAt": "2026-12-27T10:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-2-6b30ddeaefb7c.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-28T01:25:10.931404Z",
+      "updatedAt": "2026-12-28T08:56:21.188478Z",
       "items": [
+        {
+          "title": "Greaves en huitièmes, Schindler réussit un nine-darter : les résultats du 27 décembre",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/greaves-huitiemes-schindler-nine-darter-mondial-flechettes-28-12-2026",
+          "publishedAt": "2026-12-28T07:30:58Z",
+          "image": "https://www.darts-nerd.com/storage/1903/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Hood - Anderson : revanche au Mondial de fléchettes, un an après le 5-2",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/hood-anderson-revanche-mondial-flechettes-27-12-2026",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/premier-league/news/gerwyn-price-renonce-premier-league-flechettes-2027-23-12-2026",
           "publishedAt": "2026-12-23T09:00:25Z",
           "image": "https://www.darts-nerd.com/storage/1883/conversions/c504-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Van Barneveld bat Van Duijvenbode, Anderson écrase Smith : résultats du Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-barneveld-anderson-van-veen-resultats-mondial-flechettes-23-12-2026",
-          "publishedAt": "2026-12-23T07:28:58Z",
-          "image": "https://www.darts-nerd.com/storage/1879/conversions/cover-hero.webp",
           "kind": "Actualité"
         }
       ],
