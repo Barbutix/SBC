@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T11:23:10.591209Z",
+  "generatedAt": "2026-12-29T19:00:36.807175Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,8 +52,24 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship day 16 latest",
+          "url": "https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "I m no longer an imposter cam crabtree",
+          "url": "https://www.pdc.tv/news/2026/december/29/i-m-no-longer-an-imposter-cam-crabtree/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Gurney stuns van veen as humphries anderson motor on",
           "url": "https://www.pdc.tv/news/2026/december/28/Gurney-stuns-Van-Veen-as-Humphries---Anderson-motor-on/",
@@ -117,22 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Entries remain open for 2027 pdc qualifying schools",
-          "url": "https://www.pdc.tv/news/2026/december/24/entries-remain-open-for-2027-pdc-qualifying-schools/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Van gerwen powers on seeds scattered alexandra palace",
-          "url": "https://www.pdc.tv/news/2026/december/23/van-gerwen-powers-on-seeds-scattered-alexandra-palace/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,76 +340,76 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
+        {
+          "title": "“Let's all be proud, be happy and stick up for each other” – Cam Crabtree delivers powerful Ally Pally speech on men's mental health",
+          "url": "https://dartsnews.com/pdc/lets-all-be-proud-be-happy-and-stick-up-for-each-other-cam-crabtree-delivers-powerful-ally-pally-speech-on-mens-mental-health",
+          "publishedAt": "2026-12-29T18:26:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/cam-crabtree-6b33e1912915b.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Terrific Tuesday with Michael van Gerwen, Beau Greaves and Luke Littler all in action",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-terrific-tuesday-with-michael-van-gerwen-beau-greaves-and-luke-littler-all-in-action",
+          "publishedAt": "2026-12-29T18:15:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2F2026-10-09-17-00-landscape-6ac90f9741a07.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“After every defeat, you get at least 20 of them” – Darts stars reveal shocking scale of death threats",
+          "url": "https://dartsnews.com/pdc/after-every-defeat-you-get-at-least-20-of-them-darts-stars-reveal-shocking-scale-of-death-threats",
+          "publishedAt": "2026-12-29T14:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gvv-2.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I've had enough of it” – Gary Anderson breaks silence over muted World Championship press conference",
+          "url": "https://dartsnews.com/pdc/ive-had-enough-of-it-gary-anderson-breaks-silence-over-media-silence-and-world-championship-press-conference",
+          "publishedAt": "2026-12-29T13:33:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-2-6b32960e63ad0.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Rafael van der Vaart cannot understand the fuss over Raymond van Barneveld’s Disney trip: \"I probably would have done the same\"",
+          "url": "https://dartsnews.com/pdc/rafael-van-der-vaart-cannot-understand-the-fuss-over-raymond-van-barnevelds-disney-trip-i-probably-would-have-done-the-same",
+          "publishedAt": "2026-12-29T13:04:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/vandervaart-6a524bd4591e6.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "2027 World Darts Championship Preview: Michael van Gerwen, Beau Greaves and Luke Littler headline stacked session",
+          "url": "https://dartsnews.com/pdc/2027-world-darts-championship-preview-michael-van-gerwen-beau-greaves-and-luke-littler-headline-stacked-session",
+          "publishedAt": "2026-12-29T13:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b33848b438ba.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Luke Humphries jokingly gives fan middle finger for Leeds United chants during interview post Edhouse World Championship win",
+          "url": "https://dartsnews.com/pdc/luke-humphries-jokingly-gives-fan-middle-finger-for-leeds-united-chants-during-interview-post-edhouse-world-championship-win",
+          "publishedAt": "2026-12-29T12:59:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-1-6b3377624d69b.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Stephen Bunting successfully dodges van Barneveld test as Chisnall grinds out hard-fought result at World Darts Championship",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-stephen-bunting-looks-to-avoid-upset-result-against-five-time-world-champion-van-barneveld",
+          "publishedAt": "2026-12-29T11:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/stephen-bunting-6af8737f99933.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Trebles for show, toes for dough: Bobby George's amputated toe sold in auction",
+          "url": "https://dartsnews.com/other/trebles-for-show-toes-for-dough-bobby-georges-amputated-toe-sold-in-auction",
+          "publishedAt": "2026-12-29T11:10:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-08/bobby-george-2-scaled-6a7d800b54fe2.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "“If I get beat, I get beat”: Daryl Gurney claims Gary Anderson can beat 90% of PDC players without even needing to practise",
           "url": "https://dartsnews.com/pdc/if-i-get-beat-i-get-beat-daryl-gurney-claims-gary-anderson-can-beat-90-of-pdc-players-without-even-needing-to-practise",
           "publishedAt": "2026-12-29T11:07:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/daryl-gurney-2-6b3377625510e.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I don't think it's arrogant, it's just fact\" - Ross Smith insists he has nothing to prove after storming into World Darts Championship last 16 for the first time",
-          "url": "https://dartsnews.com/pdc/i-dont-think-its-arrogant-its-just-fact-ross-smith-insists-he-has-nothing-to-prove-after-storming-into-world-darts-championship-last-16-for-the-first-time",
-          "publishedAt": "2026-12-29T10:11:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b3377623631c.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I wish I'd nipped Luke in the bud back then\" - Andrew Gilding ends Archie Self's Ally Pally fairytale three years after Luke Littler defeat",
-          "url": "https://dartsnews.com/pdc/i-wish-id-nipped-luke-in-the-bud-back-then-andrew-gilding-ends-archie-selfs-ally-pally-fairytale-three-years-after-luke-littler-defeat",
-          "publishedAt": "2026-12-29T09:54:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/andrew-gilding-1-6b328ed90d97e.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I’m averaging nearly 100, but it wasn’t enough” – Niels Zonneveld rues painful World Championship exit",
-          "url": "https://dartsnews.com/pdc/im-averaging-nearly-100-but-it-wasnt-enough-niels-zonneveld-rues-painful-world-championship-exit",
-          "publishedAt": "2026-12-29T09:20:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/niels-zonneveld-6b2a90fcd8aac.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It can ruin people\" – Luke Humphries issues stark warning as Beau Greaves makes World Championship history",
-          "url": "https://dartsnews.com/pdc/it-can-ruin-people-luke-humphries-issues-stark-warning-as-beau-greaves-makes-world-championship-history",
-          "publishedAt": "2026-12-29T08:09:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2025-03/beau-greaves-luke-humphries-67c24b1e64d05.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Suddenly there are 5,000 Daryl Gurney fans in the arena\": Gian van Veen felt walls closing in during World Championship collapse",
-          "url": "https://dartsnews.com/pdc/suddenly-there-are-5000-daryl-gurney-fans-in-the-arena-gian-van-veen-felt-walls-closing-in-during-world-championship-collapse",
-          "publishedAt": "2026-12-29T07:47:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-1-6b336290c4831.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Kevin Doets banishes Ally Pally blues by getting engaged: “The easiest YES to the love of my life”",
-          "url": "https://dartsnews.com/pdc/kevin-doets-banishes-ally-pally-blues-by-getting-engaged-the-easiest-yes-to-the-love-of-my-life",
-          "publishedAt": "2026-12-29T07:44:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/985633569-1510881764518954-9053123125586078279-n-6b33662ddc27d.jpeg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I slowed down a lot” – Alan Soutar openly admits tactical slow play in victory over Niko Springer",
-          "url": "https://dartsnews.com/pdc/i-slowed-down-a-lot-alan-soutar-openly-admits-tactical-slow-play-in-victory-over-niko-springer",
-          "publishedAt": "2026-12-29T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alan-soutar-2-6b327d783bc6b.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "2027 World Darts Championship preview: Can Raymond van Barneveld’s revival continue against Stephen Bunting?",
-          "url": "https://dartsnews.com/pdc/2027-world-darts-championship-preview-can-raymond-van-barnevelds-revival-continue-against-stephen-bunting",
-          "publishedAt": "2026-12-29T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fraymond-van-barneveld-2-6b32ce939dfe0.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Gian van Veen suffers spectacular collapse against Daryl Gurney as Luke Humphries and Ross Smith send World Darts Championship statements",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-gian-van-veen-and-ross-smith-lead-stacked-monday-night",
-          "publishedAt": "2026-12-28T18:59:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fdaryl-gurney-6b2a90fcd6f8e.jpg",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-29T11:23:10.591209Z",
+      "updatedAt": "2026-12-29T19:00:36.807175Z",
       "items": [
         {
           "title": "Greaves - Cross : un quart de finale historique en jeu au Mondial de fléchettes",
