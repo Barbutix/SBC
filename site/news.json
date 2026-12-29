@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T20:13:08.334143Z",
+  "generatedAt": "2026-12-29T03:05:26.829748Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day 15 latest",
-          "url": "https://www.pdc.tv/news/2026/december/28/2026-27-paddy-power-world-darts-championship---day-15-latest/",
+          "title": "Gurney stuns van veen as humphries anderson motor on",
+          "url": "https://www.pdc.tv/news/2026/december/28/Gurney-stuns-Van-Veen-as-Humphries---Anderson-motor-on/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,13 +340,13 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
-          "title": "LIVE World Darts Championship - Luke Humphries, Gian van Veen and Ross Smith lead stacked Monday night",
+          "title": "Gian van Veen suffers spectacular collapse against Daryl Gurney as Luke Humphries and Ross Smith send World Darts Championship statements",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-gian-van-veen-and-ross-smith-lead-stacked-monday-night",
           "publishedAt": "2026-12-28T18:59:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-04%2Fluke-humphries-gian-van-veen-2-69e1683fa3b01.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fdaryl-gurney-6b2a90fcd6f8e.jpg",
           "kind": "Actualité"
         },
         {
@@ -360,7 +360,7 @@
           "title": "World Darts Championship Preview: Ross Smith faces tough test as Luke Humphries and Gian van Veen return in stacked Monday",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-ross-smith-faces-tough-test-as-luke-humphries-and-gian-van-veen-return-in-stacked-monday",
           "publishedAt": "2026-12-28T17:52:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fsmith-humphries-van-veen.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/smith-humphries-van-veen.png@webp",
           "kind": "Actualité"
         },
         {
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-28T20:13:08.334143Z",
+      "updatedAt": "2026-12-29T03:05:26.829748Z",
       "items": [
         {
           "title": "Mondial de fléchettes 2027 : les stats à suivre et à commenter en direct sur Discord",
