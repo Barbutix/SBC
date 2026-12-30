@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T15:37:24.368805Z",
+  "generatedAt": "2026-12-30T21:42:23.863887Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship day 17 latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "WDF Promotions and DPFL announce multi-year partnership",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,57 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
+        {
+          "title": "Huge setback for Adrian Lewis as two-time world champion confirms absence from 2027 Q-School",
+          "url": "https://dartsnews.com/pdc/huge-setback-for-adrian-lewis-as-two-time-world-champion-confirms-absence-from-2027-q-school",
+          "publishedAt": "2026-12-30T20:38:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fadrian-lewis-darts-on-your-doorstep-6abe8cda92e75.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“That’s all I’m going to say” – Luke Littler takes swipe at Martin Schindler after controversial celebration",
+          "url": "https://dartsnews.com/pdc/thats-all-im-going-to-say-luke-littler-takes-swipe-at-martin-schindler-after-controversial-celebration",
+          "publishedAt": "2026-12-30T19:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F2026-12-30-20-39-landscape-6b355ddadf451.png",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Nice to see there's more than two of you\": Gary Anderson can't resist dig at reported lack of journalists at Ryan Joyce's press conference",
+          "url": "https://dartsnews.com/pdc/most-of-the-results-you-wouldnt-have-picked-them-but-its-happened-gary-anderson-warns-experts-on-writing-off-players",
+          "publishedAt": "2026-12-30T18:52:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-3-6b32960e632e2.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“It didn’t help me at all today” – Martin Schindler on his nine-darter after World Championship defeat to Gilding",
+          "url": "https://dartsnews.com/pdc/it-didnt-help-me-at-all-today-martin-schindler-on-his-nine-darter-after-world-championship-defeat-to-gilding",
+          "publishedAt": "2026-12-30T18:26:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/martin-schindler-3-6b3554a3b7650.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "COLUMN - One half is a brutal gauntlet, the other a golden opportunity: The tale of two World Championships",
+          "url": "https://dartsnews.com/pdc/column-one-half-is-a-brutal-gauntlet-the-other-a-golden-opportunity-the-tale-of-two-world-championships",
+          "publishedAt": "2026-12-30T17:32:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-3-6b3377624c398.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Luke Humphries leads by a set against Jermaine Wattimena 1-0",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-ross-smith-v-stephen-bunting-and-luke-humphries-headline-wednesday-night",
+          "publishedAt": "2026-12-30T17:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-1-6b3377624d69b.JPG",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“What is he going to try and do?” — Michael van Gerwen faces career crossroads as John Part questions his strategy",
+          "url": "https://dartsnews.com/pdc/what-is-he-going-to-try-and-do-michael-van-gerwen-faces-career-crossroads-as-john-part-questions-his-strategy",
+          "publishedAt": "2026-12-30T16:51:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-2-6b3534bec9e2a.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "\"Maybe I was the shy kid, but I’m not anymore\" – Wattimena flies Dutch flag all alone but finds confidence where self-doubt reigned",
           "url": "https://dartsnews.com/pdc/maybe-i-was-the-shy-kid-but-im-not-anymore-wattimena-flies-dutch-flag-all-alone-but-finds-confidence-where-self-doubt-reigned",
@@ -360,56 +409,7 @@
           "title": "World Darts Championship preview: Ross Smith set for Bunting duel as Luke Humphries returns once more",
           "url": "https://dartsnews.com/pdc/world-darts-championship-preview-ross-smith-set-for-bunting-duel-as-luke-humphries-returns-once-more",
           "publishedAt": "2026-12-30T13:31:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fsmith-bunting-humphries.png",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"You're not going to get a better chance\": Ryan Joyce could hardly believe how many chances Michael van Gerwen gave him",
-          "url": "https://dartsnews.com/pdc/youre-not-going-to-get-a-better-chance-ryan-joyce-could-hardly-believe-how-many-chances-michael-van-gerwen-gave-him",
-          "publishedAt": "2026-12-30T13:18:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryan-joyce-1-6b255c62ca8cd.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "LIVE World Darts Championship - Soutar fights back to beat Crabtree, before Gilding v Schindler",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-gary-anderson-returns-to-face-daryl-gurney-as-martin-schindler-aims-to-delight-german-contingent",
-          "publishedAt": "2026-12-30T12:03:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Falan-soutar-3-6b327d783e630.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“Do you only remember that one leg?” – Michael Smith opens up on the downside of his iconic World Championship nine-darter",
-          "url": "https://dartsnews.com/pdc/do-you-only-remember-that-one-leg-michael-smith-opens-up-on-the-downside-of-his-iconic-nine-darter",
-          "publishedAt": "2026-12-30T11:07:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-smith-at-the-2027-pdc-world-darts-championship-6b210154eb111.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"It was like Beau, Littler, Beau, Littler\" - Rob Cross gatecrashes dream World Darts Championship quarter-final",
-          "url": "https://dartsnews.com/pdc/it-was-like-beau-littler-beau-littler-rob-cross-gatecrashes-dream-world-darts-championship-quarter-final",
-          "publishedAt": "2026-12-30T10:42:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b31422b7c32c.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“I woke up with a right testicle the size of a grapefruit” – Wayne Mardle recalls agonising health ordeal during darts career",
-          "url": "https://dartsnews.com/pdc/i-woke-up-with-a-right-testicle-the-size-of-a-grapefruit-wayne-mardle-recalls-agonising-health-ordeal-during-darts-career",
-          "publishedAt": "2026-12-30T10:35:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-10/wayne-mardle-6ac23c9de25f2.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"I want to stop being lazy at home\" - Dave Chisnall vows to swap Emmerdale for the practice board after World Darts Championship resurgence",
-          "url": "https://dartsnews.com/pdc/i-want-to-stop-being-lazy-at-home-dave-chisnall-vows-to-swap-emmerdale-for-the-practice-board-after-world-darts-championship-resurgence",
-          "publishedAt": "2026-12-30T10:13:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/dave-chisnall-1-6b2ceafe32829.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Michael van Gerwen drops out of the world’s top 16 after World Championship disaster: end of an era spanning more than 14 years",
-          "url": "https://dartsnews.com/pdc/michael-van-gerwen-drops-out-of-the-worlds-top-16-after-world-championship-disaster-end-of-an-era-spanning-more-than-14-years",
-          "publishedAt": "2026-12-30T10:08:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-2-6b34e0f628233.JPG",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/smith-bunting-humphries.png@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-30T15:37:24.368805Z",
+      "updatedAt": "2026-12-30T21:42:23.863887Z",
       "items": [
         {
           "title": "Van Gerwen va sortir du top 16 mondial après sa défaite contre Joyce",
