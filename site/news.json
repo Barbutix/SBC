@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T19:00:36.807175Z",
+  "generatedAt": "2026-12-30T00:52:23.480835Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,27 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day 16 latest",
-          "url": "https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest/",
+          "title": "Littler cross set blockbuster quarter final clash",
+          "url": "https://www.pdc.tv/news/2026/december/29/Littler-Cross-set-blockbuster-quarter-final-clash/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Greaves determined build on fantastic ally pally campaign",
+          "url": "https://www.pdc.tv/news/2026/december/29/greaves-determined-build-on-fantastic-Ally-Pally-campaign/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
+        {
+          "title": "Greaves taking everything in her stride ahead of cross showdown",
+          "url": "https://www.pdc.tv/news/2026/december/29/Greaves-taking-everything-in-her-stride-ahead-of-Cross-showdown/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -117,22 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Matchroom charitable foundation continues support for alexandra palace s creative learning programme",
-          "url": "https://www.pdc.tv/news/2026/december/24/matchroom-charitable-foundation-continues-support-for-alexandra-palace-s-creative-learning-programme/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
-        },
-        {
-          "title": "Darting dreams come true for wish upon a star pair",
-          "url": "https://www.pdc.tv/news/2026/december/24/darting-dreams-come-true-for-wish-upon-a-star-pair/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
+        {
+          "title": "“That is my own fault” – Beau Greaves refuses to make excuses after historic World Championship run ends",
+          "url": "https://dartsnews.com/pdc/that-is-my-own-fault-beau-greaves-refuses-to-make-excuses-after-historic-world-championship-run-ends",
+          "publishedAt": "2026-12-29T22:35:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-1-6b33848bed232.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "“Let's all be proud, be happy and stick up for each other” – Cam Crabtree delivers powerful Ally Pally speech on men's mental health",
           "url": "https://dartsnews.com/pdc/lets-all-be-proud-be-happy-and-stick-up-for-each-other-cam-crabtree-delivers-powerful-ally-pally-speech-on-mens-mental-health",
@@ -350,10 +357,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Terrific Tuesday with Michael van Gerwen, Beau Greaves and Luke Littler all in action",
+          "title": "Rob Cross ruins the script as Greaves falls, Van Gerwen crashes out and Luke Littler marches on at Alexandra Palace",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-terrific-tuesday-with-michael-van-gerwen-beau-greaves-and-luke-littler-all-in-action",
           "publishedAt": "2026-12-29T18:15:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2F2026-10-09-17-00-landscape-6ac90f9741a07.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fvangerwengreaves-6b2faa53c083a.png",
           "kind": "Actualité"
         },
         {
@@ -381,7 +388,7 @@
           "title": "2027 World Darts Championship Preview: Michael van Gerwen, Beau Greaves and Luke Littler headline stacked session",
           "url": "https://dartsnews.com/pdc/2027-world-darts-championship-preview-michael-van-gerwen-beau-greaves-and-luke-littler-headline-stacked-session",
           "publishedAt": "2026-12-29T13:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b33848b438ba.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-3-6b33848b438ba.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -395,7 +402,7 @@
           "title": "Stephen Bunting successfully dodges van Barneveld test as Chisnall grinds out hard-fought result at World Darts Championship",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-stephen-bunting-looks-to-avoid-upset-result-against-five-time-world-champion-van-barneveld",
           "publishedAt": "2026-12-29T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/stephen-bunting-6af8737f99933.jpg@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fstephen-bunting-6af8737f99933.jpg",
           "kind": "Actualité"
         },
         {
@@ -403,13 +410,6 @@
           "url": "https://dartsnews.com/other/trebles-for-show-toes-for-dough-bobby-georges-amputated-toe-sold-in-auction",
           "publishedAt": "2026-12-29T11:10:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-08/bobby-george-2-scaled-6a7d800b54fe2.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“If I get beat, I get beat”: Daryl Gurney claims Gary Anderson can beat 90% of PDC players without even needing to practise",
-          "url": "https://dartsnews.com/pdc/if-i-get-beat-i-get-beat-daryl-gurney-claims-gary-anderson-can-beat-90-of-pdc-players-without-even-needing-to-practise",
-          "publishedAt": "2026-12-29T11:07:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/daryl-gurney-2-6b3377625510e.JPG@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-29T19:00:36.807175Z",
+      "updatedAt": "2026-12-30T00:52:23.480835Z",
       "items": [
         {
           "title": "Greaves - Cross : un quart de finale historique en jeu au Mondial de fléchettes",
