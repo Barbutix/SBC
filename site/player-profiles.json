@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T23:42:29.772911Z",
+  "generatedAt": "2026-12-30T03:46:36.641485Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -11,9 +11,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/martin-schindler-sp163422",
       "country": "Germany",
-      "age": null,
+      "age": 30,
       "rank": 12,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -102,9 +102,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/jermaine-wattimena-sp186078",
       "country": "Netherlands",
-      "age": null,
+      "age": 38,
       "rank": 20,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -193,9 +193,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/alan-soutar-sp212578",
       "country": "Scotland",
-      "age": null,
+      "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -284,25 +284,25 @@
       ],
       "url": "https://dartsexplorer.com/en/player/ryan-joyce-sp222544",
       "country": "England",
-      "age": null,
+      "age": 41,
       "rank": 27,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
-      "sample": 9,
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
+      "sample": 10,
       "coverage": {
-        "average": 9,
-        "maximums": 9,
-        "scores100plus": 9,
-        "scores140plus": 9,
-        "checkoutPercent": 9,
-        "highestCheckout": 9
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
       },
       "legMatches": 24,
       "stats": {
-        "average": 87.52,
-        "maximums": 11,
-        "scores100plus": 138,
-        "scores140plus": 66,
-        "checkoutPercent": 46.0,
+        "average": 88.0,
+        "maximums": 15,
+        "scores100plus": 169,
+        "scores140plus": 79,
+        "checkoutPercent": 45.6,
         "highestCheckout": 161,
         "bestAverage": 95.94,
         "wins": 19,
@@ -347,6 +347,10 @@
         {
           "average": 88.82,
           "result": "W"
+        },
+        {
+          "average": 92.29,
+          "result": "W"
         }
       ],
       "form": [
@@ -371,9 +375,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/gary-anderson-sp26272",
       "country": "Scotland",
-      "age": null,
+      "age": 56,
       "rank": 18,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -462,9 +466,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/luke-humphries-sp272992",
       "country": "England",
-      "age": null,
+      "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -553,9 +557,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/cam-crabtree-sp456913",
       "country": "England",
-      "age": null,
+      "age": 23,
       "rank": 67,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -644,9 +648,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/dave-chisnall-sp46125",
       "country": "England",
-      "age": null,
+      "age": 46,
       "rank": 33,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -735,9 +739,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/andrew-gilding-sp51537",
       "country": "England",
-      "age": null,
+      "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -826,9 +830,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/ross-smith-sp68642",
       "country": "England",
-      "age": null,
+      "age": 37,
       "rank": 7,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -917,9 +921,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/stephen-bunting-sp70916",
       "country": "England",
-      "age": null,
+      "age": 41,
       "rank": 10,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -1008,9 +1012,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/daryl-gurney-sp85671",
       "country": "Northern Ireland",
-      "age": null,
+      "age": 40,
       "rank": 31,
-      "updatedAt": "2026-12-29T23:42:29.772911Z",
+      "updatedAt": "2026-12-30T03:46:36.641485Z",
       "sample": 10,
       "coverage": {
         "average": 10,
