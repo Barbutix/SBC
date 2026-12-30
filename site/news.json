@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T00:52:23.480835Z",
+  "generatedAt": "2026-12-30T07:37:41.548293Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "Littler cross set blockbuster quarter final clash",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Statement",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
+        {
+          "title": "\"Was all Barney, Barney\": Stephen Bunting hits out at one-sided reporting following his World Championship victory over Van Barneveld",
+          "url": "https://dartsnews.com/pdc/was-all-barney-barney-stephen-bunting-hits-out-at-one-sided-reporting-following-his-world-championship-victory-over-van-barneveld",
+          "publishedAt": "2026-12-30T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/stephen-bunting-6b2aed0b25889.jpg@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "World Darts Championship Preview: Gary Anderson returns to face Daryl Gurney as German hero Martin Schindler tussles with Goldfinger",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-gary-anderson-returns-to-face-daryl-gurney-as-german-hero-martin-schindler-tussles-with-goldfinger",
+          "publishedAt": "2026-12-30T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-2-6b32960e63ad0.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "“That is my own fault” – Beau Greaves refuses to make excuses after historic World Championship run ends",
           "url": "https://dartsnews.com/pdc/that-is-my-own-fault-beau-greaves-refuses-to-make-excuses-after-historic-world-championship-run-ends",
@@ -360,7 +374,7 @@
           "title": "Rob Cross ruins the script as Greaves falls, Van Gerwen crashes out and Luke Littler marches on at Alexandra Palace",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-terrific-tuesday-with-michael-van-gerwen-beau-greaves-and-luke-littler-all-in-action",
           "publishedAt": "2026-12-29T18:15:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fvangerwengreaves-6b2faa53c083a.png",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/vangerwengreaves-6b2faa53c083a.png@webp",
           "kind": "Actualité"
         },
         {
@@ -397,20 +411,6 @@
           "publishedAt": "2026-12-29T12:59:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fluke-humphries-1-6b3377624d69b.JPG",
           "kind": "Actualité"
-        },
-        {
-          "title": "Stephen Bunting successfully dodges van Barneveld test as Chisnall grinds out hard-fought result at World Darts Championship",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-stephen-bunting-looks-to-avoid-upset-result-against-five-time-world-champion-van-barneveld",
-          "publishedAt": "2026-12-29T11:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-11%2Fstephen-bunting-6af8737f99933.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Trebles for show, toes for dough: Bobby George's amputated toe sold in auction",
-          "url": "https://dartsnews.com/other/trebles-for-show-toes-for-dough-bobby-georges-amputated-toe-sold-in-auction",
-          "publishedAt": "2026-12-29T11:10:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-08/bobby-george-2-scaled-6a7d800b54fe2.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-30T00:52:23.480835Z",
+      "updatedAt": "2026-12-30T07:37:41.548293Z",
       "items": [
         {
           "title": "Greaves - Cross : un quart de finale historique en jeu au Mondial de fléchettes",
