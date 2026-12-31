@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T09:38:57.062777Z",
+  "generatedAt": "2026-12-31T17:35:14.433701Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -45,15 +45,23 @@
           "kind": "Actualité"
         }
       ],
-      "error": true
+      "error": false
     },
     {
       "id": "pdc",
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
+        {
+          "title": "2026 27 paddy power world darts championship stats update",
+          "url": "https://www.pdc.tv/news/2026/december/31/2026-27-paddy-power-world-darts-championship---stats-update/",
+          "publishedAt": null,
+          "image": null,
+          "kind": "Actualité",
+          "titleOrigin": "url"
+        },
         {
           "title": "Humphries anderson smith complete quarter final line up",
           "url": "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up/",
@@ -125,14 +133,6 @@
           "image": null,
           "kind": "Actualité",
           "titleOrigin": "url"
-        },
-        {
-          "title": "Stats update 2026 27 paddy power world darts championship",
-          "url": "https://www.pdc.tv/news/2026/december/26/stats-update-2026-27-paddy-power-world-darts-championship/",
-          "publishedAt": null,
-          "image": null,
-          "kind": "Actualité",
-          "titleOrigin": "url"
         }
       ],
       "error": false
@@ -142,8 +142,15 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
+        {
+          "title": "Hungarian Prize Money Situation - Update",
+          "url": "https://dartswdf.com/news/hungarian-prize-money-situation-update",
+          "publishedAt": "2026-12-31T14:43:24Z",
+          "image": "https://dartswdf.com/img/bce88a53-fda1-43ad-8c00-44bb83d529e0/wdf-executives-announcement.jpg?fm=jpg&q=80&fit=max&crop=709%2C398%2C0%2C0",
+          "kind": "Actualité"
+        },
         {
           "title": "WDF Promotions and DPFL announce multi-year partnership",
           "url": "https://dartswdf.com/news/wdf-promotions-and-dpfl-announce-multi-year-partnership",
@@ -164,13 +171,6 @@
           "publishedAt": "2026-12-21T12:38:07Z",
           "image": "https://dartswdf.com/img/5d5dda2a-77da-4edb-ab4d-a1f3f7ce33d7/anca-zijlstra-02.jpg?fm=jpg&q=80&fit=max&crop=2400%2C1351%2C0%2C119",
           "kind": "Actualité"
-        },
-        {
-          "title": "Slovak Classic and Masters entries open in January",
-          "url": "https://dartswdf.com/news/slovak-classic-and-masters-entries-open-in-january",
-          "publishedAt": "2026-12-13T12:13:57Z",
-          "image": "https://dartswdf.com/img/b9d38ad0-df16-4d21-b1d6-a3af8f57bdf1/whatsapp-image-2026-11-09-at-143035.jpeg?fm=jpg&q=80&fit=max&crop=1123%2C1600%2C0%2C0",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,76 +340,76 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
         {
-          "title": "\"It's not cheating\" - Alan Soutar hits back at slow-play criticism after reaching his first World Darts Championship quarter-final",
-          "url": "https://dartsnews.com/pdc/its-not-cheating-alan-soutar-hits-back-at-slow-play-criticism-after-reaching-his-first-world-darts-championship-quarter-final",
-          "publishedAt": "2026-12-31T09:23:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alan-soutar-4-6b327d78527d8.JPG@webp",
+          "title": "\"He used to be more like the lamb that would get eaten, now he's the tiger\" – Darts legend backs Martin Schindler for the Premier League",
+          "url": "https://dartsnews.com/pdc/he-used-to-be-more-like-the-lamb-that-would-get-eaten-now-hes-the-tiger-darts-legend-backs-martin-schindler-for-the-premier-league",
+          "publishedAt": "2026-12-31T17:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/part-schindler.png@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"Why didn't I celebrate? It doesn't feel good\" – Gian van Veen makes striking confession after painful World Championship exit",
-          "url": "https://dartsnews.com/pdc/why-didnt-i-celebrate-it-doesnt-feel-good-gian-van-veen-makes-striking-confession-after-painful-world-championship-exit",
-          "publishedAt": "2026-12-31T08:18:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-1-6b360d2fc4785.JPG@webp",
+          "title": "\"I need a swap\": Scottish firefighter and PDC World Darts Championship Quarter-Finalist double booked",
+          "url": "https://dartsnews.com/pdc/i-need-a-swap-scottish-firefighter-and-pdc-world-darts-championship-quarter-finalist-double-booked",
+          "publishedAt": "2026-12-31T17:26:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alan-soutar-2-6b368c8fd6b78.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"I'm going to want to bash him up, that's what sport is\": Ross Smith excited for New Year's Day showdown with Gary Anderson",
-          "url": "https://dartsnews.com/pdc/im-going-to-want-to-bash-him-up-thats-what-sport-is-ross-smith-excited-for-new-years-day-showdown-with-gary-anderson",
-          "publishedAt": "2026-12-31T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b3377623631c.JPG@webp",
+          "title": "World Darts Championship Preview - Gary Anderson set for blockbuster Ross Smith clash as big opportunity awaits for Soutar and Joyce",
+          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-gary-anderson-set-for-blockbuster-ross-smith-clash-as-big-opportunity-awaits-for-soutar-and-joyce",
+          "publishedAt": "2026-12-31T16:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-3-6b32960e632e2.JPG",
           "kind": "Actualité"
         },
         {
-          "title": "\"I'll buy him a snooker table\": Luke Humphries wants to help Andrew Gilding fulfil wish but with one caveat",
-          "url": "https://dartsnews.com/pdc/ill-buy-him-a-snooker-table-luke-humphries-wants-to-help-andrew-gilding-fulfil-wish-but-with-one-caveat",
-          "publishedAt": "2026-12-31T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-2-6b3504a72b0d9.JPG@webp",
+          "title": "PDC UK and European Q-School 2027: Format, TV Guide and Participants",
+          "url": "https://dartsnews.com/pdc/pdc-uk-and-european-q-school-2027-format-tv-guide-and-participants",
+          "publishedAt": "2026-12-31T15:37:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/mitchell-lawrie-6b13ca78d994a.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "No Q-School for Adrian Lewis in 2027",
-          "url": "https://dartsnews.com/pdc/no-q-school-for-adrian-lewis-in-2027",
-          "publishedAt": "2026-12-30T20:38:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fadrian-lewis-darts-on-your-doorstep-6abe8cda92e75.JPG",
+          "title": "“I don't know what he's going to be studying” – Ryan Joyce dismisses Alan Soutar's tactical approach",
+          "url": "https://dartsnews.com/pdc/i-dont-know-what-hes-going-to-be-studying-ryan-joyce-dismisses-alan-soutars-tactical-approach",
+          "publishedAt": "2026-12-31T14:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ryan-joyce-1-6b255c62ca8cd.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "“That’s all I’m going to say” – Luke Littler takes swipe at Martin Schindler after controversial celebration",
-          "url": "https://dartsnews.com/pdc/thats-all-im-going-to-say-luke-littler-takes-swipe-at-martin-schindler-after-controversial-celebration",
-          "publishedAt": "2026-12-30T19:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2F2026-12-30-20-39-landscape-6b355ddadf451.png",
+          "title": "“He was simply much, much, much better” – Jermaine Wattimena realistic after heavy defeat to Luke Humphries",
+          "url": "https://dartsnews.com/pdc/he-was-simply-much-much-much-better-jermaine-wattimena-realistic-after-heavy-defeat-to-luke-humphries",
+          "publishedAt": "2026-12-31T13:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/jermaine-wattimena-6b363cb854f07.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "\"Nice to see there's more than two of you\": Gary Anderson can't resist dig at reported lack of journalists at Ryan Joyce's press conference",
-          "url": "https://dartsnews.com/pdc/most-of-the-results-you-wouldnt-have-picked-them-but-its-happened-gary-anderson-warns-experts-on-writing-off-players",
-          "publishedAt": "2026-12-30T18:52:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gary-anderson-3-6b32960e632e2.JPG@webp",
+          "title": "\"False ranking\": Gerwyn Price questions credibility of PDC world rankings as £1 million World Championship prize looms",
+          "url": "https://dartsnews.com/pdc/false-ranking-gerwyn-price-questions-credibility-of-pdc-world-rankings-as-ps1-million-world-championship-prize-looms",
+          "publishedAt": "2026-12-31T12:25:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgerwyn-price-at-the-2027-pdc-world-darts-championship-6b2453f26fce4.jpg",
           "kind": "Actualité"
         },
         {
-          "title": "“It didn’t help me at all today” – Martin Schindler on his nine-darter after World Championship defeat to Gilding",
-          "url": "https://dartsnews.com/pdc/it-didnt-help-me-at-all-today-martin-schindler-on-his-nine-darter-after-world-championship-defeat-to-gilding",
-          "publishedAt": "2026-12-30T18:26:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/martin-schindler-3-6b3554a3b7650.JPG@webp",
+          "title": "\"Not one of them managed to raise their game\" — Vincent van der Voort draws a painful conclusion after historically poor Dutch World Darts Championship",
+          "url": "https://dartsnews.com/pdc/not-one-of-them-managed-to-raise-their-game-vincent-van-der-voort-draws-a-painful-conclusion-after-historically-poor-dutch-world-darts-championship",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-michael-van-gerwen-6b3638c03db9a.JPG@webp",
           "kind": "Actualité"
         },
         {
-          "title": "COLUMN - One half is a brutal gauntlet, the other a golden opportunity: The tale of two World Championships",
-          "url": "https://dartsnews.com/pdc/column-one-half-is-a-brutal-gauntlet-the-other-a-golden-opportunity-the-tale-of-two-world-championships",
-          "publishedAt": "2026-12-30T17:32:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-3-6b3377624c398.JPG@webp",
+          "title": "\"Was awake all night\" – Raymond van Barneveld struggling to come to terms with painful World Championship exit",
+          "url": "https://dartsnews.com/pdc/was-awake-all-night-raymond-van-barneveld-struggling-to-come-to-terms-with-painful-world-championship-exit",
+          "publishedAt": "2026-12-31T10:45:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-6b362deaa3507.jpg@webp",
           "kind": "Actualité"
         },
         {
-          "title": "Ryan Joyce survives extraordinary Dave Chisnall comeback as Humphries and Smith complete last eight",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-ross-smith-v-stephen-bunting-and-luke-humphries-headline-wednesday-night",
-          "publishedAt": "2026-12-30T17:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fryan-joyce-1-6b255c62ca8cd.JPG",
+          "title": "Michael van Gerwen was reportedly not allowed by the PDC to give interview after loss: \"Everyone gets worked up as soon as there’s any negativity\"",
+          "url": "https://dartsnews.com/pdc/michael-van-gerwen-was-reportedly-not-allowed-by-the-pdc-to-give-interview-after-loss-everyone-gets-worked-up-as-soon-as-theres-any-negativity",
+          "publishedAt": "2026-12-31T10:30:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b362d5d32781.jpg",
           "kind": "Actualité"
         }
       ],
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-31T09:38:57.062777Z",
+      "updatedAt": "2026-12-31T17:35:14.433701Z",
       "items": [
         {
           "title": "Littler - Cross : 17 victoires de suite au Mondial en jeu en quart",
