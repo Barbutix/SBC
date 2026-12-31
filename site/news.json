@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T17:35:14.433701Z",
+  "generatedAt": "2026-12-31T22:54:14.985555Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship stats update",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Update",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,15 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
+        {
+          "title": "German fan wins £5,000 at the World Darts Championship after hitting three consecutive bullseyes in an almost impossible challenge",
+          "url": "https://dartsnews.com/pdc/german-fan-wins-ps5000-at-the-world-darts-championship-after-hitting-three-consecutive-bullseyes-in-an-almost-impossible-challenge",
+          "publishedAt": "2026-12-31T17:59:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alexandra-palace-6b3696eca3eaa.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "\"He used to be more like the lamb that would get eaten, now he's the tiger\" – Darts legend backs Martin Schindler for the Premier League",
           "url": "https://dartsnews.com/pdc/he-used-to-be-more-like-the-lamb-that-would-get-eaten-now-hes-the-tiger-darts-legend-backs-martin-schindler-for-the-premier-league",
@@ -404,13 +411,6 @@
           "publishedAt": "2026-12-31T10:45:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/raymond-van-barneveld-6b362deaa3507.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "Michael van Gerwen was reportedly not allowed by the PDC to give interview after loss: \"Everyone gets worked up as soon as there’s any negativity\"",
-          "url": "https://dartsnews.com/pdc/michael-van-gerwen-was-reportedly-not-allowed-by-the-pdc-to-give-interview-after-loss-everyone-gets-worked-up-as-soon-as-theres-any-negativity",
-          "publishedAt": "2026-12-31T10:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fmichael-van-gerwen-3-6b362d5d32781.jpg",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-31T17:35:14.433701Z",
+      "updatedAt": "2026-12-31T22:54:14.985555Z",
       "items": [
         {
           "title": "Littler - Cross : 17 victoires de suite au Mondial en jeu en quart",
