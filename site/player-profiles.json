@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T00:09:00.771409Z",
+  "generatedAt": "2026-12-31T06:31:16.453037Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -104,7 +104,7 @@
       "country": "England",
       "age": 36,
       "rank": 24,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -195,7 +195,7 @@
       "country": "England",
       "age": 41,
       "rank": 27,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -286,7 +286,7 @@
       "country": "Scotland",
       "age": 56,
       "rank": 18,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -377,7 +377,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -468,7 +468,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -559,7 +559,7 @@
       "country": "England",
       "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -650,7 +650,7 @@
       "country": "England",
       "age": 37,
       "rank": 7,
-      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "updatedAt": "2026-12-31T06:31:16.453037Z",
       "sample": 10,
       "coverage": {
         "average": 10,
