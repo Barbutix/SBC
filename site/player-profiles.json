@@ -1,190 +1,8 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T18:44:37.051592Z",
+  "generatedAt": "2026-12-31T00:09:00.771409Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
-    {
-      "id": "sp:player:163422",
-      "name": "Martin Schindler",
-      "aliases": [
-        "Martin Schindler"
-      ],
-      "url": "https://dartsexplorer.com/en/player/martin-schindler-sp163422",
-      "country": "Germany",
-      "age": 30,
-      "rank": 12,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 10,
-        "highestCheckout": 10
-      },
-      "legMatches": 26,
-      "stats": {
-        "average": 97.19,
-        "maximums": 63,
-        "scores100plus": 202,
-        "scores140plus": 113,
-        "checkoutPercent": 39.8,
-        "highestCheckout": 170,
-        "bestAverage": 100.2,
-        "wins": 18,
-        "played": 30,
-        "winRate": 60.0,
-        "legsWon": 167,
-        "legsLost": 147
-      },
-      "trend": [
-        {
-          "average": 100.2,
-          "result": "W"
-        },
-        {
-          "average": 96.72,
-          "result": "W"
-        },
-        {
-          "average": 92.72,
-          "result": "W"
-        },
-        {
-          "average": 100.07,
-          "result": "W"
-        },
-        {
-          "average": 97.43,
-          "result": "W"
-        },
-        {
-          "average": 100.11,
-          "result": "W"
-        },
-        {
-          "average": 95.98,
-          "result": "W"
-        },
-        {
-          "average": 94.88,
-          "result": "W"
-        },
-        {
-          "average": 98.98,
-          "result": "W"
-        },
-        {
-          "average": 94.82,
-          "result": "L"
-        }
-      ],
-      "form": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "stale": false
-    },
-    {
-      "id": "sp:player:186078",
-      "name": "Jermaine Wattimena",
-      "aliases": [
-        "Jermaine Wattimena"
-      ],
-      "url": "https://dartsexplorer.com/en/player/jermaine-wattimena-sp186078",
-      "country": "Netherlands",
-      "age": 38,
-      "rank": 20,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 9,
-        "highestCheckout": 10
-      },
-      "legMatches": 25,
-      "stats": {
-        "average": 94.93,
-        "maximums": 39,
-        "scores100plus": 156,
-        "scores140plus": 76,
-        "checkoutPercent": 44.89,
-        "highestCheckout": 147,
-        "bestAverage": 101.7,
-        "wins": 16,
-        "played": 30,
-        "winRate": 53.33,
-        "legsWon": 126,
-        "legsLost": 144
-      },
-      "trend": [
-        {
-          "average": 96.86,
-          "result": "L"
-        },
-        {
-          "average": 87.8,
-          "result": "W"
-        },
-        {
-          "average": 97.45,
-          "result": "W"
-        },
-        {
-          "average": 101.7,
-          "result": "W"
-        },
-        {
-          "average": 98.69,
-          "result": "L"
-        },
-        {
-          "average": 94.13,
-          "result": "W"
-        },
-        {
-          "average": 97.62,
-          "result": "L"
-        },
-        {
-          "average": 91.94,
-          "result": "W"
-        },
-        {
-          "average": 89.56,
-          "result": "W"
-        },
-        {
-          "average": 93.58,
-          "result": "W"
-        }
-      ],
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W",
-        "L",
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "stale": false
-    },
     {
       "id": "sp:player:212578",
       "name": "Alan Soutar",
@@ -195,7 +13,7 @@
       "country": "Scotland",
       "age": 48,
       "rank": 56,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -277,16 +95,16 @@
       "stale": false
     },
     {
-      "id": "sp:player:222544",
-      "name": "Ryan Joyce",
+      "id": "sp:player:215609",
+      "name": "Rob Cross",
       "aliases": [
-        "Ryan Joyce"
+        "Rob Cross"
       ],
-      "url": "https://dartsexplorer.com/en/player/ryan-joyce-sp222544",
+      "url": "https://dartsexplorer.com/en/player/rob-cross-sp215609",
       "country": "England",
-      "age": 41,
-      "rank": 27,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "age": 36,
+      "rank": 24,
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -296,26 +114,113 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 24,
+      "legMatches": 25,
       "stats": {
-        "average": 88.0,
-        "maximums": 15,
-        "scores100plus": 169,
+        "average": 97.81,
+        "maximums": 39,
+        "scores100plus": 143,
         "scores140plus": 79,
-        "checkoutPercent": 45.6,
+        "checkoutPercent": 44.8,
+        "highestCheckout": 170,
+        "bestAverage": 114.32,
+        "wins": 15,
+        "played": 30,
+        "winRate": 50.0,
+        "legsWon": 123,
+        "legsLost": 131
+      },
+      "trend": [
+        {
+          "average": 90.9,
+          "result": "L"
+        },
+        {
+          "average": 95.79,
+          "result": "L"
+        },
+        {
+          "average": 114.32,
+          "result": "W"
+        },
+        {
+          "average": 92.81,
+          "result": "W"
+        },
+        {
+          "average": 96.05,
+          "result": "L"
+        },
+        {
+          "average": 87.09,
+          "result": "L"
+        },
+        {
+          "average": 97.11,
+          "result": "W"
+        },
+        {
+          "average": 98.36,
+          "result": "W"
+        },
+        {
+          "average": 102.18,
+          "result": "W"
+        },
+        {
+          "average": 103.48,
+          "result": "W"
+        }
+      ],
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "stale": false
+    },
+    {
+      "id": "sp:player:222544",
+      "name": "Ryan Joyce",
+      "aliases": [
+        "Ryan Joyce"
+      ],
+      "url": "https://dartsexplorer.com/en/player/ryan-joyce-sp222544",
+      "country": "England",
+      "age": 41,
+      "rank": 27,
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
+      "sample": 10,
+      "coverage": {
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
+      },
+      "legMatches": 23,
+      "stats": {
+        "average": 88.84,
+        "maximums": 20,
+        "scores100plus": 191,
+        "scores140plus": 91,
+        "checkoutPercent": 44.0,
         "highestCheckout": 161,
         "bestAverage": 95.94,
         "wins": 19,
         "played": 30,
         "winRate": 63.33,
-        "legsWon": 116,
-        "legsLost": 116
+        "legsWon": 110,
+        "legsLost": 111
       },
       "trend": [
-        {
-          "average": 86.26,
-          "result": "L"
-        },
         {
           "average": 85.21,
           "result": "W"
@@ -351,19 +256,23 @@
         {
           "average": 92.29,
           "result": "W"
+        },
+        {
+          "average": 94.66,
+          "result": "W"
         }
       ],
       "form": [
         "W",
         "W",
         "W",
+        "W",
         "L",
         "L",
         "W",
         "L",
         "W",
-        "W",
-        "L"
+        "W"
       ],
       "stale": false
     },
@@ -377,7 +286,7 @@
       "country": "Scotland",
       "age": 56,
       "rank": 18,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -468,7 +377,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -478,26 +387,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 22,
+      "legMatches": 21,
       "stats": {
-        "average": 99.39,
-        "maximums": 36,
-        "scores100plus": 135,
+        "average": 100.23,
+        "maximums": 40,
+        "scores100plus": 147,
         "scores140plus": 95,
-        "checkoutPercent": 40.7,
-        "highestCheckout": 121,
+        "checkoutPercent": 43.8,
+        "highestCheckout": 167,
         "bestAverage": 106.48,
-        "wins": 25,
+        "wins": 26,
         "played": 30,
-        "winRate": 83.33,
-        "legsWon": 141,
-        "legsLost": 99
+        "winRate": 86.67,
+        "legsWon": 132,
+        "legsLost": 89
       },
       "trend": [
-        {
-          "average": 92.43,
-          "result": "L"
-        },
         {
           "average": 105.7,
           "result": "W"
@@ -533,187 +438,100 @@
         {
           "average": 102.32,
           "result": "W"
+        },
+        {
+          "average": 100.88,
+          "result": "W"
         }
       ],
       "form": [
         "W",
         "W",
         "W",
-        "L",
-        "W",
         "W",
         "L",
         "W",
         "W",
-        "L"
-      ],
-      "stale": false
-    },
-    {
-      "id": "sp:player:456913",
-      "name": "Cam Crabtree",
-      "aliases": [
-        "Cam Crabtree"
-      ],
-      "url": "https://dartsexplorer.com/en/player/cam-crabtree-sp456913",
-      "country": "England",
-      "age": 23,
-      "rank": 67,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 9,
-        "highestCheckout": 10
-      },
-      "legMatches": 25,
-      "stats": {
-        "average": 90.23,
-        "maximums": 34,
-        "scores100plus": 140,
-        "scores140plus": 79,
-        "checkoutPercent": 33.11,
-        "highestCheckout": 151,
-        "bestAverage": 96.92,
-        "wins": 12,
-        "played": 30,
-        "winRate": 40.0,
-        "legsWon": 91,
-        "legsLost": 119
-      },
-      "trend": [
-        {
-          "average": 90.29,
-          "result": "W"
-        },
-        {
-          "average": 83.86,
-          "result": "L"
-        },
-        {
-          "average": 87.29,
-          "result": "L"
-        },
-        {
-          "average": 96.5,
-          "result": "L"
-        },
-        {
-          "average": 87.32,
-          "result": "L"
-        },
-        {
-          "average": 88.51,
-          "result": "W"
-        },
-        {
-          "average": 86.8,
-          "result": "W"
-        },
-        {
-          "average": 91.23,
-          "result": "W"
-        },
-        {
-          "average": 93.58,
-          "result": "W"
-        },
-        {
-          "average": 96.92,
-          "result": "L"
-        }
-      ],
-      "form": [
         "L",
         "W",
-        "W",
-        "W",
-        "W",
-        "L",
-        "L",
-        "L",
-        "L",
         "W"
       ],
       "stale": false
     },
     {
-      "id": "sp:player:46125",
-      "name": "Dave Chisnall",
+      "id": "sp:player:412122",
+      "name": "Luke Littler",
       "aliases": [
-        "Dave Chisnall"
+        "Luke Littler"
       ],
-      "url": "https://dartsexplorer.com/en/player/dave-chisnall-sp46125",
+      "url": "https://dartsexplorer.com/en/player/luke-littler-sp412122",
       "country": "England",
-      "age": 46,
-      "rank": 33,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "age": 19,
+      "rank": 1,
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
         "maximums": 10,
         "scores100plus": 10,
         "scores140plus": 10,
-        "checkoutPercent": 9,
+        "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 26,
+      "legMatches": 25,
       "stats": {
-        "average": 89.79,
-        "maximums": 30,
-        "scores100plus": 136,
-        "scores140plus": 71,
-        "checkoutPercent": 38.89,
-        "highestCheckout": 130,
-        "bestAverage": 95.5,
-        "wins": 16,
+        "average": 103.81,
+        "maximums": 75,
+        "scores100plus": 164,
+        "scores140plus": 97,
+        "checkoutPercent": 39.6,
+        "highestCheckout": 154,
+        "bestAverage": 114.47,
+        "wins": 23,
         "played": 30,
-        "winRate": 53.33,
-        "legsWon": 126,
-        "legsLost": 130
+        "winRate": 76.67,
+        "legsWon": 178,
+        "legsLost": 123
       },
       "trend": [
         {
-          "average": 86.69,
-          "result": "L"
-        },
-        {
-          "average": 90.83,
+          "average": 105.05,
           "result": "W"
         },
         {
-          "average": 95.5,
-          "result": "L"
-        },
-        {
-          "average": 87.9,
-          "result": "L"
-        },
-        {
-          "average": 85.17,
+          "average": 114.47,
           "result": "W"
         },
         {
-          "average": 87,
+          "average": 99.08,
           "result": "L"
         },
         {
-          "average": 87.99,
+          "average": 109.97,
+          "result": "W"
+        },
+        {
+          "average": 104.36,
           "result": "L"
         },
         {
-          "average": 88.32,
+          "average": 101.38,
+          "result": "L"
+        },
+        {
+          "average": 102.1,
           "result": "W"
         },
         {
-          "average": 94.96,
+          "average": 96.09,
           "result": "W"
         },
         {
-          "average": 93.52,
+          "average": 102.13,
+          "result": "W"
+        },
+        {
+          "average": 103.46,
           "result": "W"
         }
       ],
@@ -721,13 +539,13 @@
         "W",
         "W",
         "W",
-        "L",
-        "L",
         "W",
         "L",
         "L",
         "W",
-        "L"
+        "L",
+        "W",
+        "W"
       ],
       "stale": false
     },
@@ -741,7 +559,7 @@
       "country": "England",
       "age": 56,
       "rank": 28,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -832,7 +650,7 @@
       "country": "England",
       "age": 37,
       "rank": 7,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
+      "updatedAt": "2026-12-31T00:09:00.771409Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -842,26 +660,22 @@
         "checkoutPercent": 10,
         "highestCheckout": 10
       },
-      "legMatches": 25,
+      "legMatches": 24,
       "stats": {
-        "average": 96.14,
-        "maximums": 62,
-        "scores100plus": 161,
-        "scores140plus": 94,
-        "checkoutPercent": 38.9,
-        "highestCheckout": 145,
+        "average": 96.02,
+        "maximums": 67,
+        "scores100plus": 160,
+        "scores140plus": 93,
+        "checkoutPercent": 39.3,
+        "highestCheckout": 170,
         "bestAverage": 107,
         "wins": 23,
         "played": 30,
         "winRate": 76.67,
-        "legsWon": 173,
-        "legsLost": 129
+        "legsWon": 167,
+        "legsLost": 128
       },
       "trend": [
-        {
-          "average": 96.19,
-          "result": "W"
-        },
         {
           "average": 107,
           "result": "W"
@@ -897,96 +711,9 @@
         {
           "average": 102.92,
           "result": "W"
-        }
-      ],
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W",
-        "L",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "stale": false
-    },
-    {
-      "id": "sp:player:70916",
-      "name": "Stephen Bunting",
-      "aliases": [
-        "Stephen Bunting"
-      ],
-      "url": "https://dartsexplorer.com/en/player/stephen-bunting-sp70916",
-      "country": "England",
-      "age": 41,
-      "rank": 10,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 10,
-        "highestCheckout": 10
-      },
-      "legMatches": 25,
-      "stats": {
-        "average": 96.81,
-        "maximums": 54,
-        "scores100plus": 150,
-        "scores140plus": 86,
-        "checkoutPercent": 39.1,
-        "highestCheckout": 148,
-        "bestAverage": 104.71,
-        "wins": 18,
-        "played": 30,
-        "winRate": 60.0,
-        "legsWon": 137,
-        "legsLost": 123
-      },
-      "trend": [
-        {
-          "average": 99.66,
-          "result": "L"
         },
         {
-          "average": 100.71,
-          "result": "W"
-        },
-        {
-          "average": 101.74,
-          "result": "L"
-        },
-        {
-          "average": 86.38,
-          "result": "W"
-        },
-        {
-          "average": 104.71,
-          "result": "W"
-        },
-        {
-          "average": 99.88,
-          "result": "W"
-        },
-        {
-          "average": 97.27,
-          "result": "L"
-        },
-        {
-          "average": 86.2,
-          "result": "W"
-        },
-        {
-          "average": 93.19,
-          "result": "W"
-        },
-        {
-          "average": 98.32,
+          "average": 95.08,
           "result": "W"
         }
       ],
@@ -994,103 +721,12 @@
         "W",
         "W",
         "W",
-        "L",
-        "W",
-        "W",
         "W",
         "L",
-        "W",
-        "L"
-      ],
-      "stale": false
-    },
-    {
-      "id": "sp:player:85671",
-      "name": "Daryl Gurney",
-      "aliases": [
-        "Daryl Gurney"
-      ],
-      "url": "https://dartsexplorer.com/en/player/daryl-gurney-sp85671",
-      "country": "Northern Ireland",
-      "age": 40,
-      "rank": 31,
-      "updatedAt": "2026-12-30T18:44:37.051592Z",
-      "sample": 10,
-      "coverage": {
-        "average": 10,
-        "maximums": 10,
-        "scores100plus": 10,
-        "scores140plus": 10,
-        "checkoutPercent": 7,
-        "highestCheckout": 10
-      },
-      "legMatches": 26,
-      "stats": {
-        "average": 89.97,
-        "maximums": 15,
-        "scores100plus": 204,
-        "scores140plus": 82,
-        "checkoutPercent": 50.29,
-        "highestCheckout": 170,
-        "bestAverage": 100.05,
-        "wins": 12,
-        "played": 30,
-        "winRate": 40.0,
-        "legsWon": 116,
-        "legsLost": 140
-      },
-      "trend": [
-        {
-          "average": 100.05,
-          "result": "W"
-        },
-        {
-          "average": 85.52,
-          "result": "L"
-        },
-        {
-          "average": 85.03,
-          "result": "L"
-        },
-        {
-          "average": 85.26,
-          "result": "W"
-        },
-        {
-          "average": 85.7,
-          "result": "W"
-        },
-        {
-          "average": 83.01,
-          "result": "L"
-        },
-        {
-          "average": 88.41,
-          "result": "W"
-        },
-        {
-          "average": 96.4,
-          "result": "W"
-        },
-        {
-          "average": 96.36,
-          "result": "W"
-        },
-        {
-          "average": 93.98,
-          "result": "L"
-        }
-      ],
-      "form": [
-        "L",
-        "W",
-        "W",
         "W",
         "L",
         "W",
         "W",
-        "L",
-        "L",
         "W"
       ],
       "stale": false
