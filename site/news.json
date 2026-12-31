@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T02:00:02.432177Z",
+  "generatedAt": "2026-12-31T09:38:57.062777Z",
   "sources": [
     {
       "id": "ffd",
@@ -45,18 +45,18 @@
           "kind": "Actualité"
         }
       ],
-      "error": false
+      "error": true
     },
     {
       "id": "pdc",
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship day 17 latest",
-          "url": "https://www.pdc.tv/news/2026/december/30/2026-27-paddy-power-world-darts-championship---day-17-latest/",
+          "title": "Humphries anderson smith complete quarter final line up",
+          "url": "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
         {
           "title": "WDF Promotions and DPFL announce multi-year partnership",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,11 +340,39 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
         {
-          "title": "Huge setback for Adrian Lewis as two-time world champion confirms absence from 2027 Q-School",
-          "url": "https://dartsnews.com/pdc/huge-setback-for-adrian-lewis-as-two-time-world-champion-confirms-absence-from-2027-q-school",
+          "title": "\"It's not cheating\" - Alan Soutar hits back at slow-play criticism after reaching his first World Darts Championship quarter-final",
+          "url": "https://dartsnews.com/pdc/its-not-cheating-alan-soutar-hits-back-at-slow-play-criticism-after-reaching-his-first-world-darts-championship-quarter-final",
+          "publishedAt": "2026-12-31T09:23:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alan-soutar-4-6b327d78527d8.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"Why didn't I celebrate? It doesn't feel good\" – Gian van Veen makes striking confession after painful World Championship exit",
+          "url": "https://dartsnews.com/pdc/why-didnt-i-celebrate-it-doesnt-feel-good-gian-van-veen-makes-striking-confession-after-painful-world-championship-exit",
+          "publishedAt": "2026-12-31T08:18:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/gian-van-veen-1-6b360d2fc4785.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I'm going to want to bash him up, that's what sport is\": Ross Smith excited for New Year's Day showdown with Gary Anderson",
+          "url": "https://dartsnews.com/pdc/im-going-to-want-to-bash-him-up-thats-what-sport-is-ross-smith-excited-for-new-years-day-showdown-with-gary-anderson",
+          "publishedAt": "2026-12-31T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-1-6b3377623631c.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "\"I'll buy him a snooker table\": Luke Humphries wants to help Andrew Gilding fulfil wish but with one caveat",
+          "url": "https://dartsnews.com/pdc/ill-buy-him-a-snooker-table-luke-humphries-wants-to-help-andrew-gilding-fulfil-wish-but-with-one-caveat",
+          "publishedAt": "2026-12-31T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-humphries-2-6b3504a72b0d9.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "No Q-School for Adrian Lewis in 2027",
+          "url": "https://dartsnews.com/pdc/no-q-school-for-adrian-lewis-in-2027",
           "publishedAt": "2026-12-30T20:38:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fadrian-lewis-darts-on-your-doorstep-6abe8cda92e75.JPG",
           "kind": "Actualité"
@@ -383,34 +411,6 @@
           "publishedAt": "2026-12-30T17:30:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fryan-joyce-1-6b255c62ca8cd.JPG",
           "kind": "Actualité"
-        },
-        {
-          "title": "“What is he going to try and do?” — Michael van Gerwen faces career crossroads as John Part questions his strategy",
-          "url": "https://dartsnews.com/pdc/what-is-he-going-to-try-and-do-michael-van-gerwen-faces-career-crossroads-as-john-part-questions-his-strategy",
-          "publishedAt": "2026-12-30T16:51:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-2-6b3534bec9e2a.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"Maybe I was the shy kid, but I’m not anymore\" – Wattimena flies Dutch flag all alone but finds confidence where self-doubt reigned",
-          "url": "https://dartsnews.com/pdc/maybe-i-was-the-shy-kid-but-im-not-anymore-wattimena-flies-dutch-flag-all-alone-but-finds-confidence-where-self-doubt-reigned",
-          "publishedAt": "2026-12-30T14:35:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/jermaine-wattimena-6b3514f425ac2.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Championship sensation Alan Soutar is retiring from the fire service in a year’s time, but won’t be becoming a full-time darts player",
-          "url": "https://dartsnews.com/pdc/world-championship-sensation-alan-soutar-is-retiring-from-the-fire-service-in-a-years-time-but-wont-be-becoming-a-full-time-darts-player",
-          "publishedAt": "2026-12-30T13:59:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-11/alan-soutar-with-his-head-in-his-hands-at-the-2026-grand-slam-of-darts-6afb5d69455d1.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship preview: Ross Smith set for Bunting duel as Luke Humphries returns once more",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-ross-smith-set-for-bunting-duel-as-luke-humphries-returns-once-more",
-          "publishedAt": "2026-12-30T13:31:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/smith-bunting-humphries.png@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,22 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-31T02:00:02.432177Z",
+      "updatedAt": "2026-12-31T09:38:57.062777Z",
       "items": [
+        {
+          "title": "Littler - Cross : 17 victoires de suite au Mondial en jeu en quart",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/littler-cross-quart-de-finale-mondial-flechettes-31-12-2026",
+          "publishedAt": "2026-12-31T09:00:39Z",
+          "image": "https://www.darts-nerd.com/storage/1919/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "Anderson et Humphries en quart : les résultats du 30 décembre au Mondial de fléchettes",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/anderson-humphries-quart-resultats-mondial-flechettes-31-12-2026",
+          "publishedAt": "2026-12-31T07:30:59Z",
+          "image": "https://www.darts-nerd.com/storage/1917/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Van Gerwen va sortir du top 16 mondial après sa défaite contre Joyce",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/van-gerwen-sort-top-16-mondial-classement-pdc-30-12-2026",
@@ -476,20 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/hood-anderson-revanche-mondial-flechettes-27-12-2026",
           "publishedAt": "2026-12-27T16:00:36Z",
           "image": "https://www.darts-nerd.com/storage/1901/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Self - Gilding : à 17 ans, Archie Self vise les huitièmes du Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/self-gilding-archie-self-mondial-flechettes-27-12-2026",
-          "publishedAt": "2026-12-27T09:01:50Z",
-          "image": "https://www.darts-nerd.com/storage/1899/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Littler - Williams : aucun set perdu avant leur duel au Mondial de fléchettes",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/littler-williams-mondial-flechettes-aucun-set-perdu-26-12-2026",
-          "publishedAt": "2026-12-26T16:00:40Z",
-          "image": "https://www.darts-nerd.com/storage/1897/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
