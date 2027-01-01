@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T22:54:14.985555Z",
+  "generatedAt": "2027-01-01T03:52:42.940696Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship stats update",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "Hungarian Prize Money Situation - Update",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,7 +340,7 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "German fan wins £5,000 at the World Darts Championship after hitting three consecutive bullseyes in an almost impossible challenge",
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2026-12-31T22:54:14.985555Z",
+      "updatedAt": "2027-01-01T03:52:42.940696Z",
       "items": [
         {
           "title": "Littler - Cross : 17 victoires de suite au Mondial en jeu en quart",
