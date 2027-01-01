@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T12:13:11.179969Z",
+  "generatedAt": "2027-01-01T20:10:47.471610Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
         {
           "title": "2026 27 paddy power world darts championship quarter finals latest",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
         {
           "title": "WDF Rule Change - PDC Tour Card Holders",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,64 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
+        {
+          "title": "Noa-Lynn van Leuven admitted to hospital psychiatric unit: “Life looks a little different right now”",
+          "url": "https://dartsnews.com/pdc/noa-lynn-van-leuven-admitted-to-hospital-psychiatric-unit-life-looks-a-little-different-right-now",
+          "publishedAt": "2027-01-01T19:33:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Fnoa-lynn-van-leuven-2-6b37fdff6d7d7.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "LIVE World Darts Championship - Luke Littler and Luke Humphries seek semi-final showdown as Cross and Gilding eye huge upsets",
+          "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-luke-humphries-seek-semi-final-showdown-as-cross-and-gilding-eye-huge-upsets",
+          "publishedAt": "2027-01-01T18:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-07%2Fluke-littler-luke-humphries-6a6b2d89da995.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“My missus is going to whack me” – Ross Smith makes hilarious admission after beating Gary Anderson",
+          "url": "https://dartsnews.com/pdc/my-missus-is-going-to-whack-me-ross-smith-makes-hilarious-admission-after-beating-gary-anderson",
+          "publishedAt": "2027-01-01T17:40:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Fross-smith-4-6b37d92e9584c.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“He's been my rock” – Rob Cross details heartbreaking personal struggles behind World Championship campaign",
+          "url": "https://dartsnews.com/pdc/hes-been-my-rock-rob-cross-details-heartbreaking-personal-struggles-behind-world-championship-campaign",
+          "publishedAt": "2027-01-01T16:36:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/rob-cross-2-6b2963472aec8.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "PDC calendar January 2027: World Darts Championship concludes, Tour Card battle and first major of the new season",
+          "url": "https://dartsnews.com/pdc/pdc-calendar-january-2027-world-darts-championship-concludes-tour-card-battle-and-first-major-of-the-new-season",
+          "publishedAt": "2027-01-01T15:24:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Fluke-littler-6b37c3c35cb97.jpg",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“If I was to hit one here I’d go crazy” – Luke Littler is still missing two things from his impressive honours list",
+          "url": "https://dartsnews.com/pdc/if-i-was-to-hit-one-here-id-go-crazy-luke-littler-is-still-missing-two-things-from-his-impressive-honours-list",
+          "publishedAt": "2027-01-01T14:35:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/luke-littler-3-6b37b8390678f.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "A third title and goodbye? Max Hopp dreams of extraordinary World Championship farewell for Gary Anderson",
+          "url": "https://dartsnews.com/pdc/a-third-title-and-goodbye-max-hopp-dreams-of-extraordinary-world-championship-farewell-for-gary-anderson",
+          "publishedAt": "2027-01-01T13:23:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/hopp-anderson.png@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“2027 can F off already” – Awful start to the year for Michael Smith as he mourns the passing of his dog Nala",
+          "url": "https://dartsnews.com/pdc/2027-can-f-off-already-awful-start-to-the-year-for-michael-smith-as-he-mourns-the-passing-of-his-dog-nala",
+          "publishedAt": "2027-01-01T13:10:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/michael-smith-6b37a4640f332.jpg@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "“A role model for everyone” – Cam Crabtree pays touching tribute to Alan Soutar despite painful World Championship defeat",
           "url": "https://dartsnews.com/pdc/a-role-model-for-everyone-cam-crabtree-pays-touching-tribute-to-alan-soutar-despite-painful-world-championship-defeat",
@@ -350,66 +406,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship – First semi-final places up for grabs as Smith-Anderson headlines",
+          "title": "Gary Anderson's World Championship dream shattered by Ross Smith as Ryan Joyce also breaks new ground",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-first-semi-final-places-up-for-grabs-as-smith-anderson-headlines",
           "publishedAt": "2027-01-01T11:32:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Fgary-anderson-3-6b1f23c696b59.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "WDF drops major ban on PDC Tour Card holders in landmark decision that could reshape professional darts",
-          "url": "https://dartsnews.com/wdf/wdf-drops-major-ban-on-pdc-tour-card-holders-in-landmark-decision-that-could-reshape-professional-darts",
-          "publishedAt": "2027-01-01T11:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-12%2Ffranko-giuliani-6b15bdbf7d73c.JPG",
-          "kind": "Actualité"
-        },
-        {
-          "title": "The standout statistics from the World Darts Championship: Luke Littler leading Ballon d'Art race, Gary Anderson the king of the doubles",
-          "url": "https://dartsnews.com/pdc/the-standout-statistics-from-the-world-darts-championship-luke-littler-leading-ballon-dart-race-gary-anderson-the-king-of-the-doubles",
-          "publishedAt": "2027-01-01T10:04:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/luke-littler-3-6b32239cb603d.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“Do you want to burn out a rising talent now\" - PDC warned against Beau Greaves Premier League Darts selection",
-          "url": "https://dartsnews.com/pdc/do-you-want-to-burn-out-a-rising-talent-now-pdc-warned-against-beau-greaves-premier-league-darts-selection",
-          "publishedAt": "2027-01-01T09:08:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/beau-greaves-1-6b33848bed232.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "WDF issues new update on prize money dispute: Hungarian darts federation finally begins making payments",
-          "url": "https://dartsnews.com/wdf/wdf-issues-new-update-on-prize-money-dispute-hungarian-darts-federation-finally-begins-making-payments",
-          "publishedAt": "2027-01-01T07:44:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/lakeside-stage-6b3750e55f5d7.JPG@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "\"He doesn't feel as untouchable\" - Luke Littler faces resurgent Rob Cross as Ross Smith is backed to topple Gary Anderson at Ally Pally",
-          "url": "https://dartsnews.com/pdc/he-doesnt-feel-as-untouchable-luke-littler-faces-resurgent-rob-cross-as-ross-smith-is-backed-to-topple-gary-anderson-at-ally-pally",
-          "publishedAt": "2027-01-01T07:30:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/luke-littler-at-the-2027-pdc-world-darts-championship-6b36e117314e6.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Nightmare World Championship exposes the Netherlands’ painful dependence on Michael van Gerwen: “That period is basically over now\"",
-          "url": "https://dartsnews.com/pdc/nightmare-world-championship-exposes-the-netherlands-painful-dependence-on-michael-van-gerwen-that-period-is-basically-over-now",
-          "publishedAt": "2027-01-01T07:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/michael-van-gerwen-2-6b368c711da3f.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "World Darts Championship Preview - Could we get Luke Littler v Luke Humphries again or will Gilding and Cross spoil the party?",
-          "url": "https://dartsnews.com/pdc/world-darts-championship-preview-could-we-get-luke-littler-v-luke-humphries-again-or-will-gilding-and-cross-spoil-the-party",
-          "publishedAt": "2027-01-01T05:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-10%2Fluke-humphries-luke-littler-6ad9c13ce9f5f.jpg",
-          "kind": "Actualité"
-        },
-        {
-          "title": "German fan wins £5,000 at the World Darts Championship after hitting three consecutive bullseyes in an almost impossible challenge",
-          "url": "https://dartsnews.com/pdc/german-fan-wins-ps5000-at-the-world-darts-championship-after-hitting-three-consecutive-bullseyes-in-an-almost-impossible-challenge",
-          "publishedAt": "2026-12-31T17:59:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/alexandra-palace-6b3696eca3eaa.JPG@webp",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-2-6b2a560577309.JPG@webp",
           "kind": "Actualité"
         }
       ],
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2027-01-01T12:13:11.179969Z",
+      "updatedAt": "2027-01-01T20:10:47.471610Z",
       "items": [
+        {
+          "title": "Ross Smith - Ryan Joyce : une place en finale du Mondial en jeu",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/ross-smith-ryan-joyce-demi-finale-mondial-flechettes-01-01-2027",
+          "publishedAt": "2027-01-01T16:01:56Z",
+          "image": "https://www.darts-nerd.com/storage/1923/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Anderson - Ross Smith : la revanche du 8-2 en quart du Mondial",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/anderson-ross-smith-quart-de-finale-mondial-flechettes-01-01-2027",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/humphries-edhouse-mondial-flechettes-28-12-2026",
           "publishedAt": "2026-12-28T09:02:44Z",
           "image": "https://www.darts-nerd.com/storage/1905/conversions/cover-fr-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Greaves en huitièmes, Schindler réussit un nine-darter : les résultats du 27 décembre",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/greaves-huitiemes-schindler-nine-darter-mondial-flechettes-28-12-2026",
-          "publishedAt": "2026-12-28T07:30:58Z",
-          "image": "https://www.darts-nerd.com/storage/1903/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
