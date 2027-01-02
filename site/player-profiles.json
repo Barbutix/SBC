@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T06:30:21.298777Z",
+  "generatedAt": "2027-01-02T14:05:52.863602Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -13,7 +13,7 @@
       "country": "England",
       "age": 41,
       "rank": 27,
-      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "updatedAt": "2027-01-02T14:05:52.863602Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -104,7 +104,7 @@
       "country": "England",
       "age": 31,
       "rank": 4,
-      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "updatedAt": "2027-01-02T14:05:52.863602Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -195,7 +195,7 @@
       "country": "England",
       "age": 19,
       "rank": 1,
-      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "updatedAt": "2027-01-02T14:05:52.863602Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -286,7 +286,7 @@
       "country": "England",
       "age": 37,
       "rank": 7,
-      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "updatedAt": "2027-01-02T14:05:52.863602Z",
       "sample": 10,
       "coverage": {
         "average": 10,
