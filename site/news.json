@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T20:10:47.471610Z",
+  "generatedAt": "2027-01-02T01:22:21.248480Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,11 +52,11 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
-          "title": "2026 27 paddy power world darts championship quarter finals latest",
-          "url": "https://www.pdc.tv/news/2027/january/01/2026-27-paddy-power-world-darts-championship---quarter-finals-latest/",
+          "title": "Littler and humphries set up mouthwatering semi final showdown",
+          "url": "https://www.pdc.tv/news/2027/january/01/littler-and-humphries-set-up-mouthwatering-semi-final-showdown/",
           "publishedAt": null,
           "image": null,
           "kind": "Actualité",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
           "title": "WDF Rule Change - PDC Tour Card Holders",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
+        {
+          "title": "“Apparently the nice gentleman likes to take notes” – Gabriel Clemens responds to a grade of 5 for his World Darts Championship",
+          "url": "https://dartsnews.com/pdc/apparently-the-nice-gentleman-likes-to-take-notes-gabriel-clemens-responds-to-a-grade-of-5-for-his-world-darts-championship",
+          "publishedAt": "2027-01-01T23:19:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/gabriel-clemens-2-6b38331df117f.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“He knows I’m a tough player to beat” – Luke Humphries unfazed by Littler's frightening form ahead of World Championship semi-final",
+          "url": "https://dartsnews.com/pdc/he-knows-im-a-tough-player-to-beat-luke-humphries-unfazed-by-littlers-frightening-form-ahead-of-world-championship-semi-final",
+          "publishedAt": "2027-01-01T22:52:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Fluke-humphries-4-6b381b3677a45.JPG",
+          "kind": "Actualité"
+        },
         {
           "title": "Noa-Lynn van Leuven admitted to hospital psychiatric unit: “Life looks a little different right now”",
           "url": "https://dartsnews.com/pdc/noa-lynn-van-leuven-admitted-to-hospital-psychiatric-unit-life-looks-a-little-different-right-now",
@@ -350,10 +364,10 @@
           "kind": "Actualité"
         },
         {
-          "title": "LIVE World Darts Championship - Luke Littler and Luke Humphries seek semi-final showdown as Cross and Gilding eye huge upsets",
+          "title": "Luke Littler averages 106 to give Cross more nightmares at the World Championship to set up tantalising Humphries semi-final contest",
           "url": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-luke-humphries-seek-semi-final-showdown-as-cross-and-gilding-eye-huge-upsets",
           "publishedAt": "2027-01-01T18:00:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2026-07%2Fluke-littler-luke-humphries-6a6b2d89da995.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Frob-cross-luke-littler-6b381b367248c.JPG",
           "kind": "Actualité"
         },
         {
@@ -374,7 +388,7 @@
           "title": "PDC calendar January 2027: World Darts Championship concludes, Tour Card battle and first major of the new season",
           "url": "https://dartsnews.com/pdc/pdc-calendar-january-2027-world-darts-championship-concludes-tour-card-battle-and-first-major-of-the-new-season",
           "publishedAt": "2027-01-01T15:24:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fdartsnews.com%2Fimages%2F2027-01%2Fluke-littler-6b37c3c35cb97.jpg",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/luke-littler-6b37c3c35cb97.jpg@webp",
           "kind": "Actualité"
         },
         {
@@ -397,20 +411,6 @@
           "publishedAt": "2027-01-01T13:10:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/michael-smith-6b37a4640f332.jpg@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "“A role model for everyone” – Cam Crabtree pays touching tribute to Alan Soutar despite painful World Championship defeat",
-          "url": "https://dartsnews.com/pdc/a-role-model-for-everyone-cam-crabtree-pays-touching-tribute-to-alan-soutar-despite-painful-world-championship-defeat",
-          "publishedAt": "2027-01-01T11:43:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/cam-crabtree-1-6b3790224f024.jpg@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Gary Anderson's World Championship dream shattered by Ross Smith as Ryan Joyce also breaks new ground",
-          "url": "https://dartsnews.com/pdc/live-world-darts-championship-first-semi-final-places-up-for-grabs-as-smith-anderson-headlines",
-          "publishedAt": "2027-01-01T11:32:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2026-12/ross-smith-2-6b2a560577309.JPG@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,7 +420,7 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2027-01-01T20:10:47.471610Z",
+      "updatedAt": "2027-01-02T01:22:21.248480Z",
       "items": [
         {
           "title": "Ross Smith - Ryan Joyce : une place en finale du Mondial en jeu",
