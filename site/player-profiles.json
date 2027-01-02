@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T23:51:33.585550Z",
+  "generatedAt": "2027-01-02T06:30:21.298777Z",
   "source": "https://dartsexplorer.com/en/",
   "players": [
     {
@@ -11,9 +11,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/ryan-joyce-sp222544",
       "country": "England",
-      "age": null,
+      "age": 41,
       "rank": 27,
-      "updatedAt": "2027-01-01T23:51:33.585550Z",
+      "updatedAt": "2027-01-02T06:30:21.298777Z",
       "sample": 10,
       "coverage": {
         "average": 10,
@@ -102,26 +102,26 @@
       ],
       "url": "https://dartsexplorer.com/en/player/luke-humphries-sp272992",
       "country": "England",
-      "age": null,
+      "age": 31,
       "rank": 4,
-      "updatedAt": "2027-01-01T23:51:33.585550Z",
-      "sample": 9,
+      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "sample": 10,
       "coverage": {
-        "average": 9,
-        "maximums": 9,
-        "scores100plus": 9,
-        "scores140plus": 9,
-        "checkoutPercent": 9,
-        "highestCheckout": 9
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
       },
       "legMatches": 21,
       "stats": {
-        "average": 99.62,
-        "maximums": 36,
-        "scores100plus": 136,
-        "scores140plus": 90,
-        "checkoutPercent": 44.67,
-        "highestCheckout": 167,
+        "average": 99.84,
+        "maximums": 53,
+        "scores100plus": 160,
+        "scores140plus": 108,
+        "checkoutPercent": 44.7,
+        "highestCheckout": 170,
         "bestAverage": 106.48,
         "wins": 26,
         "played": 30,
@@ -165,6 +165,10 @@
         {
           "average": 100.88,
           "result": "W"
+        },
+        {
+          "average": 101.84,
+          "result": "W"
         }
       ],
       "form": [
@@ -182,48 +186,93 @@
       "stale": false
     },
     {
-      "id": "sp:player:411976",
-      "name": "SF Player 1",
+      "id": "sp:player:412122",
+      "name": "Luke Littler",
       "aliases": [
-        "SF Player 1"
+        "Luke Littler"
       ],
-      "url": "https://dartsexplorer.com/en/player/sf-player-1-sp411976",
-      "country": "",
-      "age": null,
-      "rank": null,
-      "updatedAt": "2027-01-01T23:51:33.585550Z",
-      "sample": 1,
+      "url": "https://dartsexplorer.com/en/player/luke-littler-sp412122",
+      "country": "England",
+      "age": 19,
+      "rank": 1,
+      "updatedAt": "2027-01-02T06:30:21.298777Z",
+      "sample": 10,
       "coverage": {
-        "average": 1,
-        "maximums": 1,
-        "scores100plus": 0,
-        "scores140plus": 0,
-        "checkoutPercent": 0,
-        "highestCheckout": 0
+        "average": 10,
+        "maximums": 10,
+        "scores100plus": 10,
+        "scores140plus": 10,
+        "checkoutPercent": 10,
+        "highestCheckout": 10
       },
-      "legMatches": 0,
+      "legMatches": 24,
       "stats": {
-        "average": 100.67,
-        "maximums": 2,
-        "scores100plus": null,
-        "scores140plus": null,
-        "checkoutPercent": null,
-        "highestCheckout": null,
-        "bestAverage": 100.67,
-        "wins": 0,
-        "played": 1,
-        "winRate": 0.0,
-        "legsWon": null,
-        "legsLost": null
+        "average": 103.9,
+        "maximums": 82,
+        "scores100plus": 199,
+        "scores140plus": 112,
+        "checkoutPercent": 40.2,
+        "highestCheckout": 154,
+        "bestAverage": 114.47,
+        "wins": 23,
+        "played": 30,
+        "winRate": 76.67,
+        "legsWon": 161,
+        "legsLost": 118
       },
       "trend": [
         {
-          "average": 100.67,
+          "average": 114.47,
+          "result": "W"
+        },
+        {
+          "average": 99.08,
           "result": "L"
+        },
+        {
+          "average": 109.97,
+          "result": "W"
+        },
+        {
+          "average": 104.36,
+          "result": "L"
+        },
+        {
+          "average": 101.38,
+          "result": "L"
+        },
+        {
+          "average": 102.1,
+          "result": "W"
+        },
+        {
+          "average": 96.09,
+          "result": "W"
+        },
+        {
+          "average": 102.13,
+          "result": "W"
+        },
+        {
+          "average": 103.46,
+          "result": "W"
+        },
+        {
+          "average": 105.97,
+          "result": "W"
         }
       ],
       "form": [
-        "L"
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
       ],
       "stale": false
     },
@@ -235,9 +284,9 @@
       ],
       "url": "https://dartsexplorer.com/en/player/ross-smith-sp68642",
       "country": "England",
-      "age": null,
+      "age": 37,
       "rank": 7,
-      "updatedAt": "2027-01-01T23:51:33.585550Z",
+      "updatedAt": "2027-01-02T06:30:21.298777Z",
       "sample": 10,
       "coverage": {
         "average": 10,
