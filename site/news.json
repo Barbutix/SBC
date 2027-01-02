@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T01:22:21.248480Z",
+  "generatedAt": "2027-01-02T08:07:41.042444Z",
   "sources": [
     {
       "id": "ffd",
       "name": "Fédération Française de Darts",
       "format": "Acier",
       "url": "https://www.ffdarts.fr/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
         {
           "title": "Benjamin Simon, capitaine de l’équipe de France ParaDarts",
@@ -52,7 +52,7 @@
       "name": "PDC",
       "format": "Acier",
       "url": "https://www.pdc.tv/news/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
         {
           "title": "Littler and humphries set up mouthwatering semi final showdown",
@@ -142,7 +142,7 @@
       "name": "World Darts Federation",
       "format": "Acier",
       "url": "https://dartswdf.com/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
         {
           "title": "WDF Rule Change - PDC Tour Card Holders",
@@ -180,7 +180,7 @@
       "name": "International Dart Federation",
       "format": "Soft-tip",
       "url": "https://www.idfdarts.org/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
         {
           "title": "International Dart Federation Wishes Everyone a Merry Christmas and a Happy New Year 2027",
@@ -260,7 +260,7 @@
       "name": "Phoenix France Compétition",
       "format": "Soft-tip",
       "url": "https://phoenixfrancecompetition.fr/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
         {
           "title": "Estival Phoenix",
@@ -340,8 +340,22 @@
       "name": "DartsNews",
       "format": "Média",
       "url": "https://dartsnews.com/",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
+        {
+          "title": "James Wade frustrated by public perception after early World Championship exit: “Unfortunately, everyone remembers the last six weeks”",
+          "url": "https://dartsnews.com/pdc/james-wade-frustrated-by-public-perception-after-early-world-championship-exit-unfortunately-everyone-remembers-the-last-six-weeks",
+          "publishedAt": "2027-01-02T07:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/james-wade-at-the-2027-pdc-world-darts-championship-6b38360cbfab0.JPG@webp",
+          "kind": "Actualité"
+        },
+        {
+          "title": "“I'll have to find a gear that I've never found before” – Ryan Joyce realistic about World Championship title chances",
+          "url": "https://dartsnews.com/pdc/ill-have-to-find-a-gear-that-ive-never-found-before-ryan-joyce-realistic-about-world-championship-title-chances",
+          "publishedAt": "2027-01-02T05:00:00Z",
+          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/ryan-joyce-1-6b37acad77131.JPG@webp",
+          "kind": "Actualité"
+        },
         {
           "title": "“Apparently the nice gentleman likes to take notes” – Gabriel Clemens responds to a grade of 5 for his World Darts Championship",
           "url": "https://dartsnews.com/pdc/apparently-the-nice-gentleman-likes-to-take-notes-gabriel-clemens-responds-to-a-grade-of-5-for-his-world-darts-championship",
@@ -397,20 +411,6 @@
           "publishedAt": "2027-01-01T14:35:00Z",
           "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/luke-littler-3-6b37b8390678f.JPG@webp",
           "kind": "Actualité"
-        },
-        {
-          "title": "A third title and goodbye? Max Hopp dreams of extraordinary World Championship farewell for Gary Anderson",
-          "url": "https://dartsnews.com/pdc/a-third-title-and-goodbye-max-hopp-dreams-of-extraordinary-world-championship-farewell-for-gary-anderson",
-          "publishedAt": "2027-01-01T13:23:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/hopp-anderson.png@webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "“2027 can F off already” – Awful start to the year for Michael Smith as he mourns the passing of his dog Nala",
-          "url": "https://dartsnews.com/pdc/2027-can-f-off-already-awful-start-to-the-year-for-michael-smith-as-he-mourns-the-passing-of-his-dog-nala",
-          "publishedAt": "2027-01-01T13:10:00Z",
-          "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1920/height:1280/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/dartsnews.com/images/2027-01/michael-smith-6b37a4640f332.jpg@webp",
-          "kind": "Actualité"
         }
       ],
       "error": false
@@ -420,8 +420,15 @@
       "name": "Darts Nerd",
       "format": "Média",
       "url": "https://www.darts-nerd.com/fr",
-      "updatedAt": "2027-01-02T01:22:21.248480Z",
+      "updatedAt": "2027-01-02T08:07:41.042444Z",
       "items": [
+        {
+          "title": "Littler - Humphries en demi-finale : les résultats des quarts du Mondial de fléchettes",
+          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/littler-humphries-demi-finale-resultats-quarts-mondial-flechettes-02-01-2027",
+          "publishedAt": "2027-01-02T07:29:52Z",
+          "image": "https://www.darts-nerd.com/storage/1925/conversions/cover-fr-hero.webp",
+          "kind": "Actualité"
+        },
         {
           "title": "Ross Smith - Ryan Joyce : une place en finale du Mondial en jeu",
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/ross-smith-ryan-joyce-demi-finale-mondial-flechettes-01-01-2027",
@@ -483,13 +490,6 @@
           "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/mondial-flechettes-2027-stats-discord-28-12-2026",
           "publishedAt": "2026-12-28T16:00:00Z",
           "image": "https://www.darts-nerd.com/storage/1907/conversions/cible-flechettes-stats-discussion-groupe-mondial-2027-hero.webp",
-          "kind": "Actualité"
-        },
-        {
-          "title": "Humphries - Edhouse : un huitième contre Wattimena en jeu au Mondial",
-          "url": "https://www.darts-nerd.com/fr/federations/pdc/world-championship/news/humphries-edhouse-mondial-flechettes-28-12-2026",
-          "publishedAt": "2026-12-28T09:02:44Z",
-          "image": "https://www.darts-nerd.com/storage/1905/conversions/cover-fr-hero.webp",
           "kind": "Actualité"
         }
       ],
